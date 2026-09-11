@@ -4,14 +4,17 @@
 
 ## Public manuscript
 
-- **HTML manuscript:** [Open the manuscript](./index.html)
-- **PDF manuscript:** [Download the PDF](./DF_CGES_initial_manuscript.pdf)
+- **HTML manuscript source:** [Open on GitHub](https://github.com/X-WJ-SOURCE/DF_CGES/blob/main/index.html)
+- **Rendered HTML preview:** [Open rendered manuscript](https://htmlpreview.github.io/?https://raw.githubusercontent.com/X-WJ-SOURCE/DF_CGES/main/index.html)
+- **PDF manuscript:** [Download the PDF](https://github.com/X-WJ-SOURCE/DF_CGES/raw/refs/heads/main/DF_CGES_initial_manuscript.pdf)
 - **Editable source:** [Markdown source](./DF_CGES_initial_manuscript.md)
 - **Artifact manifest:** [SHA-256 manifest](./DF_CGES_artifact_manifest.json)
 
-GitHub Pages URL, once the deployment workflow completes:
+GitHub Pages URL (requires enabling GitHub Pages for this repository):
 
 > https://x-wj-source.github.io/DF_CGES/
+
+The repository and rendered HTML preview above are already publicly accessible. The Pages workflow is included, but the first deployment cannot enable Pages automatically without a repository administration token.
 
 ## Current research status
 
