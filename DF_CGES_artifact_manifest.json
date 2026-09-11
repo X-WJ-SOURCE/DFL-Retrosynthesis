@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-09-11",
+  "manuscript_status": "initial_draft",
+  "project_gate": "G1 = CONDITIONAL_NO_GO",
+  "public_submission_authorized": false,
+  "files": {
+    "paper/DF_CGES_initial_manuscript.md": {
+      "bytes": 33480,
+      "sha256": "17685f6082b63f2acebdc58fa4d80fadfe143120887d632053016496c96d5b0c"
+    },
+    "paper/DF_CGES_initial_manuscript.html": {
+      "bytes": 49553,
+      "sha256": "75209069fa8699b84dee66472fa4a31ef1e22cf267f638def9d77d9521fad0fe"
+    },
+    "paper/DF_CGES_initial_manuscript.pdf": {
+      "bytes": 104760,
+      "sha256": "41c905f02b796d0d79ca18e6f21419bf8ac872a7e30693dd50624a9d3327fecd"
+    },
+    ".scifn/bubbles/RWB-20260911-001.json": {
+      "bytes": 22348,
+      "sha256": "29dac5c30331d8448ccf0cdf64dadd59e599a21bfc4e2f279acb3718306cab48"
+    },
+    "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json": {
+      "bytes": 1158754,
+      "sha256": "e61109412217bb01ed099abb8bf61dfff86ee0064f601183f47cf2626a1bbe7c"
+    },
+    "results/testbed_b_b7_route_pool_manifest.json": {
+      "bytes": 72479,
+      "sha256": "f2ea6848e784094a35f853d925f20df6a810d24d6976cd1f291259aec7018cf5"
+    },
+    "results/testbed_b_b8_competitive_calibration_10route_70record_20260909_v2.json": {
+      "bytes": 42289,
+      "sha256": "02dff18f31fdd4c13de1d5303c27c2509dba2f31bb7f10035d34d3a126bf3533"
+    },
+    ".scifn/receipts/REC-022-df-cges-testbed-b-b8-p1-reaction-procedure-recovery-us5614548-365018.yaml": {
+      "bytes": 2175,
+      "sha256": "b55e4cf9cb9b9ae1e0401b99c322d34fdcb4b03a5f061e0479a81b39cc603bb8"
+    }
+  }
+}
