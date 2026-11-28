@@ -1,0 +1,40 @@
+{
+  "valid": {
+    "solved (valid)": 1,
+    "accuracy (valid, no perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "accuracy (valid, with perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  },
+  "processed": {
+    "solved (available)": 1,
+    "solved (correct)": 1,
+    "accuracy (processed, no perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "accuracy (processed, with perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  },
+  "check_true_reacs": false,
+  "check_stock": false,
+  "stock_status": "BLOCKED: correct n1 stock not acquired"
+}

@@ -1,0 +1,48 @@
+{
+  "indices": [
+    0,
+    1,
+    2
+  ],
+  "dataset": "n1",
+  "model": "explorer XL",
+  "beam": 5,
+  "device": "cpu",
+  "seed": 42,
+  "threads": 4,
+  "starting_material": null,
+  "n_steps": null,
+  "check_stock": false,
+  "check_true_reacs": false,
+  "artifacts": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/downloads/explorer_xl.ckpt": "3cd82f892707a29c1f342405f4de668ea0a83e72789f501bc87380468314002a",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/configs/dms_dictionary.yaml": "96cc831cc4b9055ad7df0148d00a1685ed6d53773341cd3e8536fe1cca7206aa",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/utils/post_process.py": "f1fbd2f6d77cca49d703fecb4f4f214c669944bfda29a58927877ec5a4d64c0b",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/generation/eval.py": "d5a7a37a6c0e2a627acb816ef9972481e82c1ba7c3be677e87c684af8f6db758",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.py": "2d0691d33733ae09a9b1a60784f641d4f87531e17d2a1afca9901212c685f1cd"
+  },
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "e1_snapshot": {
+    "all_beam_results_NS2.pkl": "ba5d63d41d598c8c00d36b6d8a46f675bda8583d1ec5fe022b030c2191ad3e9b",
+    "architecture.json": "ae6e96ef330c666c2a89cdfb4e93ffedb2bc8d447e173c74b6728aa4f6deb3d3",
+    "author-generate-postprocess-no-stock.json": "e94c4ef5b820abca4e256f775ea46fa450791535c2328630abf20c4fc6809592",
+    "author-valid-no-stock.json": "c808d0ed04dba46936adc380a8ccde7388a2000eb9393bf388edc5294b0624d1",
+    "checkpoint-key-shapes.json": "eea48cd1bca60aabc10c9c20e9ac9bcc55c7267e1cea0539f53c453c5e8241fe",
+    "data-audit.json": "46bda56bfd6214a093be0ce0c2ffe250de806e685e1ce92e95e2abf29e2a0bf2",
+    "input-reference.json": "3b885aa7f0038b3b553b48ac67538a195787a59e98a54800abe880a01f118c85",
+    "input-tensors.json": "778f8d6882488ebbccfbf92e66bd340ab5b4fc34347f71ea409ccf6349b42df5",
+    "literal-parse.json": "7ef0db42d80a8e9414ee823406064120adabe347a5fa5ec6d704058e2ee0c4d2",
+    "material-inventory.json": "0a03b9fede838729fdaaf16243eacb1d35c13e05653eb2e44fcaecd7ad506471",
+    "official-accuracy-no-stock.json": "e44aac6a95d1e4ad28edd17f2fc1004bf59ea46241ea3e8f3a68d74c9b75b0c5",
+    "processed_paths_NS2n_true_reacs=False_stock=False.pkl": "296a8239b8cca99757ec435a48c093b05307e789d226574fce6af9ddac877840",
+    "raw-candidates-with-scores.json": "9910eaac867fe7e2e82a15b696765008bc0666a4d4d08c3d768b75c386b0f5bb",
+    "receipt-attempt1.json": "95310dc8c42cb9057a45ee9c6dfbe2cfa1e50a075ca3b18e2f97b5722b8f03d8",
+    "receipt.json": "b3f689864e38289c06a8b57fc825bab6a5129b05dd0999509ef2238f52c2eaf8",
+    "top_k_accuracy_true_reacs=False_stock=False.yaml": "54f3c47edcadebc53eecde5299f31115efc70d4d74f65f2b4510358db5d28dcd",
+    "top_k_accuracy_valid.yaml": "7e1e3d24bde35c22e197418fae72b020c4c6482978430883076cfc905d22f548",
+    "unique_paths_NS2n.pkl": "296a8239b8cca99757ec435a48c093b05307e789d226574fce6af9ddac877840",
+    "valid_paths_NS2n.pkl": "868e01df0f4f5c7cbe2348f096566f3300adc019aaa2cf29d288acb12a6e92de"
+  },
+  "formal_plan_sha256": "d2cf7aa36f58fe3fc3f78bf3698594cddc18b493ae4f57dc95635dc361770548"
+}

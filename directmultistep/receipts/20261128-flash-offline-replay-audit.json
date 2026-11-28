@@ -1,0 +1,236 @@
+{
+  "status": "PASS_OFFLINE_REPLAY",
+  "started_utc": "2026-11-28T02:18:07.544903+00:00",
+  "finished_utc": "2026-11-28T02:19:55.817164+00:00",
+  "output_directory": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899",
+  "command": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python",
+    "-B",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/audit_flash_offline_replay.py",
+    "--worker",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899"
+  ],
+  "exit_code": 0,
+  "independent_worker": true,
+  "parent_pid": 11,
+  "protected_assets_unchanged": true,
+  "launcher": {
+    "command": "wsl --exec env PYTHONDONTWRITEBYTECODE=1 CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 /mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python -B /mnt/d/LatentState-assets/directmultistep-reproduction/tools/audit_flash_offline_replay.py",
+    "exit_code": 0,
+    "observed_stderr": "Only Lightning pkg_resources deprecation warning; no replay exception. Full worker stderr.log retained and hashed.",
+    "weight_hash_scope": "Checkpoint was deliberately not opened or rehashed this round; historical identity remains provenance only. Source tracked files are hashed in source-equivalence.json; original run non-checkpoint artifacts are hashed before/after."
+  },
+  "input_hashes": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl": {
+      "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+      "bytes": 3951083,
+      "verification": "Worker recomputed SHA256 and checked all four index0 fields against saved input-reference; four lists each length10000."
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/raw-candidates-with-scores.json": {
+      "sha256": "2e3090626959196a93f1ebf19c5e938ad82b74714251e2ec154eac9557dcdda6",
+      "bytes": 4426
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/input-reference.json": {
+      "sha256": "1191746ef4756251c27f71a7e9382617a708a9fe75ecbb495193f036aaaf7f5e",
+      "bytes": 1018
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/scores.json": {
+      "sha256": "599fa17b8cfa5accd96564d29a664189a8c115d7719ee6396e7a6695a5fa365a",
+      "bytes": 7348
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/candidate-stages.json": {
+      "sha256": "0eb94874e7daf28f7d55b689b16b5fc61d63b2319be926c13e84ebd4bea49b5c",
+      "bytes": 11275
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/stock-decisions.json": {
+      "sha256": "3708c81ccd67bf52be016145714dc8215a92f7540ca7d106b66ad8ee49133abc",
+      "bytes": 2326
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/safe-parse-filter.json": {
+      "sha256": "48aebd833f69ec2e90905cc0675e7928f870a3c87a6c0ad134d4cfefdf3eb9b0",
+      "bytes": 4644
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/canonical-reference.json": {
+      "sha256": "87704be79e9620b487a91e0128a3fb6135d88f1493788b48f2fcc2981140c815",
+      "bytes": 796
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/completion-summary.json": {
+      "sha256": "971efaa92de626d3b85d702b36c3ab0284dcdba854f40157ce7bbf03c398cb30",
+      "bytes": 5562
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt": {
+      "sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+      "bytes": 368802
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/receipts/20261126-official-stock-audit.json": {
+      "sha256": "5da209744f5878e6f758c3aa6989efe86c1cb6f968924f4470db4756e2e89683",
+      "bytes": 4961
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/receipts/20261126-tables3-4-transcription.json": {
+      "sha256": "aac77299c49a058ec326b29ed82c0e0de7e70946014c777d5cacae4ebde5abc3",
+      "bytes": 2827
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/paper/tables3-4.png": {
+      "sha256": "58b9f43855ca353c19b53e40151b155b760c04bd75302068a9cb6db5c5eded78",
+      "bytes": 304846
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/audit_flash_offline_replay.py": {
+      "sha256": "ecc058a4822988c3691b7353255746d9ff91bfd6ac6403b458948d92b41ba4bf",
+      "bytes": 16675
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/DirectMultiStep复现方案.md": {
+      "sha256": "96f83534582534954d096e0e72c053cd88c532a9d9f3c7f431988f65c55e67aa",
+      "bytes": 26130
+    }
+  },
+  "result": {
+    "status": "PASS_OFFLINE_REPLAY",
+    "pid": 12,
+    "parent_pid": 11,
+    "denominator": 1,
+    "generation_calls": 0,
+    "weight_load_calls": 0,
+    "training_calls": 0,
+    "network_calls": 0,
+    "runtime_guards": [
+      "weight file access denied",
+      "torch.load denied",
+      "beam decode denied",
+      "socket connect/DNS denied"
+    ],
+    "stock_unique": 13432,
+    "counts": {
+      "valid": [
+        3
+      ],
+      "canonicalized": [
+        3
+      ],
+      "unique_before_stock": [
+        2
+      ],
+      "available_after_stock": [
+        1
+      ],
+      "processed_stock": [
+        1
+      ]
+    },
+    "itemwise_checks": 344,
+    "mismatches": 0,
+    "environment": {
+      "executable": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python",
+      "python": "3.11.15 (main, Jul 18 2026, 17:02:49) [Clang 22.1.3 ]",
+      "packages": {
+        "torch": "2.3.0+cpu",
+        "rdkit": "2023.9.3",
+        "numpy": "1.26.4",
+        "pandas": "1.5.3",
+        "lightning": "2.2.5",
+        "pyyaml": "6.0.1"
+      }
+    }
+  },
+  "interface_details": [
+    "No offline mode exists in run_flash10m_single.py (only acquire/infer; both load weights). New separate adapter invokes unmodified author functions.",
+    "Author static evaluator reads all_beam_results_NS2.pkl, not JSON. Fresh raw JSON is serialized to a NEW pickle in the NEW output directory.",
+    "Author find_valid_paths receives all 5 RAW candidates and catches malformed strings itself; safe literal parsing is separately recorded and checked for equivalence.",
+    "Valid already canonicalizes route and leaves. Explicit canonicalize_paths is the author repeated normalization stage, not a new algorithm.",
+    "No score sorting; original beam order preserved. Rank is 1-based within each filtered stage."
+  ],
+  "protocol_audit": {
+    "status": "SOURCE_BRANCH_RESOLVED_PUBLICATION_CHECKPOINT_IDENTITY_UNRESOLVED",
+    "table_visual_recheck": {
+      "source": "paper/tables3-4.png, published page3906",
+      "scope": "Only Flash10M Steps=yes SM(train)=yes SM(gen)=no row independently checked",
+      "k": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        10
+      ],
+      "n1": [
+        0.32,
+        0.39,
+        0.42,
+        0.44,
+        0.45,
+        0.47
+      ],
+      "n5": [
+        0.3,
+        0.36,
+        0.39,
+        0.4,
+        0.41,
+        0.43
+      ],
+      "denominator_each": 10000,
+      "matches_existing_transcription": true
+    },
+    "fixed_source": "95608cd266ebe85303a44e44808644a0f9e3380e",
+    "paper_figures_branch": "use-examples/paper-figures.py:95 flash_10M epoch=46 b50_nosm_st; not proof flash.ckpt equals epoch46 publication checkpoint",
+    "analysis_branch": "analysis/paper/linear_vs_convergent.py:44-50,94-100: nosm => true_reacs=False, stock=True; processed_paths_NS2n_true_reacs=False_stock=True.pkl",
+    "metric": "RouteAnalyzer uses second result of find_matching_paths (permutation); exact is first result, separately retain both. Figure source linkage does not independently prove original table was computed by this exact version.",
+    "step_source": "io.py loads fourth PKL list n_steps_list; RoutesDataset.get_generation_no_sm uses step_lengths[index]; generate.prepare_input_tensors takes explicit n_steps. This case uses reference fourth field8, not predicted steps or 2-8 search.",
+    "filters": "valid canonicalizes; normalize; permutation-dedup retaining first representation; all canonical leaves in official n1 stock; canonical target equality; no designated starting-material filter when check_true_reacs=False.",
+    "generate_caveat": "generate_routes uses commercial_stock=None, returns filtered routes only and discards raw scores; not sufficient as formal stock-filtered scoring entry point.",
+    "eval_caveats": [
+      "calculate_processed_paths_accuracy default check_true_reacs=True must be overridden False for nosm.",
+      "calculate_top_k_accuracy forwards ec.use_sm rather than its check_true_reacs parameter.",
+      "EvalConfig directly permits only n1_50/n1_500/n5_50/n5_500/pharma, not full10000; load_dataset_nosm omits starting_materials key although load_eval_dataset indexes it. Explicit separate adapter required, not silent author edit.",
+      "solved(correct)=1 is survivor existence, not reference-route success; permutation and exact must not be conflated."
+    ],
+    "differences": [
+      "Current beam5 denominator1 vs publication beam50 denominator10000 for each n1/n5.",
+      "CPU isolated torch2.3.0 environment vs publication GPU runtime; timing not comparable.",
+      "Official flash.ckpt local hash/6x6 strict load confirms public engineering artifact only; epoch46, training conditions and table identity not independently established.",
+      "Full training split/provenance remains blocked per approved plan; no formal numerical error computed."
+    ],
+    "minimal_next_step_not_started": {
+      "value": "One fixed n1 index0 beam50 can test decoding/resource and postprocessing evidence capture; cannot estimate full-set accuracy, release publication identity gate, or justify training/full evaluation.",
+      "conditions": "Only after separate explicit approval: same existing checkpoint/preset, CPU4 threads, seed42, true steps8, no SM, official n1 stock, both metrics, fresh directory, all raw50 scores and stage outputs; no retry/cherry-pick.",
+      "hard_caps_proposed": {
+        "samples": 1,
+        "beam": 50,
+        "generation_calls": 1,
+        "max_output_tokens": 1074,
+        "wall_seconds": 1800,
+        "peak_rss_gib": 8,
+        "new_output_disk_mib": 256,
+        "weight_downloads": 0,
+        "training_calls": 0,
+        "paid_resources": 0
+      },
+      "resource_limit_implementation": "Future runner must enforce timeout and monitor/stop RSS and output size; these are proposed caps, not measured guarantees. Beam5 runtime137.299s does not guarantee beam50 linear scaling.",
+      "stop_rule": "Abort at first exception or any cap; retain partial artifacts/exit code, denominator1 and failure status; do not fall back to another sample or silently rerun."
+    }
+  },
+  "failures_and_limits": [
+    "No new generation/training/download/weight loading authorized or attempted.",
+    "Two original truncated candidates at raw ranks3,4 remain invalid, not removed from sample denominator.",
+    "Single saved run consistency is not stochastic reproducibility, crash recovery, reaction feasibility validation, or paper numerical replication."
+  ],
+  "output_hashes": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/all_beam_results_NS2.pkl": "84eefce2f979e5ef3f915a0617c97ee8e693fa52b34d792172884543d0a8aa58",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "240d7d4a3527ef363ea65e972fac0f4f22a51e964e5afc1bcbe0bffb90eac0ab",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/top_k_accuracy_true_reacs=False_stock=True.yaml": "54f3c47edcadebc53eecde5299f31115efc70d4d74f65f2b4510358db5d28dcd",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/top_k_accuracy_valid.yaml": "54ccb4e9e3350e35c2dc674f237853b8e4bdb0a1756d8d5529a1a80980cd52b7",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/unique_paths_NS2n.pkl": "bedb34d0df09b0d4b2b199a8aa144e295bf113ac2910db75bc6abc2af4631c7f",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/author-evaluation/valid_paths_NS2n.pkl": "fe3e430a3c2d9f825351a4440ddd3911773f9a5af0148fd40a595fb40877f2c9",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/candidate-stages.json": "0eb94874e7daf28f7d55b689b16b5fc61d63b2319be926c13e84ebd4bea49b5c",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/canonical-reference.json": "87704be79e9620b487a91e0128a3fb6135d88f1493788b48f2fcc2981140c815",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/exitcode.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/itemwise-consistency.json": "469fe4beb48997de31e39e58176cdaea72d37eae3cb1b9a226b8162d2b554f5d",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/protected-integrity.json": "6c568202d0828c12fddec2edaa35f3677e73ef104c360ae6b8823770fbe1bbfd",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/safe-parse-filter.json": "48aebd833f69ec2e90905cc0675e7928f870a3c87a6c0ad134d4cfefdf3eb9b0",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/scores.json": "6a6fe7642a8cff9cf60051936f73fa571dd18de5a622b850704fbb454f86c840",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/source-equivalence.json": "4c1740fb46e4f273d21f9e8c11f8a8ee7d0ebc1afa593697c2b984813194547c",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/stderr.log": "56e9000a7817cd5dfb699c166976743a0dd50e760da05f4bce59e971412aa5b9",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/stock-decisions.json": "3708c81ccd67bf52be016145714dc8215a92f7540ca7d106b66ad8ee49133abc",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash-offline-replay-20261128-1795832284740375899/worker-result.json": "1b301e4c477dc6b03a7633c545113d60b24686eed594022b6e487bbd0e468acc"
+  }
+}

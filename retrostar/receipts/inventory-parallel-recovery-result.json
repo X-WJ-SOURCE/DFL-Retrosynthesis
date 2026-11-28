@@ -1,0 +1,24 @@
+{
+  "status": "incomplete_or_failed",
+  "prefix_path": "D:\\LatentState-assets\\retrostar-reproduction\\downloads\\ORIGINAL-inventory.csv.gz.part",
+  "prefix_bytes": 47710208,
+  "prefix_sha256": "7dd99b9c969d48f5dc6a9f3fec37f8d780abad0f9cfc57b7156b4f15f48d9c3c",
+  "log_path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\inventory-parallel-recovery.log",
+  "range_directory": "D:\\LatentState-assets\\retrostar-reproduction\\downloads\\inventory-ranges",
+  "max_seconds": 900,
+  "threads": 8,
+  "attempts_per_range": 3,
+  "range_bytes": 524288,
+  "requests_timeout": [
+    20,
+    45
+  ],
+  "failure": "TimeoutExpired: Command '['<WINDOWS_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe', '<WINDOWS_HOME>\\\\AppData\\\\Local\\\\Temp\\\\retrostar-audit\\\\recover_inventory_parallel.py', '--worker', '47710208']' timed out after 899.9069999998901 seconds",
+  "elapsed_seconds": 905.031,
+  "verified_range_count": 208,
+  "verified_range_bytes": 109051904,
+  "retained_attempt_bytes": 2293760,
+  "recovered_unique_bytes": 156762112,
+  "expected_compressed_bytes": 273194394,
+  "prefix_unchanged": true
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.7.9 | packaged by conda-forge | (default, Feb 13 2021, 20:03:11) \n[GCC 9.3.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-debian-forky-sid",
+  "torch": "1.7.1.post2",
+  "rdkit": "2020.09.1",
+  "numpy": "1.19.5",
+  "pandas": "1.1.5",
+  "rdchiral_path": "/mnt/d/LatentState-assets/retrostar-reproduction/source/retro_star/packages/rdchiral/rdchiral/__init__.py",
+  "torch_threads": 16,
+  "status": "imports and tiny tensor/fingerprint operations passed; models not loaded"
+}

@@ -1,0 +1,148 @@
+{
+  "started_utc": "2026-11-26T09:08:47.536125+00:00",
+  "scope": "stocks and existing references only; no model generation",
+  "rdkit": "2023.09.3",
+  "pickle_safety": "find_class and persistent_load forbidden; path strings parsed with ast.literal_eval, never eval",
+  "datasets": [
+    {
+      "dataset": "n1",
+      "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt",
+      "bytes": 368802,
+      "sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+      "lines": 13432,
+      "nonempty_lines": 13432,
+      "valid_nonempty_molecule_lines": 13432,
+      "empty_line_numbers": [],
+      "invalid": [],
+      "raw_unique": 13432,
+      "raw_duplicate_rows": 0,
+      "canonical_unique": 13432,
+      "canonical_duplicate_rows": 0,
+      "author_loader_exact_match": true,
+      "reference_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl",
+      "reference_digest": {
+        "bytes": 3951083,
+        "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d"
+      },
+      "observed_schema": {
+        "outer": "tuple",
+        "fields": [
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "int"
+          }
+        ],
+        "path_first_node_keys": [
+          "children",
+          "smiles"
+        ]
+      },
+      "reference_routes": 10000,
+      "leaf_occurrences": 33534,
+      "raw_unique_leaves": 13432,
+      "canonical_unique_leaves": 13432,
+      "missing_unique_leaves": [],
+      "missing_leaf_occurrences": 0,
+      "routes_with_missing_leaves": [],
+      "author_stock_filter_retained_references": 10000,
+      "stock_extra_canonical_molecules": 0,
+      "status": "PASS"
+    },
+    {
+      "dataset": "n5",
+      "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n5-stock.txt",
+      "bytes": 360970,
+      "sha256": "199ec2d9fad0638c3ae53f2ea091dcd6bf9207a938b12ae1aa9429c37dd097af",
+      "lines": 13328,
+      "nonempty_lines": 13328,
+      "valid_nonempty_molecule_lines": 13328,
+      "empty_line_numbers": [],
+      "invalid": [],
+      "raw_unique": 13328,
+      "raw_duplicate_rows": 0,
+      "canonical_unique": 13326,
+      "canonical_duplicate_rows": 2,
+      "author_loader_exact_match": true,
+      "reference_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_dataset_nperms=1_nsms=1.pkl",
+      "reference_digest": {
+        "bytes": 4592499,
+        "sha256": "95d6cd89af2abb34fb23ac2641617a9d91b17bc67b6206a1fcfbf23f2d5d03c7"
+      },
+      "observed_schema": {
+        "outer": "tuple",
+        "fields": [
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "str"
+          },
+          {
+            "type": "list",
+            "length": 10000,
+            "first_item_type": "int"
+          }
+        ],
+        "path_first_node_keys": [
+          "children",
+          "smiles"
+        ]
+      },
+      "reference_routes": 10000,
+      "leaf_occurrences": 38285,
+      "raw_unique_leaves": 13326,
+      "canonical_unique_leaves": 13326,
+      "missing_unique_leaves": [],
+      "missing_leaf_occurrences": 0,
+      "routes_with_missing_leaves": [],
+      "author_stock_filter_retained_references": 10000,
+      "stock_extra_canonical_molecules": 0,
+      "status": "PASS"
+    }
+  ],
+  "source_artifacts": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/utils/io.py": {
+      "bytes": 3637,
+      "sha256": "aa0af4aeea2a5f7ffe381d589f162544a7949eaba7e7817ddfdf332f1212cf8f"
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/utils/pre_process.py": {
+      "bytes": 5195,
+      "sha256": "ff9542e50e545d5cf87684c5bd013eb26c78c0d837b9395505824b697248fb5e"
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/utils/post_process.py": {
+      "bytes": 10432,
+      "sha256": "f1fbd2f6d77cca49d703fecb4f4f214c669944bfda29a58927877ec5a4d64c0b"
+    }
+  },
+  "status": "PASS_STOCK_READY",
+  "finished_utc": "2026-11-26T09:09:11.031535+00:00",
+  "script": {
+    "bytes": 5434,
+    "sha256": "02fc6385ca5ba7c6bbcd0e51b2cbcb680f3b302a074700e0d22d7bf19e49e697"
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "started_utc": "2026-11-27T01:16:50.100912+00:00",
+  "scope": "data admission only; no inference/training/paper equivalence",
+  "method": {
+    "pickle": "size <=200MB; subclass Unpickler forbids GLOBAL/find_class and persistent IDs; exact tuple of four primitive lists and all item types validated; no raw pickle.load or eval",
+    "route": "ast.literal_eval, strict smiles/children tree; normalize by recursively sorting child subtree tuples (SMILES literal, no chemical canonicalization)",
+    "split": "literal process.py first zips values including ds_name string (six characters), then seed42 shuffle and 95/5 cut; full-row seed42 split is separately reported as hypothetical corrected-intent scenario, not a source-produced split",
+    "duplicate": "full (product, SM, path, steps) rows, exact path strings, and sibling-order normalized unique route keys counted separately"
+  },
+  "inputs": {
+    "source/data/process.py": {
+      "bytes": 8613,
+      "sha256": "8f10ed09c34d04248cd0e48c9f27e7466149ec2a476e651526be30e1f5273f8a"
+    },
+    "source/src/directmultistep/utils/pre_process.py": {
+      "bytes": 5195,
+      "sha256": "ff9542e50e545d5cf87684c5bd013eb26c78c0d837b9395505824b697248fb5e"
+    },
+    "source/src/directmultistep/utils/io.py": {
+      "bytes": 3637,
+      "sha256": "aa0af4aeea2a5f7ffe381d589f162544a7949eaba7e7817ddfdf332f1212cf8f"
+    },
+    "source/src/directmultistep/helpers.py": {
+      "bytes": 2696,
+      "sha256": "776bd65ebf5f5750211e9ab1e5b08e95619257c038035a54be63873606ee2bfd"
+    },
+    "source/src/directmultistep/utils/dataset.py": {
+      "bytes": 7526,
+      "sha256": "3479a6f1e8734cbd098552beae3391e4d73414481de448762346ed53fcc86d23"
+    },
+    "source/src/directmultistep/training/config.py": {
+      "bytes": 2607,
+      "sha256": "867ac3afa2d878a3a551b2ce2237a69405d085294ce53a30a1521741928844b3"
+    },
+    "source/src/directmultistep/training/trainer.py": {
+      "bytes": 5077,
+      "sha256": "cc7f9c1116a7976fb2c4b3a79d47ac58d27572090e14def5ffb3e10aca9d2fc6"
+    },
+    "source/use-examples/train-model.py": {
+      "bytes": 2489,
+      "sha256": "15f7c61b88d3aa49569e24f19ea36f4d8f57b6aeb150b5a356aae565bc9d48f8"
+    },
+    "source/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml": {
+      "bytes": 663,
+      "sha256": "8569b614ab47cf3345dfc2cbd3f411b2afcdc10b517cf8e75068fde7f1264f0d"
+    },
+    "preflight/official-data/unique_dataset_nperms=3_nsms=all_noboth.pkl": {
+      "bytes": 167315565,
+      "sha256": "bcf4f72e3065368b48e479338c16695725b22c3f366c8a30f28bbb47dbf50694"
+    },
+    "preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl": {
+      "bytes": 3951083,
+      "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d"
+    },
+    "preflight/official-data/n5_dataset_nperms=1_nsms=1.pkl": {
+      "bytes": 4592499,
+      "sha256": "95d6cd89af2abb34fb23ac2641617a9d91b17bc67b6206a1fcfbf23f2d5d03c7"
+    },
+    "preflight/official-data/n1+n5_dataset_nperms=1_nsms=1.pkl": {
+      "bytes": 8543572,
+      "sha256": "91d9671af97d588ccda106699719052d50f926515b8a44786cfb8f8e8cc80e47"
+    },
+    "preflight/official-data/n1_shuffled_seed42_n500.pkl": {
+      "bytes": 197999,
+      "sha256": "6cc1e85a8dfaf666da474af55fc77bdb24ecb56abc39113311e63264f77f33ce"
+    },
+    "preflight/official-data/n5_shuffled_seed42_n500.pkl": {
+      "bytes": 229138,
+      "sha256": "df5b1d9f6651069e25c07cc065b9fc8c3120fabf61d7f1c0974ae6572b5ef0f6"
+    },
+    "preflight/official-data/n1_shuffled_seed42_n500_subset50_seed1337.pkl": {
+      "bytes": 19335,
+      "sha256": "01146d72e80b93cb29f6538abbd47858b1a435bfb374e4a9e3fb417db2f9727f"
+    },
+    "preflight/official-data/n5_shuffled_seed42_n500_subset50_seed42.pkl": {
+      "bytes": 24211,
+      "sha256": "7fec897f7d28e2215ea6f4e48e4dc710ae1310eb53d18ba07255dfd13ea5fd3b"
+    }
+  },
+  "datasets": {
+    "unique_dataset_nperms=3_nsms=all_noboth.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 1340243,
+      "unique_full_rows": 1337712,
+      "duplicate_full_rows": 2531,
+      "unique_exact_paths": 432684,
+      "duplicate_exact_path_rows": 907559,
+      "unique_normalized_routes": 163689,
+      "duplicate_normalized_route_rows": 1176554,
+      "unique_products": 158228,
+      "unique_product_SM_pairs": 475184,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        12
+      ]
+    },
+    "n1_dataset_nperms=1_nsms=1.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 10000,
+      "unique_full_rows": 10000,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 10000,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 10000,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 10000,
+      "unique_product_SM_pairs": 10000,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        10
+      ]
+    },
+    "n5_dataset_nperms=1_nsms=1.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 10000,
+      "unique_full_rows": 10000,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 10000,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 10000,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 10000,
+      "unique_product_SM_pairs": 10000,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        10
+      ]
+    },
+    "n1+n5_dataset_nperms=1_nsms=1.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 20000,
+      "unique_full_rows": 17872,
+      "duplicate_full_rows": 2128,
+      "unique_exact_paths": 17872,
+      "duplicate_exact_path_rows": 2128,
+      "unique_normalized_routes": 17872,
+      "duplicate_normalized_route_rows": 2128,
+      "unique_products": 17854,
+      "unique_product_SM_pairs": 17861,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        10
+      ]
+    },
+    "n1_shuffled_seed42_n500.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 500,
+      "unique_full_rows": 500,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 500,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 500,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 500,
+      "unique_product_SM_pairs": 500,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        10
+      ]
+    },
+    "n5_shuffled_seed42_n500.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 500,
+      "unique_full_rows": 500,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 500,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 500,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 500,
+      "unique_product_SM_pairs": 500,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        8
+      ]
+    },
+    "n1_shuffled_seed42_n500_subset50_seed1337.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 50,
+      "unique_full_rows": 50,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 50,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 50,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 50,
+      "unique_product_SM_pairs": 50,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        6
+      ]
+    },
+    "n5_shuffled_seed42_n500_subset50_seed42.pkl": {
+      "schema": "tuple[list[str] products, list[str] starting_materials, list[str] path_strings, list[int] n_steps_list]",
+      "rows": 50,
+      "unique_full_rows": 50,
+      "duplicate_full_rows": 0,
+      "unique_exact_paths": 50,
+      "duplicate_exact_path_rows": 0,
+      "unique_normalized_routes": 50,
+      "duplicate_normalized_route_rows": 0,
+      "unique_products": 50,
+      "unique_product_SM_pairs": 50,
+      "schema_mismatches": {
+        "product": 0,
+        "steps": 0,
+        "SM_not_leaf": 0
+      },
+      "steps_min_max": [
+        2,
+        8
+      ]
+    }
+  },
+  "comparisons": {
+    "full": {
+      "n1_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 495,
+        "product_unique": 495,
+        "exact_full_rows": 0
+      },
+      "n5_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 529,
+        "product_unique": 529,
+        "exact_full_rows": 0
+      }
+    },
+    "train": {
+      "n1_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 495,
+        "product_unique": 495,
+        "exact_full_rows": 0
+      },
+      "n5_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 529,
+        "product_unique": 529,
+        "exact_full_rows": 0
+      }
+    },
+    "validation": {
+      "n1_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 169,
+        "product_unique": 169,
+        "exact_full_rows": 0
+      },
+      "n5_dataset_nperms=1_nsms=1.pkl": {
+        "test_rows": 10000,
+        "exact_path_rows": 0,
+        "normalized_route_rows": 0,
+        "normalized_route_unique": 0,
+        "product_rows": 181,
+        "product_unique": 181,
+        "exact_full_rows": 0
+      }
+    },
+    "test_membership_n1_dataset_nperms=1_nsms=1.pkl": {
+      "n1_full_rows": 10000,
+      "n5_full_rows": 2128
+    },
+    "test_membership_n5_dataset_nperms=1_nsms=1.pkl": {
+      "n1_full_rows": 2128,
+      "n5_full_rows": 10000
+    },
+    "test_membership_n1+n5_dataset_nperms=1_nsms=1.pkl": {
+      "n1_full_rows": 12128,
+      "n5_full_rows": 12128
+    },
+    "test_membership_n1_shuffled_seed42_n500.pkl": {
+      "n1_full_rows": 500,
+      "n5_full_rows": 101
+    },
+    "test_membership_n5_shuffled_seed42_n500.pkl": {
+      "n1_full_rows": 105,
+      "n5_full_rows": 500
+    },
+    "test_membership_n1_shuffled_seed42_n500_subset50_seed1337.pkl": {
+      "n1_full_rows": 50,
+      "n5_full_rows": 16
+    },
+    "test_membership_n5_shuffled_seed42_n500_subset50_seed42.pkl": {
+      "n1_full_rows": 7,
+      "n5_full_rows": 50
+    }
+  },
+  "split": {
+    "source_seed": 42,
+    "validation_fraction": 0.05,
+    "boundary": 1273230,
+    "train_rows": 1273230,
+    "validation_rows": 67013,
+    "indices_zero_based": {
+      "train": {
+        "first_20": [
+          350783,
+          268375,
+          88012,
+          10766,
+          430423,
+          818858,
+          174648,
+          46660,
+          117396,
+          218558,
+          516111,
+          689867,
+          73155,
+          999850,
+          210059,
+          969275,
+          834216,
+          29815,
+          432668,
+          311402
+        ],
+        "last_20": [
+          15371,
+          1214492,
+          829513,
+          548526,
+          935215,
+          938018,
+          381572,
+          386387,
+          55082,
+          1299862,
+          463781,
+          697265,
+          338302,
+          347850,
+          406502,
+          1068911,
+          1090940,
+          879541,
+          1093820,
+          653251
+        ]
+      },
+      "validation": {
+        "first_20": [
+          263309,
+          956843,
+          1185969,
+          541259,
+          441980,
+          708024,
+          499750,
+          965104,
+          480397,
+          388599,
+          565337,
+          1318042,
+          931895,
+          695590,
+          350388,
+          537283,
+          1088067,
+          40666,
+          215664,
+          1027507
+        ],
+        "last_20": [
+          1177016,
+          55649,
+          1262524,
+          1059806,
+          487925,
+          458517,
+          196493,
+          62489,
+          66653,
+          884834,
+          1238352,
+          182323,
+          1143716,
+          214947,
+          292632,
+          468106,
+          513575,
+          576778,
+          52451,
+          233478
+        ]
+      }
+    },
+    "index_order_sha256": {
+      "train": "6d86264bbfbe5c2f694c007c0ae83c334e9e89bc3b8faacabd74cf2a2abdd3f6",
+      "validation": "8cef004a0c85dce2ae1fbf64bb96b24c194691a30cd01dce29a3acbdd3651301"
+    },
+    "archived_split_files_present": {
+      "train": false,
+      "validation": false
+    },
+    "note": "HYPOTHETICAL corrected full-row split only. Literal process.py zip over ds_name yields six rows instead; no archived split bytes to verify execution",
+    "full_distinct": {
+      "exact_paths": 432684,
+      "normalized_routes": 163689,
+      "products": 158228,
+      "full_rows": 1337712
+    },
+    "train_distinct": {
+      "exact_paths": 432358,
+      "normalized_routes": 163689,
+      "products": 158228,
+      "full_rows": 1270956
+    },
+    "validation_distinct": {
+      "exact_paths": 62953,
+      "normalized_routes": 54126,
+      "products": 53303,
+      "full_rows": 67002
+    },
+    "train_validation_overlap": {
+      "normalized_unique_routes": 54126,
+      "exact_unique_paths": 62627,
+      "validation_rows_with_normalized_route_in_train": 67013,
+      "validation_rows_with_exact_path_in_train": 66338
+    }
+  },
+  "limitations": [
+    "The archived training file is augmented (route permutations and starting-material choices), not independent routes.",
+    "No archived train/validation partition PKLs or underlying all_routes/n1-routes/n5-routes JSON present; cannot verify actual published partition, original route provenance, or preprocessing noboth generation.",
+    "Critical literal split bug: io.py load_dataset_sm adds ds_name=\"unique\" and convert_dict_of_lists_to_list_of_dicts zips across this six-character string, truncating to six records; literal process.py yields five train and one validation row, not 95/5 of 1,340,243. Additionally process.py contains inconsistent filenames and nperms=3 naming despite n_perms=1; it is not executable provenance proof for archived training data.",
+    "Sibling-order normalization preserves exact SMILES and tree topology; does not equate chemically equivalent SMILES or alternative syntheses.",
+    "Source seed and reconstructed indices establish a conditional split only, not paper equivalence; publication 8/24 and public 6/24 remain BLOCKED."
+  ],
+  "command": [
+    "<WINDOWS_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "D:\\LatentState-assets\\directmultistep-reproduction\\tools\\audit_data_admission.py"
+  ],
+  "literal_source_split": {
+    "ds_name": "unique",
+    "source_io_behavior": "load_dataset_sm adds ds_name string; convert_dict_of_lists_to_list_of_dicts uses zip(*dict_of_lists.values()), truncated to len(ds_name)",
+    "source_seed": 42,
+    "indices_zero_based": {
+      "train": [
+        3,
+        1,
+        2,
+        4,
+        0
+      ],
+      "validation": [
+        5
+      ]
+    },
+    "train_rows": 5,
+    "validation_rows": 1,
+    "train_validation_normalized_route_overlap": 1,
+    "test_overlap": {
+      "n1_dataset_nperms=1_nsms=1.pkl": {
+        "train": {
+          "exact_path_rows": 0,
+          "normalized_route_rows": 0
+        },
+        "validation": {
+          "exact_path_rows": 0,
+          "normalized_route_rows": 0
+        }
+      },
+      "n5_dataset_nperms=1_nsms=1.pkl": {
+        "train": {
+          "exact_path_rows": 0,
+          "normalized_route_rows": 0
+        },
+        "validation": {
+          "exact_path_rows": 0,
+          "normalized_route_rows": 0
+        }
+      }
+    }
+  },
+  "status": "BLOCKED_PUBLICATION_EQUIVALENCE",
+  "exit_code": 0,
+  "finished_utc": "2026-11-27T01:19:48.901435+00:00",
+  "script": {
+    "bytes": 12162,
+    "sha256": "d23da9b02da294fe45d401e52b17579422b2a7a2c042cd71a09dfd198b7ac4da"
+  }
+}

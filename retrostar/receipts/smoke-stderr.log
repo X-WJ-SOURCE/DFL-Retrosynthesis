@@ -1,0 +1,96 @@
+root        : INFO     Loading starting molecules from /mnt/d/LatentState-assets/retrostar-reproduction/source/dataset/origin_dict.csv
+root        : INFO     23081629 starting molecules loaded
+root        : INFO     3 routes extracted from /mnt/d/LatentState-assets/retrostar-reproduction/runs/smoke-first3-budget10/first3.pkl loaded
+root        : INFO     Templates: /mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/template_rules_1.dat
+root        : INFO     Loading trained mlp model from /mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/saved_rollout_state_1_2048.ckpt
+
+template rules: 0it [00:00, ?it/s]
+template rules: 8054it [00:00, 80452.03it/s]
+template rules: 16100it [00:00, 78253.90it/s]
+template rules: 23930it [00:00, 76117.77it/s]
+template rules: 31548it [00:00, 74159.65it/s]
+template rules: 38971it [00:00, 73235.38it/s]
+template rules: 46298it [00:00, 72253.14it/s]
+template rules: 53647it [00:00, 72598.08it/s]
+template rules: 60909it [00:00, 72362.56it/s]
+template rules: 68147it [00:00, 71042.00it/s]
+template rules: 75256it [00:01, 69810.90it/s]
+template rules: 82524it [00:01, 70620.84it/s]
+template rules: 89592it [00:01, 69332.48it/s]
+template rules: 96532it [00:01, 68611.44it/s]
+template rules: 103398it [00:01, 68034.69it/s]
+template rules: 110205it [00:01, 67620.42it/s]
+template rules: 116969it [00:01, 67061.60it/s]
+template rules: 123677it [00:01, 66451.71it/s]
+template rules: 130493it [00:01, 66870.16it/s]
+template rules: 137182it [00:01, 66185.63it/s]
+template rules: 143815it [00:02, 66167.62it/s]
+template rules: 150634it [00:02, 66764.07it/s]
+template rules: 157425it [00:02, 67103.44it/s]
+template rules: 164146it [00:02, 67052.69it/s]
+template rules: 170853it [00:02, 66114.68it/s]
+template rules: 177468it [00:02, 64143.37it/s]
+template rules: 183896it [00:02, 63957.23it/s]
+template rules: 190521it [00:02, 64598.94it/s]
+template rules: 196989it [00:02, 63813.25it/s]
+template rules: 203377it [00:02, 62778.27it/s]
+template rules: 209934it [00:03, 63592.49it/s]
+template rules: 216597it [00:03, 64452.53it/s]
+template rules: 223049it [00:03, 64172.29it/s]
+template rules: 229471it [00:03, 63399.57it/s]
+template rules: 236066it [00:03, 64090.27it/s]
+template rules: 242583it [00:03, 64255.86it/s]
+template rules: 249012it [00:03, 63536.61it/s]
+template rules: 255409it [00:03, 63663.11it/s]
+template rules: 261819it [00:03, 63729.96it/s]
+template rules: 268194it [00:04, 63514.79it/s]
+template rules: 274741it [00:04, 64056.25it/s]
+template rules: 281148it [00:04, 63923.92it/s]
+template rules: 287542it [00:04, 63782.56it/s]
+template rules: 293921it [00:04, 63305.82it/s]
+template rules: 300253it [00:04, 62429.29it/s]
+template rules: 306499it [00:04, 61576.25it/s]
+template rules: 312660it [00:04, 61071.16it/s]
+template rules: 318770it [00:04, 60427.00it/s]
+template rules: 324899it [00:04, 60671.14it/s]
+template rules: 331225it [00:05, 61426.79it/s]
+template rules: 337371it [00:05, 60566.98it/s]
+template rules: 343486it [00:05, 60666.73it/s]
+template rules: 349556it [00:05, 58842.55it/s]
+template rules: 355626it [00:05, 59380.76it/s]
+template rules: 361795it [00:05, 60003.69it/s]
+template rules: 368037it [00:05, 60688.18it/s]
+template rules: 374622it [00:05, 62168.67it/s]
+template rules: 381021it [00:05, 62665.98it/s]
+template rules: 381302it [00:05, 65193.25it/s]
+root        : INFO     Initializing value model: latent_dim=128
+root        : INFO     Loading value nn from /mnt/d/LatentState-assets/retrostar-reproduction/source/saved_models/best_epoch_final_4.pt
+root        : INFO     Final search status | success value | iter: 3.544047068111047 | inf | 10
+root        : INFO     Succ: 0/1/3 | avg time: 6.40 s | avg iter: 10.00
+root        : INFO     Final search status | success value | iter: 7.567977817750867 | inf | 10
+root        : INFO     Succ: 0/2/3 | avg time: 5.10 s | avg iter: 10.00
+root        : INFO     Final search status | success value | iter: 4.089373031748431 | inf | 10
+root        : INFO     Succ: 0/3/3 | avg time: 4.79 s | avg iter: 10.00
+	Command being timed: "/tmp/retrostar-isolated/env-py37/bin/python /mnt/d/LatentState-assets/retrostar-reproduction/smoke_runner.py"
+	User time (seconds): 59.54
+	System time (seconds): 16.92
+	Percent of CPU this job got: 60%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:06.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5566352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 2001415
+	Voluntary context switches: 89647
+	Involuntary context switches: 178
+	Swaps: 0
+	File system inputs: 8477135
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

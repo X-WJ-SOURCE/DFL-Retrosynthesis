@@ -1,0 +1,24 @@
+{
+  "mode": "acquire",
+  "started_utc": "2026-11-27T05:24:36.069285+00:00",
+  "output_directory": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-01",
+  "argv": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_flash10m_single.py",
+    "acquire"
+  ],
+  "exit_code": 1,
+  "generation_calls": 0,
+  "formal_numerical_gate": "BLOCKED",
+  "limitations": [
+    "Engineering single sample only, not published-equivalent evaluation.",
+    "Checkpoint-to-publication epoch/conditions identity is not established.",
+    "Beam5, denominator1; formal evaluation requires frozen beam50 and protocol.",
+    "Flash uses true step count; prior Explorer XL has no step input. No cross-model numerical comparison."
+  ],
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "source_status_before": "M .github/release-drafter.yml\n M .github/workflows/publish-release.yml\n M .github/workflows/quality.yml\n M .github/workflows/release-drafter.yml\n M .github/workflows/update-major-minor-tags.yml\n M .github/workflows/version-bump.yml\n M .gitignore\n M .pre-commit-config.yaml\n M LICENSE\n M README.md\n M codecov.yml\n M data/README.md\n M data/configs/dms_dictionary.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M data/download.py\n M data/pharma_compounds.json\n M data/process.py\n M data/route_separation.json\n M docs/DirectMultiStep/components/attention.md\n M docs/DirectMultiStep/components/decoder.md\n M docs/DirectMultiStep/components/encoder.md\n M docs/DirectMultiStep/components/moe.md\n M docs/DirectMultiStep/evaluation.md\n M docs/DirectMultiStep/model-init.md\n M docs/DirectMultiStep/training.md\n M docs/DirectMultiStep/visualizations.md\n M docs/analysis/monitoring-training.md\n M docs/analysis/paper-figures.md\n M docs/analysis/style-settings.md\n M docs/index.md\n M docs/logging.md\n M download_files.sh\n M mkdocs.yml\n M pyproject.toml\n M src/directmultistep/__init__.py\n M src/directmultistep/analysis/paper/dataset_analysis.py\n M src/directmultistep/analysis/paper/linear_vs_convergent.py\n M src/directmultistep/analysis/style.py\n M src/directmultistep/analysis/training.py\n M src/directmultistep/generate.py\n M src/directmultistep/generation/eval.py\n M src/directmultistep/generation/generation.py\n M src/directmultistep/generation/tensor_gen.py\n M src/directmultistep/helpers.py\n M src/directmultistep/model/__init__.py\n M src/directmultistep/model/architecture.py\n M src/directmultistep/model/components/__init__.py\n M src/directmultistep/model/components/attention.py\n M src/directmultistep/model/components/decoder.py\n M src/directmultistep/model/components/encoder.py\n M src/directmultistep/model/components/moe.py\n M src/directmultistep/model/config.py\n M src/directmultistep/model/default_configs/deep_40M.yaml\n M src/directmultistep/model/default_configs/explorer_19M.yaml\n M src/directmultistep/model/default_configs/explorer_xl_50M.yaml\n M src/directmultistep/model/default_configs/flash_10M.yaml\n M src/directmultistep/model/default_configs/flash_20M.yaml\n M src/directmultistep/model/default_configs/flex_20M.yaml\n M src/directmultistep/model/default_configs/wide_40M.yaml\n M src/directmultistep/model/factory.py\n M src/directmultistep/training/__init__.py\n M src/directmultistep/training/config.py\n M src/directmultistep/training/lightning.py\n M src/directmultistep/training/trainer.py\n M src/directmultistep/utils/dataset.py\n M src/directmultistep/utils/io.py\n M src/directmultistep/utils/logging_config.py\n M src/directmultistep/utils/post_process.py\n M src/directmultistep/utils/pre_process.py\n M src/directmultistep/utils/web_visualize.py\n M tests/test_data.py\n M tests/test_preprocess.py\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M use-examples/eval-subset.py\n M use-examples/generate-route.py\n M use-examples/paper-figures.py\n M use-examples/train-model.py\n M use-examples/visualize-train-curves.py",
+  "status": "BLOCKED",
+  "failed_phase": "initialization",
+  "first_error": "AssertionError()",
+  "traceback": "Traceback (most recent call last):\n  File \"/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_flash10m_single.py\", line 71, in <module>\n    assert not rec['source_status_before']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+}

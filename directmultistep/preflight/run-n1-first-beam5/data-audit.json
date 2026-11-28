@@ -1,0 +1,87 @@
+{
+  "files": [
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1+n5_dataset_nperms=1_nsms=1.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        20000,
+        20000,
+        20000,
+        20000
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_shuffled_seed42_n500.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_shuffled_seed42_n500_subset50_seed1337.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_dataset_nperms=1_nsms=1.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        10000,
+        10000,
+        10000,
+        10000
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_shuffled_seed42_n500.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        500,
+        500,
+        500,
+        500
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_shuffled_seed42_n500_subset50_seed42.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        50,
+        50,
+        50,
+        50
+      ]
+    },
+    {
+      "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/unique_dataset_nperms=3_nsms=all_noboth.pkl",
+      "type": "tuple",
+      "field_lengths": [
+        1340243,
+        1340243,
+        1340243,
+        1340243
+      ]
+    }
+  ],
+  "training_validation_split_leakage": "NOT ASSESSED: published split IDs unavailable",
+  "correct_n1_stock": "BLOCKED: not present in acquired official-data archive",
+  "paper_architecture_equivalence": "NOT ESTABLISHED"
+}

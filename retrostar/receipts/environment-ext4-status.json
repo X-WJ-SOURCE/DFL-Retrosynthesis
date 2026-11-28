@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "started_at": "2026-11-24T13:14:07.128910+08:00",
+  "packages": 115,
+  "environment_prefix": "/tmp/retrostar-isolated/env-py37",
+  "cache_prefix": "/tmp/retrostar-isolated/mamba/pkgs",
+  "source_inventory_and_sprs_untouched": true,
+  "updated_at": "2026-11-24T13:15:22.505069+08:00",
+  "cache_verified": 115,
+  "installed_records": 115,
+  "verification": "passed after correcting expected torch version to 1.7.1.post2",
+  "environment_check": "receipts/environment-check.json"
+}

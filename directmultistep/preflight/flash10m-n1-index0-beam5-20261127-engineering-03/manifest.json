@@ -1,0 +1,49 @@
+{
+  "conditions": {
+    "dataset": "n1",
+    "index": 0,
+    "seed": 42,
+    "beam": 5,
+    "device": "cpu",
+    "threads": 4,
+    "model": "flash",
+    "preset": "flash_10M",
+    "n_steps": 8,
+    "starting_material": null,
+    "check_true_reacs": false,
+    "check_stock": true,
+    "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt",
+    "stock_sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+    "dataset_sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+    "denominator": 1,
+    "conditioning": "target + true reference step count; no starting material"
+  },
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "artifacts": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl": {
+      "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+      "bytes": 3951083
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt": {
+      "sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+      "bytes": 368802
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_flash10m_single.py": {
+      "sha256": "22005b1a0563ac3de8bc2ca6611b5d5fef37eda46159237871acf8c4a94b656c",
+      "bytes": 17612
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.py": {
+      "sha256": "2d0691d33733ae09a9b1a60784f641d4f87531e17d2a1afca9901212c685f1cd",
+      "bytes": 9458
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.py": {
+      "sha256": "5000565e6d979f220d2ae40ed36809801f41ff58081d301b936309322b9b7dee",
+      "bytes": 10287
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/configs/dms_dictionary.yaml": {
+      "sha256": "96cc831cc4b9055ad7df0148d00a1685ed6d53773341cd3e8536fe1cca7206aa",
+      "bytes": 1162
+    }
+  },
+  "checkpoint_sha256": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1"
+}

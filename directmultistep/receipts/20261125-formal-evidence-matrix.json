@@ -1,0 +1,81 @@
+{
+  "scope": "正式论文/SI与固定源码协议核查；未运行复现实验；不修改源码或复现方案",
+  "checked_date": "2026-11-25",
+  "publication": {
+    "doi": "10.1021/acs.jcim.4c01982",
+    "citation": "JCIM 2025, 65(8), 3903–3914",
+    "online_date": "2025-04-08",
+    "issue_date": "2025-04-28",
+    "article_url": "https://pubs.acs.org/doi/10.1021/acs.jcim.4c01982",
+    "local_fulltext": "paper/author-copy.pdf",
+    "fulltext_provenance": "https://cqdmqd.yale.edu/sites/default/files/2025-05/403-dms-arxiv.pdf",
+    "fulltext_identity": "尽管文件名含arxiv，逐页提取显示ACS正式排版、DOI及3903–3914页码；不是根据文件名认定预印本。未证明与ACS下载PDF逐字节一致。",
+    "si_pdf": "paper/ci4c01982_si_002.pdf",
+    "si_metadata": "receipts/20261125-si-metadata.json",
+    "si_official_record": "https://acs.figshare.com/articles/journal_contribution/28751134",
+    "si_file_id": 53505118,
+    "si_expected_md5": "929c1eb975dc3cf44f8ee49126a1e06c",
+    "si_txt_url": "https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.4c01982/suppl_file/ci4c01982_si_001.txt",
+    "si_txt_status": "正式页面列出，尚未确认本地保存"
+  },
+  "version": {
+    "tag": "v1.0.0",
+    "sha": "95608cd266ebe85303a44e44808644a0f9e3380e",
+    "commit_date": "2025-01-21",
+    "verified_local_HEAD_equals_tag": true,
+    "publication_mapping": "论文Data Availability仅链接仓库，没有指定tag或SHA。该tag早于2025-03-19修订及2025-04-08发表，故只能称固定复现起点，不能证明是发表最终代码。main不是发表版证据。",
+    "source": "paper/author-copy-extracted/pages/page_0010.txt:56-64；git show v1.0.0"
+  },
+  "denominators": [
+    {"experiment":"正文Tables 2–4", "sets":["n1","n5"], "N_each":10000, "evidence":"正文3905–3906；Table 3/4标题明确10000 routes", "warning":"500不是正文主结果评测分母"},
+    {"experiment":"SI Tables S4/S5", "sets":["n1","n5"], "N_each":500, "seed":42, "evidence":"SI S7表题及脚注；Flash用来连接500子集与完整集表现", "warning":"属于架构探索，不可代替主结果"},
+    {"experiment":"SI Tables S7/S8", "sets":["n1","n5"], "N_each":10000, "evidence":"SI S8表题"},
+    {"experiment":"固定源码默认可选评测集", "sets":["n1_50","n1_500","n5_50","n5_500","pharma"], "evidence":"source/src/directmultistep/generation/eval.py:33-36,67", "warning":"默认运行子集不等于全文10000评测；实际复现实验分母必须读取运行输入及结果长度，本次尚未运行"},
+    {"experiment":"Top-K实现", "formula":"100 * count(rank <= K) / len(match_accuracy)", "failure_handling":"None不计分子但留在分母；不是仅成功生成目标的条件准确率", "evidence":"source/src/directmultistep/utils/post_process.py:85-95"}
+  ],
+  "protocol": {
+    "decode":"beam=50，每步累计log-likelihood按当前序列长度归一化；50候选EOS后过滤",
+    "postprocess":"SMILES有效性及canonicalization、stock可得性、去重复含树排列；与实验路线比较Top-K；目标及提供SM约束由eval.py过滤",
+    "stock":"n1/n5分别取评测集叶子构成stock；ChemBL-5000采用不同外部stock，不可混比",
+    "inference_hardware":"Tables 1/2脚注明确单NVIDIA A100、FP16；不是训练GPU证据",
+    "external_search_budget":"ChemBL-5000的Wide/Flash按2–8步分别运行共7次；Flash此处不提供SM",
+    "sources":["paper/author-copy-extracted/pages/page_0003.txt","source/src/directmultistep/generation/eval.py:287-315"]
+  },
+  "experiment_matrix": [
+    {"id":"Figure 1","role":"方法/树序列表示示意；非独立量化实验","verification":"需配图逐项核对"},
+    {"id":"Table 1","role":"ChemBL-5000外测solved rate和平均时间","models":["Explorer XL","Flash","Wide"],"baseline":"AiZynthFinder，外部文献值；其In-House+Enamine stock非公开","source":"正文3905"},
+    {"id":"Table 2","role":"n1/n5完整集solved targets、首次解时间、总搜索时间","models":["Explorer XL","Wide","Flash"],"baselines":["DFPN","MCTS","Retro*"],"source":"正文3905"},
+    {"id":"Tables 3/4","role":"n1/n5完整集Top-K路线复现","conditions":"目标、步数、SM训练/生成条件须按原表逐行区分；未将不同条件合并成同等基线","source":"正文3906；paper/tables3-4.png"},
+    {"id":"Table 5","role":"7变体架构卡","models":["Flash","Explorer","Explorer XL","Flex (Mono)","Flex (Duo)","Deep","Wide"],"source":"正文3912"},
+    {"id":"Figure 2","role":"训练163689条未增强路线与n1/n5各10000条长度分布","source":"正文3906"},
+    {"id":"Figure 3","role":"Flex Duo在n1/n5按路线长度分组Top-1/Top-10","source":"正文3907"},
+    {"id":"Figure 4","role":"n1一条10步路线拆为两条5步案例；不能算原始整路线成功","source":"正文3907"},
+    {"id":"Figures 5–7","role":"药物文献路线案例：Vonoprazan、Mitapivat、Daridorexant及变路线；不能解释成无偏大样本外测","source":"正文3908–3911"},
+    {"id":"SI Tables S1/S2, Figures S1/S2","role":"n1/n5各后处理阶段通过目标数/候选数分布，并区分线性与汇聚路线","source":"SI S1概述"},
+    {"id":"SI Table S3","role":"USPTO-190外测，报告190及剔除47训练重叠后的143目标","source":"正文3905及SI S1"},
+    {"id":"SI Figures S3/S4","role":"Explorer、Flex Duo生成有效路线相对实验路线长度差","source":"SI S1、S7"},
+    {"id":"SI Tables S4/S5","role":"500/500、seed42架构探索：Flash、6x4-12x4、12x3-12x3、12x4-12x4、6x3-6x3及SM条件","source":"SI S7"},
+    {"id":"SI Table S6","role":"额外架构参数","source":"SI S8"},
+    {"id":"SI Tables S7/S8","role":"额外变体完整n1/n5各10000 Top-K","source":"SI S8"},
+    {"id":"SI Figures S5/S6","role":"叶子数及按长度汇聚路线占比的分布","source":"SI S10"},
+    {"id":"SI Figures S7/S8","role":"不同模型n1/n5 Top-K及分组比较","source":"SI S11/S12"}
+  ],
+  "training": {
+    "dataset":"PaRoutes 2.0；去除n1/n5重复及排列；163689基础路线；加入2种排列并为每个SM展开输入",
+    "inputs_with_SM":1340243,
+    "inputs_without_SM":432684,
+    "vocabulary":52,
+    "validation":"训练路线5% split；排除n1/n5",
+    "optimizer":"AdamW；20 epochs；前10% steps warmup，后cosine decay至最大LR的10%；dropout 0.1；输入token mask 0.05；gradient clip 1.0",
+    "learning_rates":{"Flex_Wide":0.00035,"Flash":0.0003,"Deep":0.0001},
+    "gpu_model_count_vram_training_hours":"未从论文/SI核实，不得把推理A100当训练资源",
+    "example_script_warning":"use-examples/train-model.py的batch及max_epochs=40为示例配置，不等于论文20 epochs",
+    "sources":["正文3911–3912","source/use-examples/train-model.py"]
+  },
+  "weights": {
+    "evidence":"receipts/20261125-weight-url-probes.json",
+    "range_probe":"flash/flex/deep/wide/explorer/explorer_xl/flash_20及proc_ds.tar.gz均返回206和Content-Range",
+    "limits":"只证明端点当时可访问；未完成大文件下载、全文件hash、load验证、训练状态核验或发表checkpoint一一对应；消融全部权重是否齐全未核实"
+  },
+  "remaining_gaps":["main与发表最终实验对应关系及tag官方声明缺失","论文训练GPU数/型号/显存、耗时及全部随机种子未核实","Tables 3/4全部行数值与条件尚未结构化转录；不猜数值","SI逐长度表完整编号及全部数值未在本矩阵逐行转录","本次无实际评测运行，不能声称本机500目标均已完成","正式TXT SI本地保存尚未确认"]
+}

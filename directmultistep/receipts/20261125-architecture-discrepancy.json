@@ -1,0 +1,11 @@
+{
+  "checked_date": "2026-11-25",
+  "model": "Explorer XL",
+  "publication": {"doi":"10.1021/acs.jcim.4c01982","table":5,"page":3912,"source":"paper/author-copy-extracted/pages/page_0010.txt:96-105","encoder_layers":8,"decoder_layers":24,"hidden_dim":256},
+  "fixed_source": {"commit":"95608cd266ebe85303a44e44808644a0f9e3380e","config":"source/src/directmultistep/model/default_configs/explorer_xl_50M.yaml","encoder_layers":6,"decoder_layers":24,"hidden_dim":256},
+  "status": "CONFIRMED_STATIC_DISCREPANCY",
+  "checkpoint_tensor_structure": "NOT_YET_ASSESSED",
+  "consequence": "Public implementation smoke test may continue, but strict publication architecture equivalence is not established. Do not change config or ignore missing/unexpected state_dict keys silently.",
+  "resolution": ["Inspect downloaded official state_dict layer keys", "Compare published model architecture to checkpoint tensors", "Seek author clarification if source and publication remain inconsistent"],
+  "not_claimed": ["Checkpoint is invalid", "Publication table necessarily correct", "Source preset necessarily correct", "Exact numerical reproduction"]
+}

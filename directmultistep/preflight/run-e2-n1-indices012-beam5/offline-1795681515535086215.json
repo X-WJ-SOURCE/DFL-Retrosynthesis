@@ -1,0 +1,163 @@
+{
+  "started": 1795681515.5350828,
+  "mode": "offline",
+  "command": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.py",
+    "offline"
+  ],
+  "indices": [
+    0,
+    1,
+    2
+  ],
+  "generated": [],
+  "skipped": [],
+  "exit_code": 0,
+  "offline_directory": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/run-e2-n1-indices012-beam5/offline-1795681566751944701",
+  "per_index_scores_identical": true,
+  "aggregate": {
+    "denominator": 3,
+    "parse_errors": [],
+    "raw_counts": [
+      5,
+      5,
+      5
+    ],
+    "safe_counts": [
+      5,
+      5,
+      5
+    ],
+    "valid_counts": [
+      5,
+      5,
+      5
+    ],
+    "processed_counts": [
+      3,
+      3,
+      4
+    ],
+    "official_valid": {
+      "solved (all)": 3,
+      "solved (valid)": 3,
+      "accuracy (valid, no perms)": {
+        "Top 1": "0.0",
+        "Top 2": "0.0",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      },
+      "accuracy (valid, with perms)": {
+        "Top 1": "33.3",
+        "Top 2": "33.3",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      }
+    },
+    "official_processed_no_stock": {
+      "solved (available)": 3,
+      "solved (correct)": 3,
+      "accuracy (processed, no perms)": {
+        "Top 1": "0.0",
+        "Top 2": "0.0",
+        "Top 3": "0.0",
+        "Top 4": "0.0",
+        "Top 5": "0.0"
+      },
+      "accuracy (processed, with perms)": {
+        "Top 1": "33.3",
+        "Top 2": "33.3",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      }
+    },
+    "valid": {
+      "exact_ranks": [
+        null,
+        3,
+        null
+      ],
+      "permutation_ranks": [
+        null,
+        1,
+        null
+      ],
+      "exact_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "permutation_counts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "exact_percent": {
+        "Top 1": "0.0",
+        "Top 2": "0.0",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      },
+      "permutation_percent": {
+        "Top 1": "33.3",
+        "Top 2": "33.3",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      }
+    },
+    "processed": {
+      "exact_ranks": [
+        null,
+        null,
+        null
+      ],
+      "permutation_ranks": [
+        null,
+        1,
+        null
+      ],
+      "exact_counts": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "permutation_counts": {
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "exact_percent": {
+        "Top 1": "0.0",
+        "Top 2": "0.0",
+        "Top 3": "0.0",
+        "Top 4": "0.0",
+        "Top 5": "0.0"
+      },
+      "permutation_percent": {
+        "Top 1": "33.3",
+        "Top 2": "33.3",
+        "Top 3": "33.3",
+        "Top 4": "33.3",
+        "Top 5": "33.3"
+      }
+    }
+  },
+  "generation_calls": 0,
+  "status": "PASS",
+  "e1_unchanged": true,
+  "formal_plan_unchanged": true,
+  "finished": 1795681568.418152
+}

@@ -1,0 +1,16 @@
+cffi @ file:///home/USER/feedstock_root/build_artifacts/cffi_1625835301720/work
+decorator==4.4.2
+future @ file:///home/USER/feedstock_root/build_artifacts/future_1649010143709/work
+graphviz @ file:///home/USER/feedstock_root/build_artifacts/python-graphviz_1613504253771/work
+networkx @ file:///home/USER/feedstock_root/build_artifacts/networkx_1617499744980/work
+numpy @ file:///home/USER/feedstock_root/build_artifacts/numpy_1649281349439/work
+pandas==1.1.5
+Pillow @ file:///home/USER/feedstock_root/build_artifacts/pillow_1660385854171/work
+pycairo==1.21.0
+pycparser @ file:///home/USER/feedstock_root/build_artifacts/pycparser_1636257122734/work
+python-dateutil @ file:///home/USER/feedstock_root/build_artifacts/python-dateutil_1709299778482/work
+pytz @ file:///home/USER/feedstock_root/build_artifacts/pytz_1726055524169/work
+six @ file:///home/USER/feedstock_root/build_artifacts/six_1620240208055/work
+torch @ file:///home/USER/feedstock_root/build_artifacts/pytorch-recipe_1610938746276/work
+tqdm @ file:///home/USER/feedstock_root/build_artifacts/tqdm_1610419111160/work
+typing_extensions @ file:///home/USER/feedstock_root/build_artifacts/typing_extensions_1688315532570/work

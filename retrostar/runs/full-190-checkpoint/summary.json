@@ -1,0 +1,60 @@
+{
+  "retrostar": {
+    "count": 190,
+    "success": 163,
+    "route_valid_success": 163,
+    "success_rate_percent": 85.78947368421052,
+    "mean_reported_iterations_all_targets": 164.41052631578947,
+    "shorter": 56,
+    "better": null,
+    "route_integrity_anomalies": [],
+    "paper": {
+      "success": 165,
+      "mean_iterations": 156.58,
+      "shorter": 50,
+      "better": 112
+    },
+    "comparison_note": "Expert reactions have empty probability fields (>>), so expert costs and better-route counts cannot be computed from this dataset."
+  },
+  "retrostar0": {
+    "count": 190,
+    "success": 151,
+    "route_valid_success": 150,
+    "success_rate_percent": 79.47368421052632,
+    "mean_reported_iterations_all_targets": 211.6578947368421,
+    "shorter": 51,
+    "better": null,
+    "route_integrity_anomalies": [
+      {
+        "index": 76,
+        "length": 8,
+        "cost_entries": 7,
+        "total_cost": 12.80777027960011,
+        "sum_cost_entries": 12.807086234659307
+      },
+      {
+        "index": 76,
+        "non_stock_leaves": [
+          "CC(=O)OC(C)=O"
+        ]
+      },
+      {
+        "index": 76,
+        "bad_edges": [],
+        "unreachable_nodes": [
+          3
+        ],
+        "reaction_nodes": 7,
+        "length": 8,
+        "cost_nodes": 7
+      }
+    ],
+    "paper": {
+      "success": 151,
+      "mean_iterations": 208.58,
+      "shorter": 52,
+      "better": 102
+    },
+    "comparison_note": "Expert reactions have empty probability fields (>>), so expert costs and better-route counts cannot be computed from this dataset."
+  }
+}

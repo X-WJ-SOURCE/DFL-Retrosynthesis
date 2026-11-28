@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "n1",
+    "index": 0,
+    "target": "CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F",
+    "reference_starting_material_not_given": "CC(C)(C)[C@H](N)CO",
+    "reference_route": "{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(N[C@H](CS(C)(=O)=O)C(C)(C)C)n3)c3cc(F)cnc32)cc1','children':[{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F','children':[{'smiles':'CSC[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CC(C)(C)[C@@H](CS)Nc1nc(Cl)ncc1F','children':[{'smiles':'CC(=O)SC[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CC(C)(C)[C@@H](COS(C)(=O)=O)Nc1nc(Cl)ncc1F','children':[{'smiles':'CC(C)(C)[C@@H](CO)Nc1nc(Cl)ncc1F','children':[{'smiles':'CC(C)(C)[C@H](N)CO'},{'smiles':'Fc1cnc(Cl)nc1Cl'}]},{'smiles':'CS(=O)(=O)Cl'}]},{'smiles':'CC(O)=S'}]}]},{'smiles':'CI'}]},{'smiles':'O=S(O)OO'}]},{'smiles':'Cc1ccc(S(=O)(=O)n2cc(B3OC(C)(C)C(C)(C)O3)c3cc(F)cnc32)cc1'}]}]}",
+    "reference_steps_not_given": 8
+  },
+  {
+    "dataset": "n1",
+    "index": 1,
+    "target": "COc1ccc(F)c(-c2ccc(COc3cccc(C(CC(=O)O)C4CC4)c3)nc2CC(C)(C)C)c1",
+    "reference_starting_material_not_given": "CO",
+    "reference_route": "{'smiles':'COc1ccc(F)c(-c2ccc(COc3cccc(C(CC(=O)O)C4CC4)c3)nc2CC(C)(C)C)c1','children':[{'smiles':'COC(=O)CC(c1cccc(OCc2ccc(-c3cc(OC)ccc3F)c(CC(C)(C)C)n2)c1)C1CC1','children':[{'smiles':'COC(=O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CO'},{'smiles':'O=C(O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CC1(C)OC(=O)C(C(c2cccc(O)c2)C2CC2)C(=O)O1'}]}]},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2CC(C)(C)C)c1','children':[{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2CC(C)(C)C)c1','children':[{'smiles':'CC(C)(C)C[Mg]Cl'},{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2Cl)c1','children':[{'smiles':'CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1'},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2Cl)c1','children':[{'smiles':'COC(=O)c1ccc(-c2cc(OC)ccc2F)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c[n+]1[O-]'},{'smiles':'O=P(Cl)(Cl)Cl'}]},{'smiles':'COc1ccc(F)c(B(O)O)c1'}]}]}]}]}]}]}]}",
+    "reference_steps_not_given": 8
+  },
+  {
+    "dataset": "n1",
+    "index": 2,
+    "target": "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1",
+    "reference_starting_material_not_given": "CCOC(=O)C(C)Br",
+    "reference_route": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2N)c1)c1nnn[nH]1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1','children':[{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)C(N)=O','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)C(=O)O','children':[{'smiles':'CCOC(=O)C(C)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CCOC(=O)C(C)Br'},{'smiles':'O=[N+]([O-])c1ccccc1Oc1cccc(O)c1','children':[{'smiles':'COc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'COc1cccc(O)c1'},{'smiles':'O=[N+]([O-])c1ccccc1Cl'}]}]}]}]},{'smiles':'N'}]}]},{'smiles':'[N-]=[N+]=[N-]'}]}]},{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)O)cc1'},{'smiles':'O=S(Cl)Cl'}]}]}",
+    "reference_steps_not_given": 9
+  }
+]

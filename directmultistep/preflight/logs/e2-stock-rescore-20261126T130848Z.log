@@ -1,0 +1,1398 @@
+COMMAND: /mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python -u /mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.py
+/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/lib/python3.11/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+{
+  "started_utc": "2026-11-26T13:08:51.072874+00:00",
+  "output_directory": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/rescore-e2-stock-1795698531067874401",
+  "command_argv": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.py"
+  ],
+  "launcher_command": "wsl -d Ubuntu -- bash /mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.sh",
+  "python_command": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python",
+    "-u",
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.py"
+  ],
+  "conditions": {
+    "dataset": "n1",
+    "indices": [
+      0,
+      1,
+      2
+    ],
+    "beam": 5,
+    "check_stock": true,
+    "check_true_reacs": false,
+    "starting_material": null,
+    "denominator": 3
+  },
+  "model_loaded": false,
+  "generation_calls": 0,
+  "exit_code": 0,
+  "verified_inputs": {
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt": {
+      "sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+      "bytes": 368802
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl": {
+      "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+      "bytes": 3951083
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/receipts/20261126-official-stock-audit.json": {
+      "sha256": "5da209744f5878e6f758c3aa6989efe86c1cb6f968924f4470db4756e2e89683",
+      "bytes": 4961
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.py": {
+      "sha256": "5000565e6d979f220d2ae40ed36809801f41ff58081d301b936309322b9b7dee",
+      "bytes": 10287
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/rescore_e2_stock.sh": {
+      "sha256": "ddca9ab8e4ff0076b869f60704ee27114bf91b5bd6b32bb83cfe7081af5614b9",
+      "bytes": 588
+    },
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/source/src/directmultistep/generation/eval.py": {
+      "sha256": "d5a7a37a6c0e2a627acb816ef9972481e82c1ba7c3be677e87c684af8f6db758",
+      "bytes": 15028
+    }
+  },
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "status": "PASS_SAVED_CANDIDATE_STOCK_RESCORE",
+  "aggregate": {
+    "denominator": 3,
+    "raw_candidates": 15,
+    "safe_candidates": 15,
+    "stage_counts": {
+      "valid": [
+        5,
+        5,
+        5
+      ],
+      "canonicalized": [
+        5,
+        5,
+        5
+      ],
+      "unique_before_stock": [
+        3,
+        3,
+        4
+      ],
+      "available_after_stock": [
+        0,
+        2,
+        0
+      ],
+      "processed_stock": [
+        0,
+        2,
+        0
+      ],
+      "processed_no_stock_control": [
+        3,
+        3,
+        4
+      ]
+    },
+    "stage_ranks": {
+      "valid": {
+        "exact_ranks": [
+          null,
+          3,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "canonicalized": {
+        "exact_ranks": [
+          null,
+          3,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "unique_before_stock": {
+        "exact_ranks": [
+          null,
+          null,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "available_after_stock": {
+        "exact_ranks": [
+          null,
+          null,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "processed_stock": {
+        "exact_ranks": [
+          null,
+          null,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "processed_no_stock_control": {
+        "exact_ranks": [
+          null,
+          null,
+          null
+        ],
+        "permutation_ranks": [
+          null,
+          1,
+          null
+        ],
+        "denominator": 3,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      }
+    },
+    "official": {
+      "valid": {
+        "solved (all)": 3,
+        "solved (valid)": 3,
+        "accuracy (valid, no perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        },
+        "accuracy (valid, with perms)": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      },
+      "processed_stock": {
+        "solved (available)": 1,
+        "solved (correct)": 1,
+        "accuracy (processed, no perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "accuracy (processed, with perms)": {
+          "Top 1": "33.3",
+          "Top 2": "33.3",
+          "Top 3": "33.3",
+          "Top 4": "33.3",
+          "Top 5": "33.3"
+        }
+      }
+    }
+  },
+  "per_index": [
+    {
+      "index": 0,
+      "raw_count": 5,
+      "safe_count": 5,
+      "stage_counts": {
+        "valid": 5,
+        "canonicalized": 5,
+        "unique_before_stock": 3,
+        "available_after_stock": 0,
+        "processed_stock": 0,
+        "processed_no_stock_control": 3
+      },
+      "stage_ranks": {
+        "valid": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "canonicalized": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "unique_before_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "available_after_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_no_stock_control": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        }
+      },
+      "stock_decisions": [
+        {
+          "unique_rank_before_stock": 1,
+          "path": "{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(N[C@H](CS(C)(=O)=O)C(C)(C)C)n3)c3cc(F)cnc32)cc1','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(B3OC(C)(C)C(C)(C)O3)c3cc(F)cnc32)cc1'},{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F'}]}]}",
+          "leaves": [
+            "Cc1ccc(S(=O)(=O)n2cc(B3OC(C)(C)C(C)(C)O3)c3cc(F)cnc32)cc1",
+            "CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F"
+          ],
+          "missing_stock_leaves": [
+            "CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 2,
+          "path": "{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(N[C@H](CS(C)(=O)=O)C(C)(C)C)n3)c3cc(F)cnc32)cc1','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(S(C)(=O)=O)n3)c3cc(F)cnc32)cc1'},{'smiles':'CC(C)(C)[C@H](N)CS(C)(=O)=O'}]}]}",
+          "leaves": [
+            "Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(S(C)(=O)=O)n3)c3cc(F)cnc32)cc1",
+            "CC(C)(C)[C@H](N)CS(C)(=O)=O"
+          ],
+          "missing_stock_leaves": [
+            "Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(S(C)(=O)=O)n3)c3cc(F)cnc32)cc1",
+            "CC(C)(C)[C@H](N)CS(C)(=O)=O"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 3,
+          "path": "{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(-c3ncc(F)c(N[C@H](CS(C)(=O)=O)C(C)(C)C)n3)c3cc(F)cnc32)cc1','children':[{'smiles':'Cc1ccc(S(=O)(=O)n2cc(B3OC(C)(C)C(C)(C)O3)c3cc(F)cnc32)cc1'},{'smiles':'CC(C)(C)[C@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F'}]}]}",
+          "leaves": [
+            "Cc1ccc(S(=O)(=O)n2cc(B3OC(C)(C)C(C)(C)O3)c3cc(F)cnc32)cc1",
+            "CC(C)(C)[C@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F"
+          ],
+          "missing_stock_leaves": [
+            "CC(C)(C)[C@H](CS(C)(=O)=O)Nc1nc(Cl)ncc1F"
+          ],
+          "retained": false
+        }
+      ],
+      "official": {
+        "valid": {
+          "solved (all)": 1,
+          "solved (valid)": 1,
+          "accuracy (valid, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "accuracy (valid, with perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_stock": {
+          "solved (available)": 0,
+          "solved (correct)": 0,
+          "accuracy (processed, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "accuracy (processed, with perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "raw_count": 5,
+      "safe_count": 5,
+      "stage_counts": {
+        "valid": 5,
+        "canonicalized": 5,
+        "unique_before_stock": 3,
+        "available_after_stock": 2,
+        "processed_stock": 2,
+        "processed_no_stock_control": 3
+      },
+      "stage_ranks": {
+        "valid": {
+          "exact_ranks": [
+            3
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "canonicalized": {
+          "exact_ranks": [
+            3
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "unique_before_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "available_after_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "processed_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "processed_no_stock_control": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            1
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 1,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        }
+      },
+      "stock_decisions": [
+        {
+          "unique_rank_before_stock": 1,
+          "path": "{'smiles':'COc1ccc(F)c(-c2ccc(COc3cccc(C(CC(=O)O)C4CC4)c3)nc2CC(C)(C)C)c1','children':[{'smiles':'COC(=O)CC(c1cccc(OCc2ccc(-c3cc(OC)ccc3F)c(CC(C)(C)C)n2)c1)C1CC1','children':[{'smiles':'COC(=O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CO'},{'smiles':'O=C(O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CC1(C)OC(=O)C(C(c2cccc(O)c2)C2CC2)C(=O)O1'}]}]},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2CC(C)(C)C)c1','children':[{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2CC(C)(C)C)c1','children':[{'smiles':'CC(C)(C)C[Mg]Cl'},{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2Cl)c1','children':[{'smiles':'CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1'},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2Cl)c1','children':[{'smiles':'COC(=O)c1ccc(-c2cc(OC)ccc2F)c(Cl)n1','children':[{'smiles':'COc1ccc(F)c(B(O)O)c1'},{'smiles':'COC(=O)c1ccc(Br)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c[n+]1[O-]'},{'smiles':'O=P(Cl)(Cl)Cl'}]}]}]}]}]}]}]}]}",
+          "leaves": [
+            "CO",
+            "CC1(C)OC(=O)C(C(c2cccc(O)c2)C2CC2)C(=O)O1",
+            "CC(C)(C)C[Mg]Cl",
+            "CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1",
+            "COc1ccc(F)c(B(O)O)c1",
+            "COC(=O)c1ccc(Br)c[n+]1[O-]",
+            "O=P(Cl)(Cl)Cl"
+          ],
+          "missing_stock_leaves": [],
+          "retained": true
+        },
+        {
+          "unique_rank_before_stock": 2,
+          "path": "{'smiles':'COc1ccc(F)c(-c2ccc(COc3cccc(C(CC(=O)O)C4CC4)c3)nc2CC(C)(C)C)c1','children':[{'smiles':'CCOC(=O)CC(c1cccc(OCc2ccc(-c3cc(OC)ccc3F)c(CC(C)(C)C)n2)c1)C1CC1','children':[{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2CC(C)(C)C)c1','children':[{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2CC(C)(C)C)c1','children':[{'smiles':'CC(C)(C)C[Mg]Cl'},{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2Cl)c1','children':[{'smiles':'CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1'},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2Cl)c1','children':[{'smiles':'COC(=O)c1ccc(-c2cc(OC)ccc2F)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c[n+]1[O-]'},{'smiles':'O=P(Cl)(Cl)Cl'}]},{'smiles':'COc1ccc(F)c(B(O)O)c1'}]}]}]}]}]},{'smiles':'CCOC(=O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CCOC(=O)CC(c1cccc(OC)c1)C1CC1'}]}]}]}",
+          "leaves": [
+            "CC(C)(C)C[Mg]Cl",
+            "CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1",
+            "COC(=O)c1ccc(Br)c[n+]1[O-]",
+            "O=P(Cl)(Cl)Cl",
+            "COc1ccc(F)c(B(O)O)c1",
+            "CCOC(=O)CC(c1cccc(OC)c1)C1CC1"
+          ],
+          "missing_stock_leaves": [
+            "CCOC(=O)CC(c1cccc(OC)c1)C1CC1"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 3,
+          "path": "{'smiles':'COc1ccc(F)c(-c2ccc(COc3cccc(C(CC(=O)O)C4CC4)c3)nc2CC(C)(C)C)c1','children':[{'smiles':'CCOC(=O)CC(c1cccc(OCc2ccc(-c3cc(OC)ccc3F)c(CC(C)(C)C)n2)c1)C1CC1','children':[{'smiles':'CCOC(=O)CC(c1cccc(O)c1)C1CC1','children':[{'smiles':'CCOC(=O)CC(c1cccc(OC)c1)C1CC1','children':[{'smiles':'CCOC(=O)C=C(c1cccc(OC)c1)C1CC1','children':[{'smiles':'CCOC(=O)CP(=O)(OCC)OCC'},{'smiles':'COc1cccc(C(=O)C2CC2)c1','children':[{'smiles':'COc1cccc(Br)c1'},{'smiles':'O=C(Cl)C1CC1'}]}]}]}]},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2CC(C)(C)C)c1','children':[{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2CC(C)(C)C)c1','children':[{'smiles':'CC(C)(C)C[Mg]Cl'},{'smiles':'COc1ccc(F)c(-c2ccc(CO[Si](c3ccccc3)(c3ccccc3)C(C)(C)C)nc2Cl)c1','children':[{'smiles':'CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1'},{'smiles':'COc1ccc(F)c(-c2ccc(CO)nc2Cl)c1','children':[{'smiles':'COC(=O)c1ccc(-c2cc(OC)ccc2F)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c(Cl)n1','children':[{'smiles':'COC(=O)c1ccc(Br)c[n+]1[O-]'},{'smiles':'O=P(Cl)(Cl)Cl'}]},{'smiles':'COc1ccc(F)c(B(O)O)c1'}]}]}]}]}]}]}]}",
+          "leaves": [
+            "CCOC(=O)CP(=O)(OCC)OCC",
+            "COc1cccc(Br)c1",
+            "O=C(Cl)C1CC1",
+            "CC(C)(C)C[Mg]Cl",
+            "CC(C)(C)[Si](Cl)(c1ccccc1)c1ccccc1",
+            "COC(=O)c1ccc(Br)c[n+]1[O-]",
+            "O=P(Cl)(Cl)Cl",
+            "COc1ccc(F)c(B(O)O)c1"
+          ],
+          "missing_stock_leaves": [],
+          "retained": true
+        }
+      ],
+      "official": {
+        "valid": {
+          "solved (all)": 1,
+          "solved (valid)": 1,
+          "accuracy (valid, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          },
+          "accuracy (valid, with perms)": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        },
+        "processed_stock": {
+          "solved (available)": 1,
+          "solved (correct)": 1,
+          "accuracy (processed, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "accuracy (processed, with perms)": {
+            "Top 1": "100.0",
+            "Top 2": "100.0",
+            "Top 3": "100.0",
+            "Top 4": "100.0",
+            "Top 5": "100.0"
+          }
+        }
+      }
+    },
+    {
+      "index": 2,
+      "raw_count": 5,
+      "safe_count": 5,
+      "stage_counts": {
+        "valid": 5,
+        "canonicalized": 5,
+        "unique_before_stock": 4,
+        "available_after_stock": 0,
+        "processed_stock": 0,
+        "processed_no_stock_control": 4
+      },
+      "stage_ranks": {
+        "valid": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "canonicalized": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "unique_before_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "available_after_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_stock": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_no_stock_control": {
+          "exact_ranks": [
+            null
+          ],
+          "permutation_ranks": [
+            null
+          ],
+          "denominator": 1,
+          "exact_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "permutation_counts": {
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0
+          },
+          "exact_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "permutation_percent": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        }
+      },
+      "stock_decisions": [
+        {
+          "unique_rank_before_stock": 1,
+          "path": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CC(Br)C#N'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1'}]},{'smiles':'[N-]=[N+]=[N-]'}]}",
+          "leaves": [
+            "CC(Br)C#N",
+            "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1",
+            "[N-]=[N+]=[N-]"
+          ],
+          "missing_stock_leaves": [
+            "CC(Br)C#N",
+            "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 2,
+          "path": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1'},{'smiles':'CC(Oc1cccc(Oc2ccccc2N)c1)c1nnn[nH]1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1'}]}]}",
+          "leaves": [
+            "CCCCCCOc1ccc(C(=O)Cl)cc1",
+            "CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1"
+          ],
+          "missing_stock_leaves": [
+            "CCCCCCOc1ccc(C(=O)Cl)cc1",
+            "CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 3,
+          "path": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CC(Br)C#N'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1'}]},{'smiles':'C[Sn](C)N=[N+]=[N-]'}]}",
+          "leaves": [
+            "CC(Br)C#N",
+            "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1",
+            "C[Sn](C)N=[N+]=[N-]"
+          ],
+          "missing_stock_leaves": [
+            "CC(Br)C#N",
+            "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1",
+            "C[Sn](C)N=[N+]=[N-]"
+          ],
+          "retained": false
+        },
+        {
+          "unique_rank_before_stock": 4,
+          "path": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1'},{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2N)c1','children':[{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CC(C#N)Oc1cccc(O)c1'},{'smiles':'O=[N+]([O-])c1ccccc1F'}]}]}]},{'smiles':'C[Sn](C)(C)N=[N+]=[N-]'}]}",
+          "leaves": [
+            "CCCCCCOc1ccc(C(=O)Cl)cc1",
+            "CC(C#N)Oc1cccc(O)c1",
+            "O=[N+]([O-])c1ccccc1F",
+            "C[Sn](C)(C)N=[N+]=[N-]"
+          ],
+          "missing_stock_leaves": [
+            "CCCCCCOc1ccc(C(=O)Cl)cc1",
+            "CC(C#N)Oc1cccc(O)c1"
+          ],
+          "retained": false
+        }
+      ],
+      "official": {
+        "valid": {
+          "solved (all)": 1,
+          "solved (valid)": 1,
+          "accuracy (valid, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "accuracy (valid, with perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        },
+        "processed_stock": {
+          "solved (available)": 0,
+          "solved (correct)": 0,
+          "accuracy (processed, no perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          },
+          "accuracy (processed, with perms)": {
+            "Top 1": "0.0",
+            "Top 2": "0.0",
+            "Top 3": "0.0",
+            "Top 4": "0.0",
+            "Top 5": "0.0"
+          }
+        }
+      }
+    }
+  ],
+  "integrity": {
+    "e1_unchanged": true,
+    "e2_unchanged": true,
+    "author_source_unchanged": true,
+    "formal_plan_unchanged": true,
+    "stock_and_dataset_hash_match_audit": true,
+    "official_pickle_equals_author_function_outputs": true,
+    "no_stock_control_matches_historical_scores": true
+  },
+  "parse_errors": [],
+  "finished_utc": "2026-11-26T13:10:28.047424+00:00",
+  "output_artifacts": {
+    "aggregate/all_beam_results_NS2.pkl": "c3a73520a5733295dfc6d9bbee72223c69473696b9b5bca7d63b9780b968e619",
+    "aggregate/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "f7b937729624087860bc137190f0a4b301a116726416fe3ed4dbeaae62437627",
+    "aggregate/top_k_accuracy_true_reacs=False_stock=True.yaml": "1214fd5ddbe7181a51bdb3e8f64076e68c622e40cf8559784825f53f2e5419b4",
+    "aggregate/top_k_accuracy_valid.yaml": "fce643a40993f2220ed12169ba320a8028888810c55e159dc3a6ec8c885e2849",
+    "aggregate/unique_paths_NS2n.pkl": "c1f7365e19c5de1eaba5aa2d811e49b79db67326fd50ea8915350dd323d26fd9",
+    "aggregate/valid_paths_NS2n.pkl": "c264a414f90fd5b962989cb1538c9bb8730c3c22cb9437914dbedc70f0a08413",
+    "candidate-stages.json": "b56ce89be2917038b9696f81263049e43680d1300eaa8ecb9e27fb4ff3cba5f7",
+    "index-000/all_beam_results_NS2.pkl": "0a7f9854f3f99727b7df9af33f090d21ba46589b70a483f5158cebbf4605a80c",
+    "index-000/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "6c7c0b195363c1d9167eecaa7846c373f25f130a580b970f348fcae52be98ccc",
+    "index-000/top_k_accuracy_true_reacs=False_stock=True.yaml": "e84b8b9fd5e644064884a24d8be37c3d939e20d466a87e8a5e1f5d44a64f3877",
+    "index-000/top_k_accuracy_valid.yaml": "54ccb4e9e3350e35c2dc674f237853b8e4bdb0a1756d8d5529a1a80980cd52b7",
+    "index-000/unique_paths_NS2n.pkl": "296a8239b8cca99757ec435a48c093b05307e789d226574fce6af9ddac877840",
+    "index-000/valid_paths_NS2n.pkl": "868e01df0f4f5c7cbe2348f096566f3300adc019aaa2cf29d288acb12a6e92de",
+    "index-001/all_beam_results_NS2.pkl": "58ccdc90919e9451f6c99b6dcedbe7a00d3044d40b0ed9c05b883d27350e1c95",
+    "index-001/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "e4baa5852b3403c52990e154a05053b2e5d29822d94a970863b29af9830752c7",
+    "index-001/top_k_accuracy_true_reacs=False_stock=True.yaml": "de2e79e4ba07fd1dd953ca676e4efdef136313ca0a76a5172651003f766bcffe",
+    "index-001/top_k_accuracy_valid.yaml": "bb207f05e95adaf126c8f33fd34d6142cff71692b31163252bf2c6888d9def61",
+    "index-001/unique_paths_NS2n.pkl": "ac10cbc564175c321d47f194a4b4e249f47a6bc6596a3184d680ee6707ad54ac",
+    "index-001/valid_paths_NS2n.pkl": "bf5150073c076fc11460c9fa7cec90c42b0cc3e0b1aa61a9dfd1560d15ff462e",
+    "index-002/all_beam_results_NS2.pkl": "7c20f930ac28d4ec470173cbbdf34de81317b6b4b963442e3326a18cdc276426",
+    "index-002/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "6c7c0b195363c1d9167eecaa7846c373f25f130a580b970f348fcae52be98ccc",
+    "index-002/top_k_accuracy_true_reacs=False_stock=True.yaml": "e84b8b9fd5e644064884a24d8be37c3d939e20d466a87e8a5e1f5d44a64f3877",
+    "index-002/top_k_accuracy_valid.yaml": "54ccb4e9e3350e35c2dc674f237853b8e4bdb0a1756d8d5529a1a80980cd52b7",
+    "index-002/unique_paths_NS2n.pkl": "8ac0340a1a84ff219a881ceca5bdadc30c9d81ad148f2abcef8ac8825e14b93d",
+    "index-002/valid_paths_NS2n.pkl": "1aeb367c8b0f05bc832a9050ce8117815292ce5132cf3f260c148ad0012061c4",
+    "input-references.json": "ead5b65be56cc6fe34a2008b9b075a19240443a5f45d2c756b804ea88089e88e",
+    "protected-input-snapshots.json": "9c9a61109848f206c2b78286ec10bfa7572d52ee3e5e950a4f361278c6e35a1e",
+    "saved-raw-candidates-with-scores.json": "e155dd3eab59f7a4de0b1d41ebd83f02406321453678333ab865e3908ba0b381",
+    "scores.json": "d5dd07c3740c2bb217123f95e8984fe074ae275afc7e2514c0180efa5c112f93"
+  }
+}

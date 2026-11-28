@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-26",
+  "status": "STATIC_AUDIT_ONLY_NOT_RUNTIME_PASS",
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "source_worktree_clean_observed": true,
+  "publication_evidence": {
+    "file": "paper/author-copy-extracted/pages/page_0003.txt",
+    "lines": "1-20,48-55",
+    "beam_width": 50,
+    "filter_description": "SMILES validity and canonicalization, stock membership, removal of repetitions including permutations; compare remaining candidates with experimental route",
+    "stock_definition": "All leaves in n1 or n5, respectively"
+  },
+  "implementation_evidence": {
+    "file": "source/src/directmultistep/generation/eval.py",
+    "valid_accuracy_lines": "212-246",
+    "processed_accuracy_lines": "249-326",
+    "processed_order": ["canonicalize", "permutation-aware deduplication", "stock filter if enabled", "product and optionally supplied reactant filter", "exact and permutation matching"],
+    "default_check_true_reacs": true,
+    "default_check_stock": true,
+    "stock_path_pattern": "data_path/paroutes/{n1,n5}-stock.txt",
+    "matching_file": "source/src/directmultistep/utils/post_process.py",
+    "matching_lines": "54-95",
+    "rank": "1-based position among candidates after the selected processing stage",
+    "formatted_top_k": "percentage strings, one decimal by default; preserve raw match ranks separately"
+  },
+  "explorer_xl_smoke_requirements": {
+    "beam_width": 5,
+    "check_true_reacs": false,
+    "check_stock_if_not_verified": false,
+    "save_raw_scores_before_filter": true,
+    "save_exact_and_permutation_match_ranks": true,
+    "denominator_including_failure": 1,
+    "not_comparable_to_publication": true
+  },
+  "paper_plot_source_trace": {
+    "file": "source/src/directmultistep/analysis/paper/linear_vs_convergent.py",
+    "lines": "44-50,94-100,211-236,604-633",
+    "observed": "Plot config defaults stock=True and sets true_reacs=False for nosm; RouteAnalyzer takes permutation match ranks for all/convergent/non_convergent TopK.",
+    "limitation": "Fixed-tag plot source is supporting evidence, not proof of final publication commit equivalence."
+  },
+  "remaining_formal_gates": ["Full data/stock hashes and version equivalence", "Published checkpoint mapping", "Publication headline metric mapping still needs final-version evidence despite fixed-tag permutation plot trace", "Full beam50 evaluation only after protocol and resource approval"]
+}

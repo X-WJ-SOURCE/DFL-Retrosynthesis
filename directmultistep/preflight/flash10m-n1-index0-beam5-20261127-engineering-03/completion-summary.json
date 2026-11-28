@@ -1,0 +1,174 @@
+{
+  "status": "PASS_ENGINEERING_INFER",
+  "formal_numerical_gate": "BLOCKED",
+  "conditions": {
+    "dataset": "n1",
+    "index": 0,
+    "seed": 42,
+    "beam": 5,
+    "device": "cpu",
+    "threads": 4,
+    "model": "flash",
+    "preset": "flash_10M",
+    "n_steps": 8,
+    "starting_material": null,
+    "check_true_reacs": false,
+    "check_stock": true,
+    "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt",
+    "stock_sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+    "dataset_sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+    "denominator": 1,
+    "conditioning": "target + true reference step count; no starting material"
+  },
+  "generation_calls": 1,
+  "generation_seconds": 137.298924875,
+  "checkpoint": {
+    "source_script": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/download_files.sh",
+    "source_script_sha256": "b08b30e4326df113d6404b0c0bd8af8639fe478bf9f56b88cbe1083be7f4efb9",
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+    "expected_bytes_from_prior_evidence": 39498716,
+    "started_utc": "2026-11-27T06:47:41.250990+00:00",
+    "hash_scope": "Locally computed SHA256 for provenance/integrity; NOT an official published checksum.",
+    "bounded_client_change": {
+      "evidence": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-02/network-diagnostic.json",
+      "sha256": "5b81b7970567be445c6e1f4d330b78a0a6743a7ef4f601a2c470d3dc45a24ecc",
+      "reason": "Python urllib HEAD returned403; one HEAD per Windows/WSL curl succeeded200 with exact length. Use official downloader curl client, one GET only."
+    },
+    "get": {
+      "argv": [
+        "curl",
+        "--fail",
+        "--silent",
+        "--show-error",
+        "--connect-timeout",
+        "20",
+        "--max-time",
+        "180",
+        "--retry",
+        "0",
+        "--max-filesize",
+        "39498716",
+        "--dump-header",
+        "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/download-get-headers.txt",
+        "--output",
+        "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/flash.ckpt",
+        "--write-out",
+        "%{http_code} %{size_download} %{url_effective}",
+        "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt"
+      ],
+      "exit_code": 0,
+      "stdout": "200 39498716 https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+      "stderr": "",
+      "finished_utc": "2026-11-27T06:47:56.237412+00:00"
+    },
+    "actual_bytes": 39498716,
+    "sha256": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1",
+    "finished_utc": "2026-11-27T06:47:56.732449+00:00",
+    "exact_length_pass": true,
+    "zip_integrity": {
+      "bad_member": null,
+      "members": 209,
+      "crc_pass": true
+    }
+  },
+  "tensor_audit": {
+    "load": "torch.load(map_location=cpu, weights_only=True)",
+    "layers": {
+      "encoder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "preset": "flash_10M",
+    "preset_sha256": "fdb6a4d0521b0ddf15904e1c9ff205334fec1c344903d90c1d39ccff2a8dc08a",
+    "key_count": 205,
+    "keys_exact": true,
+    "strict": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "parameters": 9857333,
+    "checkpoint_sha256": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1",
+    "device": "cpu",
+    "status": "PASS"
+  },
+  "counts": {
+    "valid": [
+      3
+    ],
+    "canonicalized": [
+      3
+    ],
+    "unique_before_stock": [
+      2
+    ],
+    "available_after_stock": [
+      1
+    ],
+    "processed_stock": [
+      1
+    ]
+  },
+  "raw_scores_author_order": [
+    {
+      "rank": 1,
+      "score": -7.477840900421143
+    },
+    {
+      "rank": 2,
+      "score": -7.907538890838623
+    },
+    {
+      "rank": 3,
+      "score": -7.898722171783447
+    },
+    {
+      "rank": 4,
+      "score": -8.995538711547852
+    },
+    {
+      "rank": 5,
+      "score": -9.114909172058105
+    }
+  ],
+  "ranking_order_note": "Preserve author decode order; raw scores are not independently resorted. Stages preserve surviving order.",
+  "parse_invalid_raw_ranks": [
+    3,
+    4
+  ],
+  "final_exact_ranks": [
+    null
+  ],
+  "final_permutation_ranks": [
+    null
+  ],
+  "reference_matches_top1_to5": "0/1 for both exact and permutation; survivor count1 is not reference success",
+  "resource_usage": {
+    "user_seconds": 548.335754,
+    "system_seconds": 14.289323,
+    "max_rss_kib": 519444
+  },
+  "exit_codes": {
+    "acquire": 0,
+    "infer": 0
+  },
+  "protected_assets_unchanged": true,
+  "limitations": [
+    "Engineering single sample only, not published-equivalent evaluation.",
+    "Checkpoint-to-publication epoch/conditions identity is not established.",
+    "Beam5, denominator1; formal evaluation requires frozen beam50 and protocol.",
+    "Flash uses true step count; prior Explorer XL has no step input. No cross-model numerical comparison."
+  ],
+  "source_equivalence_receipt": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261127-flash-source-equivalence.json"
+}

@@ -1,0 +1,102 @@
+{
+  "temporary_original": {
+    "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\dms-audit-ac42769d-70db-4b48-9435-5b11c2ff0dbe.tar.gz",
+    "bytes": 19312315,
+    "sha256": "4fc665d7a7f3ece4392282dced7c0fbfac0896d8f7661d238916c2776e47ded1",
+    "md5": "9ab659059db8b6c3e4a8b0a27e0c9677",
+    "crc32": "d96f7a8c",
+    "mtime_ns": 1795590547234366000
+  },
+  "retained_temporary_original": true,
+  "copy": {
+    "path": "D:\\LatentState-assets\\directmultistep-reproduction\\downloads\\dms-audit-ac42769d-70db-4b48-9435-5b11c2ff0dbe.tar.gz",
+    "bytes": 19312315,
+    "sha256": "4fc665d7a7f3ece4392282dced7c0fbfac0896d8f7661d238916c2776e47ded1",
+    "md5": "9ab659059db8b6c3e4a8b0a27e0c9677",
+    "crc32": "d96f7a8c",
+    "mtime_ns": 1795592237078918200
+  },
+  "gzip_stream": {
+    "bytes": 184880128,
+    "sha256": "812485025b47661a42ac745830ff24a21ca67a6b88d761a6f07cbb88e33de901",
+    "md5": "3dc2bd3dd75524d3fded5f0ee7af7a5b",
+    "crc32": "5dcb4033"
+  },
+  "member_count": 8,
+  "members": [
+    {
+      "name": "n1+n5_dataset_nperms=1_nsms=1.pkl",
+      "bytes": 8543572,
+      "type": "0",
+      "linkname": "",
+      "sha256": "91d9671af97d588ccda106699719052d50f926515b8a44786cfb8f8e8cc80e47",
+      "md5": "9c255b1247a278b2783914610f3aeda1",
+      "crc32": "489abf85"
+    },
+    {
+      "name": "n1_dataset_nperms=1_nsms=1.pkl",
+      "bytes": 3951083,
+      "type": "0",
+      "linkname": "",
+      "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+      "md5": "34d5d628e8d37f1ce3eb5f0c23cd849d",
+      "crc32": "b6de28f8"
+    },
+    {
+      "name": "n1_shuffled_seed42_n500.pkl",
+      "bytes": 197999,
+      "type": "0",
+      "linkname": "",
+      "sha256": "6cc1e85a8dfaf666da474af55fc77bdb24ecb56abc39113311e63264f77f33ce",
+      "md5": "5c1a6adb6931b170f7e9b246a31706d7",
+      "crc32": "e4a3e923"
+    },
+    {
+      "name": "n1_shuffled_seed42_n500_subset50_seed1337.pkl",
+      "bytes": 19335,
+      "type": "0",
+      "linkname": "",
+      "sha256": "01146d72e80b93cb29f6538abbd47858b1a435bfb374e4a9e3fb417db2f9727f",
+      "md5": "6f0b86edfd71bdcc4f79b933c396ea71",
+      "crc32": "23dbae85"
+    },
+    {
+      "name": "n5_dataset_nperms=1_nsms=1.pkl",
+      "bytes": 4592499,
+      "type": "0",
+      "linkname": "",
+      "sha256": "95d6cd89af2abb34fb23ac2641617a9d91b17bc67b6206a1fcfbf23f2d5d03c7",
+      "md5": "c48c866fee129688e6b172e1faa1cbcc",
+      "crc32": "9d35862b"
+    },
+    {
+      "name": "n5_shuffled_seed42_n500.pkl",
+      "bytes": 229138,
+      "type": "0",
+      "linkname": "",
+      "sha256": "df5b1d9f6651069e25c07cc065b9fc8c3120fabf61d7f1c0974ae6572b5ef0f6",
+      "md5": "00566f9eb727c116766ae98410a9726e",
+      "crc32": "d14e83a1"
+    },
+    {
+      "name": "n5_shuffled_seed42_n500_subset50_seed42.pkl",
+      "bytes": 24211,
+      "type": "0",
+      "linkname": "",
+      "sha256": "7fec897f7d28e2215ea6f4e48e4dc710ae1310eb53d18ba07255dfd13ea5fd3b",
+      "md5": "593a53ab69857240347373b39f027cf6",
+      "crc32": "34cf5f42"
+    },
+    {
+      "name": "unique_dataset_nperms=3_nsms=all_noboth.pkl",
+      "bytes": 167315565,
+      "type": "0",
+      "linkname": "",
+      "sha256": "bcf4f72e3065368b48e479338c16695725b22c3f366c8a30f28bbb47dbf50694",
+      "md5": "012f4d10589097e29158679792dfd880",
+      "crc32": "4b0a59be"
+    }
+  ],
+  "extracted_to_filesystem": false,
+  "executed_archive_content": false
+}

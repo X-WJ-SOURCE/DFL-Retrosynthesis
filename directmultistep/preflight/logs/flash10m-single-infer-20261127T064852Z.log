@@ -1,0 +1,931 @@
+/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/lib/python3.11/site-packages/lightning/fabric/__init__.py:41: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+The model has 9,857,333 trainable parameters
+2026-11-27 14:50:06 [INFO] directmultistep: Generating routes with beam size 5. The progress bar may end early if all beams find end token.
+
+  0%|          | 0/1003 [00:00<?, ?it/s]
+  0%|          | 1/1003 [00:00<01:40,  9.93it/s]
+  0%|          | 2/1003 [00:00<01:48,  9.26it/s]
+  0%|          | 4/1003 [00:00<01:23, 12.03it/s]
+  1%|          | 6/1003 [00:00<01:21, 12.27it/s]
+  1%|          | 8/1003 [00:00<01:16, 13.09it/s]
+  1%|          | 10/1003 [00:00<01:15, 13.15it/s]
+  1%|          | 12/1003 [00:00<01:14, 13.32it/s]
+  1%|▏         | 14/1003 [00:01<01:13, 13.38it/s]
+  2%|▏         | 16/1003 [00:01<01:13, 13.48it/s]
+  2%|▏         | 18/1003 [00:01<01:14, 13.23it/s]
+  2%|▏         | 20/1003 [00:01<01:15, 12.95it/s]
+  2%|▏         | 22/1003 [00:01<01:15, 12.99it/s]
+  2%|▏         | 24/1003 [00:01<01:16, 12.80it/s]
+  3%|▎         | 26/1003 [00:02<01:18, 12.41it/s]
+  3%|▎         | 28/1003 [00:02<01:17, 12.51it/s]
+  3%|▎         | 30/1003 [00:02<01:18, 12.39it/s]
+  3%|▎         | 32/1003 [00:02<01:22, 11.83it/s]
+  3%|▎         | 34/1003 [00:02<01:28, 10.89it/s]
+  4%|▎         | 36/1003 [00:02<01:31, 10.62it/s]
+  4%|▍         | 38/1003 [00:03<01:31, 10.49it/s]
+  4%|▍         | 40/1003 [00:03<01:30, 10.65it/s]
+  4%|▍         | 42/1003 [00:03<01:32, 10.43it/s]
+  4%|▍         | 44/1003 [00:03<01:31, 10.43it/s]
+  5%|▍         | 46/1003 [00:03<01:35, 10.05it/s]
+  5%|▍         | 48/1003 [00:04<01:37,  9.77it/s]
+  5%|▍         | 49/1003 [00:04<01:37,  9.80it/s]
+  5%|▍         | 50/1003 [00:04<01:38,  9.72it/s]
+  5%|▌         | 52/1003 [00:04<01:36,  9.83it/s]
+  5%|▌         | 53/1003 [00:04<01:36,  9.86it/s]
+  5%|▌         | 54/1003 [00:04<01:37,  9.73it/s]
+  5%|▌         | 55/1003 [00:04<01:39,  9.50it/s]
+  6%|▌         | 56/1003 [00:05<01:41,  9.37it/s]
+  6%|▌         | 57/1003 [00:05<01:45,  8.98it/s]
+  6%|▌         | 58/1003 [00:05<01:45,  8.95it/s]
+  6%|▌         | 59/1003 [00:05<01:43,  9.14it/s]
+  6%|▌         | 60/1003 [00:05<01:45,  8.97it/s]
+  6%|▌         | 61/1003 [00:05<01:46,  8.83it/s]
+  6%|▌         | 62/1003 [00:05<01:48,  8.65it/s]
+  6%|▋         | 63/1003 [00:05<01:48,  8.68it/s]
+  6%|▋         | 64/1003 [00:05<01:56,  8.06it/s]
+  6%|▋         | 65/1003 [00:06<01:59,  7.82it/s]
+  7%|▋         | 66/1003 [00:06<01:57,  7.99it/s]
+  7%|▋         | 67/1003 [00:06<02:00,  7.76it/s]
+  7%|▋         | 68/1003 [00:06<02:01,  7.71it/s]
+  7%|▋         | 69/1003 [00:06<01:58,  7.86it/s]
+  7%|▋         | 70/1003 [00:06<01:52,  8.31it/s]
+  7%|▋         | 71/1003 [00:06<01:52,  8.26it/s]
+  7%|▋         | 72/1003 [00:06<01:50,  8.42it/s]
+  7%|▋         | 73/1003 [00:07<01:53,  8.17it/s]
+  7%|▋         | 74/1003 [00:07<01:56,  8.00it/s]
+  7%|▋         | 75/1003 [00:07<01:53,  8.16it/s]
+  8%|▊         | 76/1003 [00:07<01:49,  8.43it/s]
+  8%|▊         | 77/1003 [00:07<01:49,  8.43it/s]
+  8%|▊         | 78/1003 [00:07<01:54,  8.05it/s]
+  8%|▊         | 79/1003 [00:07<01:58,  7.81it/s]
+  8%|▊         | 80/1003 [00:07<01:57,  7.87it/s]
+  8%|▊         | 81/1003 [00:08<01:53,  8.14it/s]
+  8%|▊         | 82/1003 [00:08<01:53,  8.13it/s]
+  8%|▊         | 83/1003 [00:08<01:50,  8.34it/s]
+  8%|▊         | 84/1003 [00:08<01:53,  8.13it/s]
+  8%|▊         | 85/1003 [00:08<01:50,  8.28it/s]
+  9%|▊         | 86/1003 [00:08<01:54,  8.01it/s]
+  9%|▊         | 87/1003 [00:08<01:54,  8.01it/s]
+  9%|▉         | 88/1003 [00:08<01:54,  8.00it/s]
+  9%|▉         | 89/1003 [00:09<01:58,  7.73it/s]
+  9%|▉         | 90/1003 [00:09<01:58,  7.68it/s]
+  9%|▉         | 91/1003 [00:09<01:54,  7.94it/s]
+  9%|▉         | 92/1003 [00:09<01:53,  8.01it/s]
+  9%|▉         | 93/1003 [00:09<01:59,  7.61it/s]
+  9%|▉         | 94/1003 [00:09<02:00,  7.52it/s]
+  9%|▉         | 95/1003 [00:09<02:02,  7.41it/s]
+ 10%|▉         | 96/1003 [00:10<02:03,  7.35it/s]
+ 10%|▉         | 97/1003 [00:10<02:03,  7.34it/s]
+ 10%|▉         | 98/1003 [00:10<02:01,  7.45it/s]
+ 10%|▉         | 99/1003 [00:10<01:59,  7.59it/s]
+ 10%|▉         | 100/1003 [00:10<02:01,  7.45it/s]
+ 10%|█         | 101/1003 [00:10<02:02,  7.37it/s]
+ 10%|█         | 102/1003 [00:10<02:01,  7.39it/s]
+ 10%|█         | 103/1003 [00:10<02:04,  7.23it/s]
+ 10%|█         | 104/1003 [00:11<02:06,  7.13it/s]
+ 10%|█         | 105/1003 [00:11<02:06,  7.08it/s]
+ 11%|█         | 106/1003 [00:11<02:04,  7.22it/s]
+ 11%|█         | 107/1003 [00:11<02:05,  7.13it/s]
+ 11%|█         | 108/1003 [00:11<02:04,  7.17it/s]
+ 11%|█         | 109/1003 [00:11<02:07,  7.01it/s]
+ 11%|█         | 110/1003 [00:11<02:08,  6.94it/s]
+ 11%|█         | 111/1003 [00:12<02:13,  6.67it/s]
+ 11%|█         | 112/1003 [00:12<02:11,  6.79it/s]
+ 11%|█▏        | 113/1003 [00:12<02:11,  6.78it/s]
+ 11%|█▏        | 114/1003 [00:12<02:08,  6.92it/s]
+ 11%|█▏        | 115/1003 [00:12<02:05,  7.08it/s]
+ 12%|█▏        | 116/1003 [00:12<02:04,  7.12it/s]
+ 12%|█▏        | 117/1003 [00:12<02:05,  7.05it/s]
+ 12%|█▏        | 118/1003 [00:13<02:07,  6.96it/s]
+ 12%|█▏        | 119/1003 [00:13<02:08,  6.86it/s]
+ 12%|█▏        | 120/1003 [00:13<02:10,  6.76it/s]
+ 12%|█▏        | 121/1003 [00:13<02:15,  6.51it/s]
+ 12%|█▏        | 122/1003 [00:13<02:11,  6.68it/s]
+ 12%|█▏        | 123/1003 [00:13<02:09,  6.78it/s]
+ 12%|█▏        | 124/1003 [00:14<02:11,  6.71it/s]
+ 12%|█▏        | 125/1003 [00:14<02:10,  6.74it/s]
+ 13%|█▎        | 126/1003 [00:14<02:10,  6.72it/s]
+ 13%|█▎        | 127/1003 [00:14<02:13,  6.57it/s]
+ 13%|█▎        | 128/1003 [00:14<02:14,  6.50it/s]
+ 13%|█▎        | 129/1003 [00:14<02:17,  6.36it/s]
+ 13%|█▎        | 130/1003 [00:14<02:18,  6.32it/s]
+ 13%|█▎        | 131/1003 [00:15<02:16,  6.37it/s]
+ 13%|█▎        | 132/1003 [00:15<02:16,  6.38it/s]
+ 13%|█▎        | 133/1003 [00:15<02:16,  6.39it/s]
+ 13%|█▎        | 134/1003 [00:15<02:19,  6.24it/s]
+ 13%|█▎        | 135/1003 [00:15<02:23,  6.06it/s]
+ 14%|█▎        | 136/1003 [00:15<02:22,  6.09it/s]
+ 14%|█▎        | 137/1003 [00:16<02:23,  6.02it/s]
+ 14%|█▍        | 138/1003 [00:16<02:23,  6.01it/s]
+ 14%|█▍        | 139/1003 [00:16<02:21,  6.10it/s]
+ 14%|█▍        | 140/1003 [00:16<02:19,  6.20it/s]
+ 14%|█▍        | 141/1003 [00:16<02:19,  6.18it/s]
+ 14%|█▍        | 142/1003 [00:16<02:17,  6.28it/s]
+ 14%|█▍        | 143/1003 [00:17<02:16,  6.31it/s]
+ 14%|█▍        | 144/1003 [00:17<02:20,  6.13it/s]
+ 14%|█▍        | 145/1003 [00:17<02:19,  6.17it/s]
+ 15%|█▍        | 146/1003 [00:17<02:22,  6.01it/s]
+ 15%|█▍        | 147/1003 [00:17<02:25,  5.90it/s]
+ 15%|█▍        | 148/1003 [00:17<02:28,  5.75it/s]
+ 15%|█▍        | 149/1003 [00:18<02:30,  5.66it/s]
+ 15%|█▍        | 150/1003 [00:18<02:27,  5.78it/s]
+ 15%|█▌        | 151/1003 [00:18<02:27,  5.79it/s]
+ 15%|█▌        | 152/1003 [00:18<02:27,  5.78it/s]
+ 15%|█▌        | 153/1003 [00:18<02:30,  5.64it/s]
+ 15%|█▌        | 154/1003 [00:18<02:27,  5.74it/s]
+ 15%|█▌        | 155/1003 [00:19<02:29,  5.66it/s]
+ 16%|█▌        | 156/1003 [00:19<02:32,  5.54it/s]
+ 16%|█▌        | 157/1003 [00:19<02:29,  5.67it/s]
+ 16%|█▌        | 158/1003 [00:19<02:27,  5.72it/s]
+ 16%|█▌        | 159/1003 [00:19<02:30,  5.60it/s]
+ 16%|█▌        | 160/1003 [00:20<02:31,  5.58it/s]
+ 16%|█▌        | 161/1003 [00:20<02:33,  5.49it/s]
+ 16%|█▌        | 162/1003 [00:20<02:32,  5.52it/s]
+ 16%|█▋        | 163/1003 [00:20<02:28,  5.64it/s]
+ 16%|█▋        | 164/1003 [00:20<02:30,  5.56it/s]
+ 16%|█▋        | 165/1003 [00:20<02:31,  5.52it/s]
+ 17%|█▋        | 166/1003 [00:21<02:38,  5.28it/s]
+ 17%|█▋        | 167/1003 [00:21<02:36,  5.33it/s]
+ 17%|█▋        | 168/1003 [00:21<02:38,  5.26it/s]
+ 17%|█▋        | 169/1003 [00:21<02:36,  5.33it/s]
+ 17%|█▋        | 170/1003 [00:21<02:35,  5.36it/s]
+ 17%|█▋        | 171/1003 [00:22<02:30,  5.54it/s]
+ 17%|█▋        | 172/1003 [00:22<02:36,  5.31it/s]
+ 17%|█▋        | 173/1003 [00:22<02:31,  5.46it/s]
+ 17%|█▋        | 174/1003 [00:22<02:31,  5.48it/s]
+ 17%|█▋        | 175/1003 [00:22<02:33,  5.40it/s]
+ 18%|█▊        | 176/1003 [00:23<02:35,  5.32it/s]
+ 18%|█▊        | 177/1003 [00:23<02:32,  5.42it/s]
+ 18%|█▊        | 178/1003 [00:23<02:33,  5.37it/s]
+ 18%|█▊        | 179/1003 [00:23<02:30,  5.49it/s]
+ 18%|█▊        | 180/1003 [00:23<02:31,  5.42it/s]
+ 18%|█▊        | 181/1003 [00:23<02:35,  5.27it/s]
+ 18%|█▊        | 182/1003 [00:24<02:36,  5.25it/s]
+ 18%|█▊        | 183/1003 [00:24<02:38,  5.18it/s]
+ 18%|█▊        | 184/1003 [00:24<02:37,  5.20it/s]
+ 18%|█▊        | 185/1003 [00:24<02:35,  5.26it/s]
+ 19%|█▊        | 186/1003 [00:24<02:39,  5.13it/s]
+ 19%|█▊        | 187/1003 [00:25<02:39,  5.10it/s]
+ 19%|█▊        | 188/1003 [00:25<02:40,  5.08it/s]
+ 19%|█▉        | 189/1003 [00:25<02:41,  5.05it/s]
+ 19%|█▉        | 190/1003 [00:25<02:38,  5.12it/s]
+ 19%|█▉        | 191/1003 [00:25<02:38,  5.13it/s]
+ 19%|█▉        | 192/1003 [00:26<02:38,  5.12it/s]
+ 19%|█▉        | 193/1003 [00:26<02:37,  5.16it/s]
+ 19%|█▉        | 194/1003 [00:26<02:39,  5.07it/s]
+ 19%|█▉        | 195/1003 [00:26<02:43,  4.95it/s]
+ 20%|█▉        | 196/1003 [00:26<02:44,  4.91it/s]
+ 20%|█▉        | 197/1003 [00:27<02:43,  4.92it/s]
+ 20%|█▉        | 198/1003 [00:27<02:41,  4.98it/s]
+ 20%|█▉        | 199/1003 [00:27<02:39,  5.05it/s]
+ 20%|█▉        | 200/1003 [00:27<02:39,  5.02it/s]
+ 20%|██        | 201/1003 [00:27<02:42,  4.92it/s]
+ 20%|██        | 202/1003 [00:28<02:42,  4.92it/s]
+ 20%|██        | 203/1003 [00:28<02:46,  4.79it/s]
+ 20%|██        | 204/1003 [00:28<02:48,  4.73it/s]
+ 20%|██        | 205/1003 [00:28<03:04,  4.33it/s]
+ 21%|██        | 206/1003 [00:29<03:01,  4.39it/s]
+ 21%|██        | 207/1003 [00:29<03:00,  4.42it/s]
+ 21%|██        | 208/1003 [00:29<02:53,  4.57it/s]
+ 21%|██        | 209/1003 [00:29<02:51,  4.62it/s]
+ 21%|██        | 210/1003 [00:29<02:58,  4.45it/s]
+ 21%|██        | 211/1003 [00:30<02:54,  4.54it/s]
+ 21%|██        | 212/1003 [00:30<02:53,  4.57it/s]
+ 21%|██        | 213/1003 [00:30<02:51,  4.61it/s]
+ 21%|██▏       | 214/1003 [00:30<02:53,  4.55it/s]
+ 21%|██▏       | 215/1003 [00:31<02:51,  4.59it/s]
+ 22%|██▏       | 216/1003 [00:31<02:51,  4.60it/s]
+ 22%|██▏       | 217/1003 [00:31<02:52,  4.56it/s]
+ 22%|██▏       | 218/1003 [00:31<02:52,  4.54it/s]
+ 22%|██▏       | 219/1003 [00:31<02:53,  4.52it/s]
+ 22%|██▏       | 220/1003 [00:32<02:53,  4.52it/s]
+ 22%|██▏       | 221/1003 [00:32<02:51,  4.55it/s]
+ 22%|██▏       | 222/1003 [00:32<02:53,  4.51it/s]
+ 22%|██▏       | 223/1003 [00:32<02:52,  4.52it/s]
+ 22%|██▏       | 224/1003 [00:33<02:51,  4.54it/s]
+ 22%|██▏       | 225/1003 [00:33<02:52,  4.51it/s]
+ 23%|██▎       | 226/1003 [00:33<02:56,  4.41it/s]
+ 23%|██▎       | 227/1003 [00:33<02:53,  4.47it/s]
+ 23%|██▎       | 228/1003 [00:33<02:54,  4.45it/s]
+ 23%|██▎       | 229/1003 [00:34<02:56,  4.38it/s]
+ 23%|██▎       | 230/1003 [00:34<03:00,  4.29it/s]
+ 23%|██▎       | 231/1003 [00:34<03:02,  4.23it/s]
+ 23%|██▎       | 232/1003 [00:34<02:59,  4.29it/s]
+ 23%|██▎       | 233/1003 [00:35<03:00,  4.27it/s]
+ 23%|██▎       | 234/1003 [00:35<03:03,  4.19it/s]
+ 23%|██▎       | 235/1003 [00:35<02:59,  4.28it/s]
+ 24%|██▎       | 236/1003 [00:35<03:00,  4.24it/s]
+ 24%|██▎       | 237/1003 [00:36<03:01,  4.23it/s]
+ 24%|██▎       | 238/1003 [00:36<03:06,  4.09it/s]
+ 24%|██▍       | 239/1003 [00:36<03:06,  4.09it/s]
+ 24%|██▍       | 240/1003 [00:36<03:09,  4.02it/s]
+ 24%|██▍       | 241/1003 [00:37<03:13,  3.95it/s]
+ 24%|██▍       | 242/1003 [00:37<03:08,  4.03it/s]
+ 24%|██▍       | 243/1003 [00:37<03:06,  4.09it/s]
+ 24%|██▍       | 244/1003 [00:37<03:06,  4.06it/s]
+ 24%|██▍       | 245/1003 [00:38<03:05,  4.09it/s]
+ 25%|██▍       | 246/1003 [00:38<03:06,  4.05it/s]
+ 25%|██▍       | 247/1003 [00:38<03:09,  4.00it/s]
+ 25%|██▍       | 248/1003 [00:38<03:08,  3.99it/s]
+ 25%|██▍       | 249/1003 [00:39<03:16,  3.84it/s]
+ 25%|██▍       | 250/1003 [00:39<03:17,  3.82it/s]
+ 25%|██▌       | 251/1003 [00:39<03:13,  3.89it/s]
+ 25%|██▌       | 252/1003 [00:39<03:12,  3.90it/s]
+ 25%|██▌       | 253/1003 [00:40<03:08,  3.98it/s]
+ 25%|██▌       | 254/1003 [00:40<03:10,  3.92it/s]
+ 25%|██▌       | 255/1003 [00:40<03:11,  3.91it/s]
+ 26%|██▌       | 256/1003 [00:40<03:15,  3.82it/s]
+ 26%|██▌       | 257/1003 [00:41<03:16,  3.79it/s]
+ 26%|██▌       | 258/1003 [00:41<03:18,  3.75it/s]
+ 26%|██▌       | 259/1003 [00:41<03:20,  3.72it/s]
+ 26%|██▌       | 260/1003 [00:41<03:16,  3.77it/s]
+ 26%|██▌       | 261/1003 [00:42<03:20,  3.71it/s]
+ 26%|██▌       | 262/1003 [00:42<03:12,  3.84it/s]
+ 26%|██▌       | 263/1003 [00:42<03:08,  3.94it/s]
+ 26%|██▋       | 264/1003 [00:42<03:05,  3.98it/s]
+ 26%|██▋       | 265/1003 [00:43<03:02,  4.04it/s]
+ 27%|██▋       | 266/1003 [00:43<03:01,  4.07it/s]
+ 27%|██▋       | 267/1003 [00:43<03:02,  4.04it/s]
+ 27%|██▋       | 268/1003 [00:43<03:02,  4.02it/s]
+ 27%|██▋       | 269/1003 [00:44<03:03,  4.01it/s]
+ 27%|██▋       | 270/1003 [00:44<03:06,  3.94it/s]
+ 27%|██▋       | 271/1003 [00:44<03:03,  4.00it/s]
+ 27%|██▋       | 272/1003 [00:44<03:07,  3.91it/s]
+ 27%|██▋       | 273/1003 [00:45<03:09,  3.85it/s]
+ 27%|██▋       | 274/1003 [00:45<03:07,  3.88it/s]
+ 27%|██▋       | 275/1003 [00:45<03:08,  3.87it/s]
+ 28%|██▊       | 276/1003 [00:46<03:04,  3.93it/s]
+ 28%|██▊       | 277/1003 [00:46<03:09,  3.84it/s]
+ 28%|██▊       | 278/1003 [00:46<03:11,  3.78it/s]
+ 28%|██▊       | 279/1003 [00:46<03:15,  3.70it/s]
+ 28%|██▊       | 280/1003 [00:47<03:17,  3.66it/s]
+ 28%|██▊       | 281/1003 [00:47<03:18,  3.64it/s]
+ 28%|██▊       | 282/1003 [00:47<03:17,  3.64it/s]
+ 28%|██▊       | 283/1003 [00:47<03:18,  3.63it/s]
+ 28%|██▊       | 284/1003 [00:48<03:19,  3.60it/s]
+ 28%|██▊       | 285/1003 [00:48<03:17,  3.64it/s]
+ 29%|██▊       | 286/1003 [00:48<03:15,  3.66it/s]
+ 29%|██▊       | 287/1003 [00:49<03:23,  3.51it/s]
+ 29%|██▊       | 288/1003 [00:49<03:21,  3.55it/s]
+ 29%|██▉       | 289/1003 [00:49<03:19,  3.58it/s]
+ 29%|██▉       | 290/1003 [00:49<03:17,  3.61it/s]
+ 29%|██▉       | 291/1003 [00:50<03:17,  3.61it/s]
+ 29%|██▉       | 292/1003 [00:50<03:12,  3.70it/s]
+ 29%|██▉       | 293/1003 [00:50<03:16,  3.61it/s]
+ 29%|██▉       | 294/1003 [00:50<03:11,  3.71it/s]
+ 29%|██▉       | 295/1003 [00:51<03:11,  3.70it/s]
+ 30%|██▉       | 296/1003 [00:51<03:09,  3.72it/s]
+ 30%|██▉       | 297/1003 [00:51<03:08,  3.76it/s]
+ 30%|██▉       | 298/1003 [00:52<03:12,  3.66it/s]
+ 30%|██▉       | 299/1003 [00:52<03:08,  3.74it/s]
+ 30%|██▉       | 300/1003 [00:52<03:06,  3.76it/s]
+ 30%|███       | 301/1003 [00:52<03:09,  3.71it/s]
+ 30%|███       | 302/1003 [00:53<03:12,  3.65it/s]
+ 30%|███       | 303/1003 [00:53<03:14,  3.59it/s]
+ 30%|███       | 304/1003 [00:53<03:18,  3.52it/s]
+ 30%|███       | 305/1003 [00:54<03:17,  3.53it/s]
+ 31%|███       | 306/1003 [00:54<03:15,  3.56it/s]
+ 31%|███       | 307/1003 [00:54<03:13,  3.60it/s]
+ 31%|███       | 308/1003 [00:54<03:13,  3.59it/s]
+ 31%|███       | 309/1003 [00:55<03:13,  3.59it/s]
+ 31%|███       | 310/1003 [00:55<03:12,  3.59it/s]
+ 31%|███       | 311/1003 [00:55<03:16,  3.52it/s]
+ 31%|███       | 312/1003 [00:55<03:16,  3.52it/s]
+ 31%|███       | 313/1003 [00:56<03:15,  3.52it/s]
+ 31%|███▏      | 314/1003 [00:56<03:17,  3.48it/s]
+ 31%|███▏      | 315/1003 [00:56<03:18,  3.47it/s]
+ 32%|███▏      | 316/1003 [00:57<03:15,  3.51it/s]
+ 32%|███▏      | 317/1003 [00:57<03:18,  3.46it/s]
+ 32%|███▏      | 318/1003 [00:57<03:16,  3.49it/s]
+ 32%|███▏      | 319/1003 [00:57<03:16,  3.48it/s]
+ 32%|███▏      | 320/1003 [00:58<03:15,  3.49it/s]
+ 32%|███▏      | 321/1003 [00:58<03:13,  3.53it/s]
+ 32%|███▏      | 322/1003 [00:58<03:12,  3.53it/s]
+ 32%|███▏      | 323/1003 [00:59<03:10,  3.56it/s]
+ 32%|███▏      | 324/1003 [00:59<03:13,  3.51it/s]
+ 32%|███▏      | 325/1003 [00:59<03:17,  3.43it/s]
+ 33%|███▎      | 326/1003 [01:00<03:18,  3.41it/s]
+ 33%|███▎      | 327/1003 [01:00<03:24,  3.31it/s]
+ 33%|███▎      | 328/1003 [01:00<03:25,  3.28it/s]
+ 33%|███▎      | 329/1003 [01:00<03:24,  3.29it/s]
+ 33%|███▎      | 330/1003 [01:01<03:23,  3.30it/s]
+ 33%|███▎      | 331/1003 [01:01<03:26,  3.26it/s]
+ 33%|███▎      | 332/1003 [01:01<03:22,  3.31it/s]
+ 33%|███▎      | 333/1003 [01:02<03:26,  3.25it/s]
+ 33%|███▎      | 334/1003 [01:02<03:22,  3.31it/s]
+ 33%|███▎      | 335/1003 [01:02<03:21,  3.31it/s]
+ 33%|███▎      | 336/1003 [01:03<03:21,  3.30it/s]
+ 34%|███▎      | 337/1003 [01:03<03:32,  3.13it/s]
+ 34%|███▎      | 338/1003 [01:03<03:31,  3.15it/s]
+ 34%|███▍      | 339/1003 [01:04<03:30,  3.16it/s]
+ 34%|███▍      | 340/1003 [01:04<03:26,  3.21it/s]
+ 34%|███▍      | 341/1003 [01:04<03:30,  3.14it/s]
+ 34%|███▍      | 342/1003 [01:05<03:35,  3.07it/s]
+ 34%|███▍      | 343/1003 [01:05<03:32,  3.10it/s]
+ 34%|███▍      | 344/1003 [01:05<03:37,  3.02it/s]
+ 34%|███▍      | 345/1003 [01:06<03:33,  3.08it/s]
+ 34%|███▍      | 346/1003 [01:06<03:31,  3.11it/s]
+ 35%|███▍      | 347/1003 [01:06<03:30,  3.12it/s]
+ 35%|███▍      | 348/1003 [01:06<03:29,  3.13it/s]
+ 35%|███▍      | 349/1003 [01:07<03:26,  3.17it/s]
+ 35%|███▍      | 350/1003 [01:07<03:28,  3.12it/s]
+ 35%|███▍      | 351/1003 [01:07<03:31,  3.08it/s]
+ 35%|███▌      | 352/1003 [01:08<03:37,  3.00it/s]
+ 35%|███▌      | 353/1003 [01:08<03:33,  3.05it/s]
+ 35%|███▌      | 354/1003 [01:08<03:31,  3.06it/s]
+ 35%|███▌      | 355/1003 [01:09<03:33,  3.03it/s]
+ 35%|███▌      | 356/1003 [01:09<03:36,  2.99it/s]
+ 36%|███▌      | 357/1003 [01:09<03:31,  3.05it/s]
+ 36%|███▌      | 358/1003 [01:10<03:34,  3.01it/s]
+ 36%|███▌      | 359/1003 [01:10<03:33,  3.02it/s]
+ 36%|███▌      | 360/1003 [01:10<03:35,  2.98it/s]
+ 36%|███▌      | 361/1003 [01:11<03:35,  2.98it/s]
+ 36%|███▌      | 362/1003 [01:11<03:36,  2.96it/s]
+ 36%|███▌      | 363/1003 [01:11<03:35,  2.97it/s]
+ 36%|███▋      | 364/1003 [01:12<03:31,  3.02it/s]
+ 36%|███▋      | 365/1003 [01:12<03:23,  3.13it/s]
+ 36%|███▋      | 366/1003 [01:12<03:20,  3.18it/s]
+ 37%|███▋      | 367/1003 [01:13<03:24,  3.11it/s]
+ 37%|███▋      | 368/1003 [01:13<03:27,  3.05it/s]
+ 37%|███▋      | 369/1003 [01:13<03:26,  3.07it/s]
+ 37%|███▋      | 370/1003 [01:14<03:32,  2.97it/s]
+ 37%|███▋      | 371/1003 [01:14<03:31,  2.99it/s]
+ 37%|███▋      | 372/1003 [01:14<03:29,  3.01it/s]
+ 37%|███▋      | 373/1003 [01:15<03:35,  2.92it/s]
+ 37%|███▋      | 374/1003 [01:15<03:32,  2.96it/s]
+ 37%|███▋      | 375/1003 [01:15<03:39,  2.86it/s]
+ 37%|███▋      | 376/1003 [01:16<03:34,  2.92it/s]
+ 38%|███▊      | 377/1003 [01:16<03:37,  2.88it/s]
+ 38%|███▊      | 378/1003 [01:16<03:31,  2.95it/s]
+ 38%|███▊      | 379/1003 [01:17<03:30,  2.96it/s]
+ 38%|███▊      | 380/1003 [01:17<03:31,  2.95it/s]
+ 38%|███▊      | 381/1003 [01:17<03:33,  2.91it/s]
+ 38%|███▊      | 382/1003 [01:18<03:27,  2.99it/s]
+ 38%|███▊      | 383/1003 [01:18<03:28,  2.97it/s]
+ 38%|███▊      | 384/1003 [01:18<03:30,  2.95it/s]
+ 38%|███▊      | 385/1003 [01:19<03:32,  2.91it/s]
+ 38%|███▊      | 386/1003 [01:19<03:30,  2.93it/s]
+ 39%|███▊      | 387/1003 [01:20<03:35,  2.86it/s]
+ 39%|███▊      | 388/1003 [01:20<03:32,  2.89it/s]
+ 39%|███▉      | 389/1003 [01:20<03:34,  2.87it/s]
+ 39%|███▉      | 390/1003 [01:21<03:32,  2.88it/s]
+ 39%|███▉      | 391/1003 [01:21<03:36,  2.83it/s]
+ 39%|███▉      | 392/1003 [01:21<03:36,  2.83it/s]
+ 39%|███▉      | 393/1003 [01:22<03:34,  2.85it/s]
+ 39%|███▉      | 394/1003 [01:22<03:34,  2.84it/s]
+ 39%|███▉      | 395/1003 [01:22<03:32,  2.86it/s]
+ 39%|███▉      | 396/1003 [01:23<03:36,  2.80it/s]
+ 40%|███▉      | 397/1003 [01:23<03:34,  2.83it/s]
+ 40%|███▉      | 398/1003 [01:23<03:30,  2.87it/s]
+ 40%|███▉      | 399/1003 [01:24<03:35,  2.80it/s]
+ 40%|███▉      | 400/1003 [01:24<03:37,  2.78it/s]
+ 40%|███▉      | 401/1003 [01:25<03:40,  2.73it/s]
+ 40%|████      | 402/1003 [01:25<03:37,  2.76it/s]
+ 40%|████      | 403/1003 [01:25<03:36,  2.77it/s]
+ 40%|████      | 404/1003 [01:26<03:35,  2.78it/s]
+ 40%|████      | 405/1003 [01:26<03:37,  2.75it/s]
+ 40%|████      | 406/1003 [01:26<03:35,  2.77it/s]
+ 41%|████      | 407/1003 [01:27<03:38,  2.73it/s]
+ 41%|████      | 408/1003 [01:27<03:38,  2.72it/s]
+ 41%|████      | 409/1003 [01:27<03:35,  2.76it/s]
+ 41%|████      | 410/1003 [01:28<03:36,  2.74it/s]
+ 41%|████      | 411/1003 [01:28<03:36,  2.74it/s]
+ 41%|████      | 412/1003 [01:29<03:35,  2.74it/s]
+ 41%|████      | 413/1003 [01:29<03:35,  2.73it/s]
+ 41%|████▏     | 414/1003 [01:29<03:38,  2.69it/s]
+ 41%|████▏     | 415/1003 [01:30<03:37,  2.70it/s]
+ 41%|████▏     | 416/1003 [01:30<03:36,  2.71it/s]
+ 42%|████▏     | 417/1003 [01:30<03:35,  2.72it/s]
+ 42%|████▏     | 418/1003 [01:31<03:40,  2.66it/s]
+ 42%|████▏     | 419/1003 [01:31<03:42,  2.63it/s]
+ 42%|████▏     | 420/1003 [01:32<03:40,  2.64it/s]
+ 42%|████▏     | 421/1003 [01:32<03:38,  2.66it/s]
+ 42%|████▏     | 422/1003 [01:32<03:36,  2.68it/s]
+ 42%|████▏     | 423/1003 [01:33<03:38,  2.66it/s]
+ 42%|████▏     | 424/1003 [01:33<03:37,  2.66it/s]
+ 42%|████▏     | 425/1003 [01:33<03:42,  2.60it/s]
+ 42%|████▏     | 426/1003 [01:34<03:41,  2.61it/s]
+ 43%|████▎     | 427/1003 [01:34<03:37,  2.64it/s]
+ 43%|████▎     | 428/1003 [01:35<03:35,  2.67it/s]
+ 43%|████▎     | 429/1003 [01:35<03:41,  2.59it/s]
+ 43%|████▎     | 430/1003 [01:35<03:40,  2.59it/s]
+ 43%|████▎     | 431/1003 [01:36<03:45,  2.54it/s]
+ 43%|████▎     | 432/1003 [01:36<03:44,  2.55it/s]
+ 43%|████▎     | 433/1003 [01:37<03:43,  2.55it/s]
+ 43%|████▎     | 434/1003 [01:37<03:42,  2.55it/s]
+ 43%|████▎     | 435/1003 [01:37<03:44,  2.53it/s]
+ 43%|████▎     | 436/1003 [01:38<03:42,  2.55it/s]
+ 44%|████▎     | 437/1003 [01:38<03:42,  2.54it/s]
+ 44%|████▎     | 438/1003 [01:39<03:47,  2.49it/s]
+ 44%|████▍     | 439/1003 [01:39<03:42,  2.53it/s]
+ 44%|████▍     | 440/1003 [01:39<03:41,  2.54it/s]
+ 44%|████▍     | 441/1003 [01:40<03:40,  2.54it/s]
+ 44%|████▍     | 442/1003 [01:40<03:38,  2.56it/s]
+ 44%|████▍     | 443/1003 [01:40<03:39,  2.55it/s]
+ 44%|████▍     | 444/1003 [01:41<03:41,  2.52it/s]
+ 44%|████▍     | 445/1003 [01:41<03:36,  2.57it/s]
+ 44%|████▍     | 446/1003 [01:42<03:34,  2.60it/s]
+ 45%|████▍     | 447/1003 [01:42<03:38,  2.54it/s]
+ 45%|████▍     | 448/1003 [01:42<03:34,  2.58it/s]
+ 45%|████▍     | 449/1003 [01:43<03:35,  2.57it/s]
+ 45%|████▍     | 450/1003 [01:43<03:37,  2.54it/s]
+ 45%|████▍     | 451/1003 [01:44<03:36,  2.55it/s]
+ 45%|████▌     | 452/1003 [01:44<03:36,  2.54it/s]
+ 45%|████▌     | 453/1003 [01:44<03:37,  2.53it/s]
+ 45%|████▌     | 454/1003 [01:45<03:42,  2.47it/s]
+ 45%|████▌     | 455/1003 [01:45<03:39,  2.50it/s]
+ 45%|████▌     | 456/1003 [01:46<03:41,  2.47it/s]
+ 46%|████▌     | 457/1003 [01:46<03:39,  2.49it/s]
+ 46%|████▌     | 458/1003 [01:46<03:44,  2.42it/s]
+ 46%|████▌     | 459/1003 [01:47<04:30,  2.01it/s]
+ 46%|████▌     | 460/1003 [01:48<04:58,  1.82it/s]
+ 46%|████▌     | 461/1003 [01:48<04:37,  1.95it/s]
+ 46%|████▌     | 462/1003 [01:49<04:20,  2.08it/s]
+ 46%|████▌     | 463/1003 [01:49<04:13,  2.13it/s]
+ 46%|████▋     | 464/1003 [01:50<04:05,  2.19it/s]
+ 46%|████▋     | 465/1003 [01:50<04:00,  2.23it/s]
+ 46%|████▋     | 466/1003 [01:50<03:56,  2.27it/s]
+ 47%|████▋     | 467/1003 [01:51<03:52,  2.31it/s]
+ 47%|████▋     | 468/1003 [01:51<03:53,  2.29it/s]
+ 47%|████▋     | 469/1003 [01:52<03:48,  2.33it/s]
+ 47%|████▋     | 470/1003 [01:52<03:43,  2.39it/s]
+ 47%|████▋     | 471/1003 [01:52<03:42,  2.39it/s]
+ 47%|████▋     | 472/1003 [01:53<03:46,  2.34it/s]
+ 47%|████▋     | 473/1003 [01:53<03:47,  2.33it/s]
+ 47%|████▋     | 474/1003 [01:54<03:42,  2.38it/s]
+ 47%|████▋     | 475/1003 [01:54<03:40,  2.39it/s]
+ 47%|████▋     | 476/1003 [01:55<03:41,  2.38it/s]
+ 48%|████▊     | 477/1003 [01:55<03:43,  2.35it/s]
+ 48%|████▊     | 478/1003 [01:55<03:47,  2.31it/s]
+ 48%|████▊     | 479/1003 [01:56<03:45,  2.32it/s]
+ 48%|████▊     | 480/1003 [01:56<03:43,  2.34it/s]
+ 48%|████▊     | 481/1003 [01:57<03:43,  2.34it/s]
+ 48%|████▊     | 482/1003 [01:57<03:41,  2.35it/s]
+ 48%|████▊     | 483/1003 [01:58<03:37,  2.39it/s]
+ 48%|████▊     | 484/1003 [01:58<03:35,  2.41it/s]
+ 48%|████▊     | 485/1003 [01:58<03:32,  2.44it/s]
+ 48%|████▊     | 486/1003 [01:59<03:35,  2.40it/s]
+ 49%|████▊     | 487/1003 [01:59<03:47,  2.27it/s]
+ 49%|████▊     | 488/1003 [02:00<03:50,  2.24it/s]
+ 49%|████▉     | 489/1003 [02:00<03:46,  2.27it/s]
+ 49%|████▉     | 490/1003 [02:01<03:44,  2.28it/s]
+ 49%|████▉     | 491/1003 [02:01<03:45,  2.27it/s]
+ 49%|████▉     | 492/1003 [02:01<03:42,  2.29it/s]
+ 49%|████▉     | 493/1003 [02:02<03:42,  2.29it/s]
+ 49%|████▉     | 494/1003 [02:02<03:43,  2.28it/s]
+ 49%|████▉     | 495/1003 [02:03<03:42,  2.28it/s]
+ 49%|████▉     | 496/1003 [02:03<03:41,  2.29it/s]
+ 50%|████▉     | 497/1003 [02:04<03:42,  2.28it/s]
+ 50%|████▉     | 498/1003 [02:04<03:37,  2.32it/s]
+ 50%|████▉     | 499/1003 [02:05<03:36,  2.33it/s]
+ 50%|████▉     | 500/1003 [02:05<03:33,  2.36it/s]
+ 50%|████▉     | 501/1003 [02:05<03:32,  2.36it/s]
+ 50%|█████     | 502/1003 [02:06<03:33,  2.35it/s]
+ 50%|█████     | 503/1003 [02:06<03:33,  2.34it/s]
+ 50%|█████     | 504/1003 [02:07<03:42,  2.24it/s]
+ 50%|█████     | 505/1003 [02:07<03:41,  2.25it/s]
+ 50%|█████     | 506/1003 [02:08<03:39,  2.27it/s]
+ 51%|█████     | 507/1003 [02:08<03:37,  2.28it/s]
+ 51%|█████     | 508/1003 [02:08<03:36,  2.28it/s]
+ 51%|█████     | 509/1003 [02:09<03:41,  2.23it/s]
+ 51%|█████     | 510/1003 [02:09<03:43,  2.20it/s]
+ 51%|█████     | 511/1003 [02:10<03:47,  2.17it/s]
+ 51%|█████     | 512/1003 [02:10<03:45,  2.18it/s]
+ 51%|█████     | 513/1003 [02:11<03:42,  2.20it/s]
+ 51%|█████     | 514/1003 [02:11<03:39,  2.23it/s]
+ 51%|█████▏    | 515/1003 [02:12<03:38,  2.23it/s]
+ 51%|█████▏    | 516/1003 [02:12<03:32,  2.29it/s]
+ 52%|█████▏    | 517/1003 [02:13<03:33,  2.27it/s]
+ 52%|█████▏    | 518/1003 [02:13<03:30,  2.31it/s]
+ 52%|█████▏    | 519/1003 [02:13<03:33,  2.27it/s]
+ 52%|█████▏    | 520/1003 [02:14<03:34,  2.25it/s]
+ 52%|█████▏    | 521/1003 [02:14<03:33,  2.26it/s]
+ 52%|█████▏    | 522/1003 [02:15<03:30,  2.29it/s]
+ 52%|█████▏    | 523/1003 [02:15<03:29,  2.30it/s]
+ 52%|█████▏    | 524/1003 [02:16<03:31,  2.27it/s]
+ 52%|█████▏    | 525/1003 [02:16<03:35,  2.22it/s]
+ 52%|█████▏    | 525/1003 [02:17<02:04,  3.83it/s]
+{
+  "mode": "infer",
+  "started_utc": "2026-11-27T06:48:55.737859+00:00",
+  "output_directory": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/flash10m-n1-index0-beam5-20261127-engineering-03",
+  "argv": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_flash10m_single.py",
+    "infer"
+  ],
+  "exit_code": 0,
+  "generation_calls": 1,
+  "formal_numerical_gate": "BLOCKED",
+  "limitations": [
+    "Engineering single sample only, not published-equivalent evaluation.",
+    "Checkpoint-to-publication epoch/conditions identity is not established.",
+    "Beam5, denominator1; formal evaluation requires frozen beam50 and protocol.",
+    "Flash uses true step count; prior Explorer XL has no step input. No cross-model numerical comparison."
+  ],
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "source_status_before": "M .github/release-drafter.yml\n M .github/workflows/publish-release.yml\n M .github/workflows/quality.yml\n M .github/workflows/release-drafter.yml\n M .github/workflows/update-major-minor-tags.yml\n M .github/workflows/version-bump.yml\n M .gitignore\n M .pre-commit-config.yaml\n M LICENSE\n M README.md\n M codecov.yml\n M data/README.md\n M data/configs/dms_dictionary.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M data/download.py\n M data/pharma_compounds.json\n M data/process.py\n M data/route_separation.json\n M docs/DirectMultiStep/components/attention.md\n M docs/DirectMultiStep/components/decoder.md\n M docs/DirectMultiStep/components/encoder.md\n M docs/DirectMultiStep/components/moe.md\n M docs/DirectMultiStep/evaluation.md\n M docs/DirectMultiStep/model-init.md\n M docs/DirectMultiStep/training.md\n M docs/DirectMultiStep/visualizations.md\n M docs/analysis/monitoring-training.md\n M docs/analysis/paper-figures.md\n M docs/analysis/style-settings.md\n M docs/index.md\n M docs/logging.md\n M download_files.sh\n M mkdocs.yml\n M pyproject.toml\n M src/directmultistep/__init__.py\n M src/directmultistep/analysis/paper/dataset_analysis.py\n M src/directmultistep/analysis/paper/linear_vs_convergent.py\n M src/directmultistep/analysis/style.py\n M src/directmultistep/analysis/training.py\n M src/directmultistep/generate.py\n M src/directmultistep/generation/eval.py\n M src/directmultistep/generation/generation.py\n M src/directmultistep/generation/tensor_gen.py\n M src/directmultistep/helpers.py\n M src/directmultistep/model/__init__.py\n M src/directmultistep/model/architecture.py\n M src/directmultistep/model/components/__init__.py\n M src/directmultistep/model/components/attention.py\n M src/directmultistep/model/components/decoder.py\n M src/directmultistep/model/components/encoder.py\n M src/directmultistep/model/components/moe.py\n M src/directmultistep/model/config.py\n M src/directmultistep/model/default_configs/deep_40M.yaml\n M src/directmultistep/model/default_configs/explorer_19M.yaml\n M src/directmultistep/model/default_configs/explorer_xl_50M.yaml\n M src/directmultistep/model/default_configs/flash_10M.yaml\n M src/directmultistep/model/default_configs/flash_20M.yaml\n M src/directmultistep/model/default_configs/flex_20M.yaml\n M src/directmultistep/model/default_configs/wide_40M.yaml\n M src/directmultistep/model/factory.py\n M src/directmultistep/training/__init__.py\n M src/directmultistep/training/config.py\n M src/directmultistep/training/lightning.py\n M src/directmultistep/training/trainer.py\n M src/directmultistep/utils/dataset.py\n M src/directmultistep/utils/io.py\n M src/directmultistep/utils/logging_config.py\n M src/directmultistep/utils/post_process.py\n M src/directmultistep/utils/pre_process.py\n M src/directmultistep/utils/web_visualize.py\n M tests/test_data.py\n M tests/test_preprocess.py\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M use-examples/eval-subset.py\n M use-examples/generate-route.py\n M use-examples/paper-figures.py\n M use-examples/train-model.py\n M use-examples/visualize-train-curves.py",
+  "source_dirty_waiver": {
+    "reason": "All tracked files independently compared to fixed commit blobs; only CRLF/LF differences permitted, no substantive or index differences.",
+    "audit": "/mnt/d/LatentState-assets/directmultistep-reproduction/receipts/20261127-flash-source-equivalence.json",
+    "tracked_count": 87,
+    "exact_bytes_count": 7,
+    "eol_only_count": 80
+  },
+  "environment": {
+    "python": "3.11.15 (main, Jul 18 2026, 17:02:49) [Clang 22.1.3 ]",
+    "executable": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "torch": "2.3.0+cpu",
+    "cuda_available": false,
+    "threads": 4,
+    "cpu_count": 32,
+    "torch_build": "PyTorch built with:\n  - GCC 9.3\n  - C++ Version: 201703\n  - Intel(R) oneAPI Math Kernel Library Version 2022.2-Product Build 20220804 for Intel(R) 64 architecture applications\n  - Intel(R) MKL-DNN v3.3.6 (Git Hash 86e6af5974177e513fd3fee58425e1063e7f1361)\n  - OpenMP 201511 (a.k.a. OpenMP 4.5)\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: AVX512\n  - Build settings: BLAS_INFO=mkl, BUILD_TYPE=Release, CXX_COMPILER=/opt/rh/devtoolset-9/root/usr/bin/c++, CXX_FLAGS= -D_GLIBCXX_USE_CXX11_ABI=0 -fabi-version=11 -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DUSE_FBGEMM -DUSE_QNNPACK -DUSE_PYTORCH_QNNPACK -DUSE_XNNPACK -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -O2 -fPIC -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-type-limits -Wno-array-bounds -Wno-unknown-pragmas -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -Wno-strict-overflow -Wno-strict-aliasing -Wno-stringop-overflow -Wsuggest-override -Wno-psabi -Wno-error=pedantic -Wno-error=old-style-cast -Wno-missing-braces -fdiagnostics-color=always -faligned-new -Wno-unused-but-set-variable -Wno-maybe-uninitialized -fno-math-errno -fno-trapping-math -Werror=format -Wno-stringop-overflow, LAPACK_INFO=mkl, PERF_WITH_AVX=1, PERF_WITH_AVX2=1, PERF_WITH_AVX512=1, TORCH_VERSION=2.3.0, USE_CUDA=0, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_EXCEPTION_PTR=1, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=ON, USE_MKLDNN=ON, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, \n",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "1.5.3",
+      "lightning": "2.2.5",
+      "pyyaml": "6.0.1",
+      "rdkit": "2023.9.3",
+      "torchmetrics": "1.6.0"
+    },
+    "variables": {
+      "CUDA_VISIBLE_DEVICES": "",
+      "TMPDIR": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/tmp",
+      "XDG_CACHE_HOME": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/cache",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "OMP_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4"
+    },
+    "disk_free_bytes_before": 113388998656,
+    "meminfo_before": "MemTotal:       16264920 kB\nMemFree:        14741964 kB\nMemAvailable:   15023696 kB\nBuffers:           46524 kB\nCached:           414120 kB\nSwapCached:            0 kB\nActive:           127232 kB\nInactive:         512508 kB\nActive(anon):       2644 kB\nInactive(anon):   179488 kB\nActive(file):     124588 kB\nInactive(file):   333020 kB\nUnevictable:           0 kB\nMlocked:               0 kB\nSwapTotal:       4194304 kB\nSwapFree:        4194304 kB\nDirty:                 0 kB\nWriteback:             0 kB\nAnonPages:        179476 kB\nMapped:           182968 kB\nShmem:              3036 kB\nKReclaimable:      22380 kB\nSlab:             210148 kB\nSReclaimable:      22380 kB\nSUnreclaim:       187768 kB\nKernelStack:        6784 kB\nPageTables:         4464 kB\nSecPageTables:         0 kB\nNFS_Unstable:          0 kB\nBounce:                0 kB\nWritebackTmp:          0 kB\nCommitLimit:    12326764 kB\nCommitted_AS:     952672 kB\nVmallocTotal:   34359738367 kB\nVmallocUsed:      213548 kB\nVmallocChunk:          0 kB\nPercpu:            10112 kB\nHardwareCorrupted:     0 kB\nAnonHugePages:         0 kB\nShmemHugePages:        0 kB\nShmemPmdMapped:        0 kB\nFileHugePages:         0 kB\nFilePmdMapped:         0 kB\nUnaccepted:            0 kB\nBalloon:               0 kB\nHugePages_Total:       0\nHugePages_Free:        0\nHugePages_Rsvd:        0\nHugePages_Surp:        0\nHugepagesize:       2048 kB\nHugetlb:               0 kB\nDirectMap4k:       29696 kB\nDirectMap2M:     4057088 kB\nDirectMap1G:    22020096 kB\n",
+    "cpuinfo": "processor\t: 0\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 0\ncpu cores\t: 16\napicid\t\t: 0\ninitial apicid\t: 0\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 1\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 0\ncpu cores\t: 16\napicid\t\t: 1\ninitial apicid\t: 1\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 2\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 1\ncpu cores\t: 16\napicid\t\t: 2\ninitial apicid\t: 2\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 3\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 1\ncpu cores\t: 16\napicid\t\t: 3\ninitial apicid\t: 3\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 4\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 2\ncpu cores\t: 16\napicid\t\t: 4\ninitial apicid\t: 4\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 5\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 2\ncpu cores\t: 16\napicid\t\t: 5\ninitial apicid\t: 5\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 6\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 3\ncpu cores\t: 16\napicid\t\t: 6\ninitial apicid\t: 6\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 7\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 3\ncpu cores\t: 16\napicid\t\t: 7\ninitial apicid\t: 7\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 8\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 4\ncpu cores\t: 16\napicid\t\t: 8\ninitial apicid\t: 8\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 9\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 4\ncpu cores\t: 16\napicid\t\t: 9\ninitial apicid\t: 9\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 10\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 5\ncpu cores\t: 16\napicid\t\t: 10\ninitial apicid\t: 10\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 11\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 5\ncpu cores\t: 16\napicid\t\t: 11\ninitial apicid\t: 11\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 12\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 6\ncpu cores\t: 16\napicid\t\t: 12\ninitial apicid\t: 12\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 13\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 6\ncpu cores\t: 16\napicid\t\t: 13\ninitial apicid\t: 13\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 14\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 7\ncpu cores\t: 16\napicid\t\t: 14\ninitial apicid\t: 14\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 15\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 7\ncpu cores\t: 16\napicid\t\t: 15\ninitial apicid\t: 15\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 16\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 8\ncpu cores\t: 16\napicid\t\t: 16\ninitial apicid\t: 16\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 17\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 8\ncpu cores\t: 16\napicid\t\t: 17\ninitial apicid\t: 17\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 18\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 9\ncpu cores\t: 16\napicid\t\t: 18\ninitial apicid\t: 18\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 19\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 9\ncpu cores\t: 16\napicid\t\t: 19\ninitial apicid\t: 19\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 20\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 10\ncpu cores\t: 16\napicid\t\t: 20\ninitial apicid\t: 20\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 21\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 10\ncpu cores\t: 16\napicid\t\t: 21\ninitial apicid\t: 21\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 22\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 11\ncpu cores\t: 16\napicid\t\t: 22\ninitial apicid\t: 22\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 23\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 11\ncpu cores\t: 16\napicid\t\t: 23\ninitial apicid\t: 23\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 24\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 12\ncpu cores\t: 16\napicid\t\t: 24\ninitial apicid\t: 24\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 25\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 12\ncpu cores\t: 16\napicid\t\t: 25\ninitial apicid\t: 25\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 26\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 13\ncpu cores\t: 16\napicid\t\t: 26\ninitial apicid\t: 26\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 27\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 13\ncpu cores\t: 16\napicid\t\t: 27\ninitial apicid\t: 27\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 28\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 14\ncpu cores\t: 16\napicid\t\t: 28\ninitial apicid\t: 28\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 29\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 14\ncpu cores\t: 16\napicid\t\t: 29\ninitial apicid\t: 29\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 30\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 15\ncpu cores\t: 16\napicid\t\t: 30\ninitial apicid\t: 30\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\nprocessor\t: 31\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 97\nmodel name\t: AMD Ryzen 9 8945HX with Radeon Graphics\nstepping\t: 2\nmicrocode\t: 0xffffffff\ncpu MHz\t\t: 2495.240\ncache size\t: 1024 KB\nphysical id\t: 0\nsiblings\t: 32\ncore id\t\t: 15\ncpu cores\t: 16\napicid\t\t: 31\ninitial apicid\t: 31\nfpu\t\t: yes\nfpu_exception\t: yes\ncpuid level\t: 13\nwp\t\t: yes\nflags\t\t: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr arat npt nrip_save tsc_scale vmcb_clean flushbyasid decodeassists pausefilter pfthreshold avx512vbmi umip avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm\nbugs\t\t: sysret_ss_attrs null_seg spectre_v1 spectre_v2 spec_store_bypass srso spectre_v2_user tsa\nbogomips\t: 4990.48\nTLB size\t: 3584 4K pages\nclflush size\t: 64\ncache_alignment\t: 64\naddress sizes\t: 48 bits physical, 48 bits virtual\npower management:\n\n"
+  },
+  "tensor_audit": {
+    "load": "torch.load(map_location=cpu, weights_only=True)",
+    "layers": {
+      "encoder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "decoder": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "preset": "flash_10M",
+    "preset_sha256": "fdb6a4d0521b0ddf15904e1c9ff205334fec1c344903d90c1d39ccff2a8dc08a",
+    "key_count": 205,
+    "keys_exact": true,
+    "strict": true,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "parameters": 9857333,
+    "checkpoint_sha256": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1",
+    "device": "cpu",
+    "status": "PASS"
+  },
+  "conditions": {
+    "dataset": "n1",
+    "index": 0,
+    "seed": 42,
+    "beam": 5,
+    "device": "cpu",
+    "threads": 4,
+    "model": "flash",
+    "preset": "flash_10M",
+    "n_steps": 8,
+    "starting_material": null,
+    "check_true_reacs": false,
+    "check_stock": true,
+    "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt",
+    "stock_sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+    "dataset_sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+    "denominator": 1,
+    "conditioning": "target + true reference step count; no starting material"
+  },
+  "generation_seconds": 137.298924875,
+  "scores": {
+    "conditions": {
+      "dataset": "n1",
+      "index": 0,
+      "seed": 42,
+      "beam": 5,
+      "device": "cpu",
+      "threads": 4,
+      "model": "flash",
+      "preset": "flash_10M",
+      "n_steps": 8,
+      "starting_material": null,
+      "check_true_reacs": false,
+      "check_stock": true,
+      "stock_path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/paroutes/n1-stock.txt",
+      "stock_sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+      "dataset_sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d",
+      "denominator": 1,
+      "conditioning": "target + true reference step count; no starting material"
+    },
+    "raw_count": 5,
+    "safe_count": 3,
+    "parse_errors": [
+      {
+        "raw_rank": 3,
+        "error": "SyntaxError(\"'[' was never closed\", ('<unknown>', 1, 84, \"{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'CS(=O)(=O)C[C@@H](Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F)C(C)(C)C','children':[{'smiles':'CS(=O)(=O)C[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CSC[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CS'},{'smiles':'CC(C)(C)[C@@H](CCl)Nc1nc(Cl)ncc1F','children':[{'smiles':'CC(C)(C)[C@H](N)CO'},{'smiles':'Fc1cnc(Cl)nc1Cl'}]}]},{'smiles':'O=S(O)OO'}]},{'smiles':'CCCC[Sn](CCCC)(CCCC)c1c[nH]c2ncc(F)cc12','children':[{'smiles':'CCCC[Sn](Cl)(CCCC)CCCC'},{'smiles':'Fc1cnc2[nH]cc(I)c2c1','children':[{'smiles':'Fc1cnc2[nH]ccc2c1','children':[{'smiles':'C[Si](C)(C)C#Cc1cc(F)cnc1N','children':[{'smiles':'Nc1ncc(F)cc1I','children':[{'smiles':'II'},{'smiles':'Nc1ccc(F)cn1'}]},{'smiles':'C#C[Si](C)(C)C'}]}]},{'smiles':'II'}]}]}]}\", 1, 0))"
+      },
+      {
+        "raw_rank": 4,
+        "error": "SyntaxError(\"'[' was never closed\", ('<unknown>', 1, 84, \"{'smiles':'CC(C)(C)[C@@H](CS(C)(=O)=O)Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F','children':[{'smiles':'CS(=O)(=O)C[C@@H](Nc1nc(-c2c[nH]c3ncc(F)cc23)ncc1F)C(C)(C)C','children':[{'smiles':'CS(=O)(=O)C[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CSC[C@@H](Nc1nc(Cl)ncc1F)C(C)(C)C','children':[{'smiles':'CS'},{'smiles':'CC(C)(C)[C@@H](CCl)Nc1nc(Cl)ncc1F','children':[{'smiles':'CC(C)(C)[C@H](N)CO'},{'smiles':'Fc1cnc(Cl)nc1Cl'}]}]},{'smiles':'O=S(O)OO'}]},{'smiles':'CCCC[Sn](CCCC)(CCCC)c1c[nH]c2ncc(F)cc12','children':[{'smiles':'CCCC[Sn](Cl)(CCCC)CCCC'},{'smiles':'Fc1cnc2[nH]cc(I)c2c1','children':[{'smiles':'Fc1cnc2[nH]ccc2c1','children':[{'smiles':'C[Si](C)(C)C#Cc1cc(F)cnc1N','children':[{'smiles':'Nc1ncc(F)cc1I','children':[{'smiles':'II'},{'smiles':'Nc1ccc(F)cn1'}]},{'smiles':'C#C[Si](C)(C)C'}]}]},{'smiles':'Fc1cnc2[nH]ccc2c1'}]}]}]}\", 1, 0))"
+      }
+    ],
+    "stage_counts": {
+      "valid": [
+        3
+      ],
+      "canonicalized": [
+        3
+      ],
+      "unique_before_stock": [
+        2
+      ],
+      "available_after_stock": [
+        1
+      ],
+      "processed_stock": [
+        1
+      ]
+    },
+    "stage_ranks": {
+      "valid": {
+        "exact_ranks": [
+          null
+        ],
+        "permutation_ranks": [
+          null
+        ],
+        "denominator": 1,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      },
+      "canonicalized": {
+        "exact_ranks": [
+          null
+        ],
+        "permutation_ranks": [
+          null
+        ],
+        "denominator": 1,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      },
+      "unique_before_stock": {
+        "exact_ranks": [
+          null
+        ],
+        "permutation_ranks": [
+          null
+        ],
+        "denominator": 1,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      },
+      "available_after_stock": {
+        "exact_ranks": [
+          null
+        ],
+        "permutation_ranks": [
+          null
+        ],
+        "denominator": 1,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      },
+      "processed_stock": {
+        "exact_ranks": [
+          null
+        ],
+        "permutation_ranks": [
+          null
+        ],
+        "denominator": 1,
+        "exact_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "permutation_counts": {
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 0,
+          "5": 0
+        },
+        "exact_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "permutation_percent": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      }
+    },
+    "official": {
+      "valid": {
+        "solved (all)": 1,
+        "solved (valid)": 1,
+        "accuracy (valid, no perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "accuracy (valid, with perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      },
+      "processed_stock": {
+        "solved (available)": 1,
+        "solved (correct)": 1,
+        "accuracy (processed, no perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        },
+        "accuracy (processed, with perms)": {
+          "Top 1": "0.0",
+          "Top 2": "0.0",
+          "Top 3": "0.0",
+          "Top 4": "0.0",
+          "Top 5": "0.0"
+        }
+      }
+    },
+    "rank_note": "1-based within each stage; null means unmatched; solved(correct) is nonempty survivors, not reference match."
+  },
+  "source_status_after": "M .github/release-drafter.yml\n M .github/workflows/publish-release.yml\n M .github/workflows/quality.yml\n M .github/workflows/release-drafter.yml\n M .github/workflows/update-major-minor-tags.yml\n M .github/workflows/version-bump.yml\n M .gitignore\n M .pre-commit-config.yaml\n M LICENSE\n M README.md\n M codecov.yml\n M data/README.md\n M data/configs/dms_dictionary.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M data/download.py\n M data/pharma_compounds.json\n M data/process.py\n M data/route_separation.json\n M docs/DirectMultiStep/components/attention.md\n M docs/DirectMultiStep/components/decoder.md\n M docs/DirectMultiStep/components/encoder.md\n M docs/DirectMultiStep/components/moe.md\n M docs/DirectMultiStep/evaluation.md\n M docs/DirectMultiStep/model-init.md\n M docs/DirectMultiStep/training.md\n M docs/DirectMultiStep/visualizations.md\n M docs/analysis/monitoring-training.md\n M docs/analysis/paper-figures.md\n M docs/analysis/style-settings.md\n M docs/index.md\n M docs/logging.md\n M download_files.sh\n M mkdocs.yml\n M pyproject.toml\n M src/directmultistep/__init__.py\n M src/directmultistep/analysis/paper/dataset_analysis.py\n M src/directmultistep/analysis/paper/linear_vs_convergent.py\n M src/directmultistep/analysis/style.py\n M src/directmultistep/analysis/training.py\n M src/directmultistep/generate.py\n M src/directmultistep/generation/eval.py\n M src/directmultistep/generation/generation.py\n M src/directmultistep/generation/tensor_gen.py\n M src/directmultistep/helpers.py\n M src/directmultistep/model/__init__.py\n M src/directmultistep/model/architecture.py\n M src/directmultistep/model/components/__init__.py\n M src/directmultistep/model/components/attention.py\n M src/directmultistep/model/components/decoder.py\n M src/directmultistep/model/components/encoder.py\n M src/directmultistep/model/components/moe.py\n M src/directmultistep/model/config.py\n M src/directmultistep/model/default_configs/deep_40M.yaml\n M src/directmultistep/model/default_configs/explorer_19M.yaml\n M src/directmultistep/model/default_configs/explorer_xl_50M.yaml\n M src/directmultistep/model/default_configs/flash_10M.yaml\n M src/directmultistep/model/default_configs/flash_20M.yaml\n M src/directmultistep/model/default_configs/flex_20M.yaml\n M src/directmultistep/model/default_configs/wide_40M.yaml\n M src/directmultistep/model/factory.py\n M src/directmultistep/training/__init__.py\n M src/directmultistep/training/config.py\n M src/directmultistep/training/lightning.py\n M src/directmultistep/training/trainer.py\n M src/directmultistep/utils/dataset.py\n M src/directmultistep/utils/io.py\n M src/directmultistep/utils/logging_config.py\n M src/directmultistep/utils/post_process.py\n M src/directmultistep/utils/pre_process.py\n M src/directmultistep/utils/web_visualize.py\n M tests/test_data.py\n M tests/test_preprocess.py\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml\n M use-examples/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml\n M use-examples/eval-subset.py\n M use-examples/generate-route.py\n M use-examples/paper-figures.py\n M use-examples/train-model.py\n M use-examples/visualize-train-curves.py",
+  "status": "PASS_ENGINEERING_INFER",
+  "protected_assets_unchanged": true,
+  "finished_utc": "2026-11-27T06:52:42.506756+00:00",
+  "resource_usage": {
+    "user_seconds": 548.335754,
+    "system_seconds": 14.289323,
+    "max_rss_kib": 519444
+  },
+  "disk_free_bytes_after": 113388732416,
+  "output_artifacts": {
+    "acquire-protected-snapshots.json": "fc884f269074d0b46bdff3912014fcd5adfa36007eb252bf75afbc1eba70d574",
+    "acquire-receipt.json": "028c78d0b776f132da0438b257b6bacecb71afa64c2ae0621682abebfd4facca",
+    "acquire-source-equivalence-after.json": "4c1740fb46e4f273d21f9e8c11f8a8ee7d0ebc1afa593697c2b984813194547c",
+    "acquire-source-equivalence-before.json": "4c1740fb46e4f273d21f9e8c11f8a8ee7d0ebc1afa593697c2b984813194547c",
+    "acquire-tensor-audit.json": "d166a7491222dca2e9aca7874536851cb5a9faf1c4a62d53444345c4273e3f53",
+    "author-evaluation/all_beam_results_NS2.pkl": "374b6866c2e406f4329a177d6c3849de1256dc753818402a4858c34b8c4e6045",
+    "author-evaluation/processed_paths_NS2n_true_reacs=False_stock=True.pkl": "240d7d4a3527ef363ea65e972fac0f4f22a51e964e5afc1bcbe0bffb90eac0ab",
+    "author-evaluation/top_k_accuracy_true_reacs=False_stock=True.yaml": "54f3c47edcadebc53eecde5299f31115efc70d4d74f65f2b4510358db5d28dcd",
+    "author-evaluation/top_k_accuracy_valid.yaml": "54ccb4e9e3350e35c2dc674f237853b8e4bdb0a1756d8d5529a1a80980cd52b7",
+    "author-evaluation/unique_paths_NS2n.pkl": "bedb34d0df09b0d4b2b199a8aa144e295bf113ac2910db75bc6abc2af4631c7f",
+    "author-evaluation/valid_paths_NS2n.pkl": "fe3e430a3c2d9f825351a4440ddd3911773f9a5af0148fd40a595fb40877f2c9",
+    "candidate-stages.json": "0eb94874e7daf28f7d55b689b16b5fc61d63b2319be926c13e84ebd4bea49b5c",
+    "canonical-reference.json": "87704be79e9620b487a91e0128a3fb6135d88f1493788b48f2fcc2981140c815",
+    "download-get-headers.txt": "2d3b9944d12731a2d2118448c003c69f6a08471607383438a760c32215fddd77",
+    "download-provenance.json": "5e2828612b6af57c84fd30ce9585805a444cf71382dd82ddcabed2d5130da1e7",
+    "flash.ckpt": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1",
+    "generation-started.json": "15b12c4484a40c59e47c99aa26760da862f4008928da95f7605d60a3658bc09b",
+    "infer-protected-snapshots.json": "fc884f269074d0b46bdff3912014fcd5adfa36007eb252bf75afbc1eba70d574",
+    "infer-source-equivalence-after.json": "4c1740fb46e4f273d21f9e8c11f8a8ee7d0ebc1afa593697c2b984813194547c",
+    "infer-source-equivalence-before.json": "4c1740fb46e4f273d21f9e8c11f8a8ee7d0ebc1afa593697c2b984813194547c",
+    "infer-tensor-audit.json": "d166a7491222dca2e9aca7874536851cb5a9faf1c4a62d53444345c4273e3f53",
+    "input-reference.json": "1191746ef4756251c27f71a7e9382617a708a9fe75ecbb495193f036aaaf7f5e",
+    "input-tensors.json": "9310207db418a86cafed9a4915b3d6278b2bacd3a9b1af8d42e46d82d2acbbd5",
+    "manifest.json": "6ef137e8cf4c475257e0e2e0a523ef3164fed3134152786aefe0f6452b6943eb",
+    "raw-candidates-with-scores.json": "2e3090626959196a93f1ebf19c5e938ad82b74714251e2ec154eac9557dcdda6",
+    "safe-parse-filter.json": "48aebd833f69ec2e90905cc0675e7928f870a3c87a6c0ad134d4cfefdf3eb9b0",
+    "scores.json": "599fa17b8cfa5accd96564d29a664189a8c115d7719ee6396e7a6695a5fa365a",
+    "stock-decisions.json": "3708c81ccd67bf52be016145714dc8215a92f7540ca7d106b66ad8ee49133abc"
+  }
+}

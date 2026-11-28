@@ -1,0 +1,8 @@
+{
+  "source_script": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/download_files.sh",
+  "source_script_sha256": "b08b30e4326df113d6404b0c0bd8af8639fe478bf9f56b88cbe1083be7f4efb9",
+  "url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+  "expected_bytes_from_prior_evidence": 39498716,
+  "started_utc": "2026-11-27T06:44:17.893852+00:00",
+  "hash_scope": "Locally computed SHA256 for provenance/integrity; NOT an official published checksum."
+}

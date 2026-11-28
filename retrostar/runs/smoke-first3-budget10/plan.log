@@ -1,0 +1,13 @@
+11-24 13:19 root         INFO     Loading starting molecules from /mnt/d/LatentState-assets/retrostar-reproduction/source/dataset/origin_dict.csv
+11-24 13:19 root         INFO     23081629 starting molecules loaded
+11-24 13:19 root         INFO     3 routes extracted from /mnt/d/LatentState-assets/retrostar-reproduction/runs/smoke-first3-budget10/first3.pkl loaded
+11-24 13:19 root         INFO     Templates: /mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/template_rules_1.dat
+11-24 13:19 root         INFO     Loading trained mlp model from /mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/saved_rollout_state_1_2048.ckpt
+11-24 13:20 root         INFO     Initializing value model: latent_dim=128
+11-24 13:20 root         INFO     Loading value nn from /mnt/d/LatentState-assets/retrostar-reproduction/source/saved_models/best_epoch_final_4.pt
+11-24 13:20 root         INFO     Final search status | success value | iter: 3.544047068111047 | inf | 10
+11-24 13:20 root         INFO     Succ: 0/1/3 | avg time: 6.40 s | avg iter: 10.00
+11-24 13:20 root         INFO     Final search status | success value | iter: 7.567977817750867 | inf | 10
+11-24 13:20 root         INFO     Succ: 0/2/3 | avg time: 5.10 s | avg iter: 10.00
+11-24 13:20 root         INFO     Final search status | success value | iter: 4.089373031748431 | inf | 10
+11-24 13:20 root         INFO     Succ: 0/3/3 | avg time: 4.79 s | avg iter: 10.00

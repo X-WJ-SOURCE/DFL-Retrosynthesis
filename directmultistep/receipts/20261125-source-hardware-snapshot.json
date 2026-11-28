@@ -1,0 +1,25 @@
+{
+    "created_utc":  "2026-11-25T09:57:44.5626302Z",
+    "source_url":  "https://github.com/batistagroup/DirectMultiStep",
+    "tag":  "v1.0.0",
+    "commit":  "95608cd266ebe85303a44e44808644a0f9e3380e",
+    "source_status":  [
+
+                      ],
+    "publication_commit_verified":  false,
+    "gpu":  "NVIDIA GeForce RTX 5070 Laptop GPU, 8151 MiB, 591.86",
+    "host_memory_bytes":  34142187520,
+    "disks":  [
+                  {
+                      "Name":  "C",
+                      "Used":  375137144832,
+                      "Free":  54360629248
+                  },
+                  {
+                      "Name":  "D",
+                      "Used":  476641853440,
+                      "Free":  115681947648
+                  }
+              ],
+    "scope":  "Hardware and source snapshot only; not a reproduction result"
+}

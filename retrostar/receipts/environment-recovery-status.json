@@ -1,0 +1,706 @@
+{
+  "status": "running",
+  "started_at": "2026-11-24T12:47:38.539540+08:00",
+  "budget_seconds": 1800,
+  "original_solve_packages": 115,
+  "installation_started": true,
+  "verification_executed": false,
+  "partials_preserved": true,
+  "source_inventory_and_sprs_untouched": true,
+  "verified_archives": [
+    {
+      "filename": "_openmp_mutex-4.5-8_kmp_llvm.conda",
+      "md5": "b4d1b93dd1dab4eea23395fd5e5b357d",
+      "sha256": "b8de006376660eb12c7fc40803c97e1480bf4bc1253f0d59694b12f81b52fe14",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "atk-1.0-2.36.0-h3371d22_4.tar.bz2",
+      "md5": "661e1ed5d92552785d9f8c781ce68685",
+      "sha256": "dde04e006d330e42165c49778546c466aa5ae03499f20cdd2bcbc7f0306f896d",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "boost-1.74.0-py37h796e4cb_5.tar.bz2",
+      "md5": "390b8471530218553e943a61b71530ac",
+      "sha256": "68c3ee0ea632fecbc51baf9ec3701eb61f6a796abab4450e9d3c5f6462621c2a",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "boost-cpp-1.74.0-h312852a_4.tar.bz2",
+      "md5": "22ee6de84c28eb7bd76802cf071c5d25",
+      "sha256": "422be390edc97ae9cdc3cc6a05d4a081f18152e234ad94ca25c935f1ae253fa7",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "bzip2-1.0.8-hda65f42_10.conda",
+      "md5": "e675fabcf81499adc7edf58124fb1e01",
+      "sha256": "1a0d382c515ebf55f8ee1f38c8b81bc95af5c2acc42ad53b66bc5df932032f96",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "ca-certificates-2026.11.20-hbd8a1cb_0.conda",
+      "md5": "05f63e1cbcb57e737619f989a2b8c8b3",
+      "sha256": "8c104262bf331b14478e36c6cedd63b558d4b7ff96f218742a91878353edeed1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "cairo-1.16.0-h6cf1ce9_1008.tar.bz2",
+      "md5": "a43fb47d15e116f8be4be7e6b17ab59f",
+      "sha256": "f740f111868c26a5ba316955bf6dfab9dc338b2141b1b40095e0986399d2e31f",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "cffi-1.14.6-py37hc58025e_0.tar.bz2",
+      "md5": "22353c1d4290972e3ed35e50af0b9c70",
+      "sha256": "5403c79abd86073bd13a3541ec22babd731967e8e97ba338f9d7c2cc092255f7",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "cpuonly-2.0-0.tar.bz2",
+      "md5": "1cf3a59ef90a4078c253e3b02c272065",
+      "sha256": "f9107aca2a9d23a032634644df5cdb8d0185337891593ce540adc480810ab539",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "decorator-4.4.2-py_0.tar.bz2",
+      "md5": "d2eabb9cabd212e1ec6a9463bd846243",
+      "sha256": "22bfa04f517ef29c279945394bbd65511854448ec7759d7fa4bf1fbd1bd65750",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "expat-2.9.0-hd2095e1_0.conda",
+      "md5": "7ddc762bb33ba2adb9b46742c8af84bf",
+      "sha256": "a59722000e2afd899c55465daa222aa510dcb035439dd7cd0ee18f7e938f664c",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "font-ttf-dejavu-sans-mono-2.37-hab24e00_0.tar.bz2",
+      "md5": "0c96522c6bdaed4b1566d11387caaf45",
+      "sha256": "58d7f40d2940dd0a8aa28651239adbf5613254df0f75789919c4e6762054403b",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "font-ttf-inconsolata-3.000-h77eed37_0.tar.bz2",
+      "md5": "34893075a5c9e55cdafac56607368fc6",
+      "sha256": "c52a29fdac682c20d252facc50f01e7c2e7ceac52aa9817aaf0bb83f7559ec5c",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "font-ttf-source-code-pro-2.038-h77eed37_0.tar.bz2",
+      "md5": "4d59c254e01d9cde7957100457e2d5fb",
+      "sha256": "00925c8c055a2275614b4d983e1df637245e19058d79fc7dd1a93b8d9fb4b139",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "font-ttf-ubuntu-0.83-h77eed37_4.conda",
+      "md5": "1df978a6efeb98fa80b96f2860b9b280",
+      "sha256": "a7384ac883b1acf492fd1aef27431f0f1a647bbb8b5709a1bfab11b0a765f5e5",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "fontconfig-2.14.2-h14ed4e7_0.conda",
+      "md5": "0f69b688f52ff6da70bccb7ff7001d1d",
+      "sha256": "155d534c9037347ea7439a2c6da7c24ffec8e5dd278889b4c57274a1d91e0a83",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "fonts-conda-ecosystem-1-0.tar.bz2",
+      "md5": "fee5683a3f04bd15cbd8318b096a27ab",
+      "sha256": "a997f2f1921bb9c9d76e6fa2f6b408b7fa549edd349a77639c9fe7a23ea93e61",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "fonts-conda-forge-1-hc364b38_1.conda",
+      "md5": "a7970cd949a077b7cb9696379d338681",
+      "sha256": "54eea8469786bc2291cc40bca5f46438d3e062a399e8f53f013b6a9f50e98333",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "freetype-2.12.1-h267a509_2.conda",
+      "md5": "9ae35c3d96db2c94ce0cef86efdfa2cb",
+      "sha256": "b2e3c449ec9d907dd4656cb0dc93e140f447175b125a3824b31368b06c666bb6",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "fribidi-1.0.18-h7cc23a3_0.conda",
+      "md5": "a14a9f11f543b9a5c03ae6a5c2245b0a",
+      "sha256": "6cabdf62dad4973ef0fe8b0d80c4b5b5d76ac9249da91f26f663cb44acdcc6a1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "future-0.18.2-py37h89c1867_5.tar.bz2",
+      "md5": "68fcb05994b3c09ca5f9090c4cb8cc16",
+      "sha256": "9ac7beb34c60bdee00f179568d5296cf7bcf4a1d1dd734a2ecd94b84758087b8",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "gdk-pixbuf-2.42.6-h04a7f16_0.tar.bz2",
+      "md5": "b24a1e18325a6e8f8b6b4a2ec5860ce2",
+      "sha256": "246a84ad5c76fe16589f98a554ab2c8e745042c05abd7d49bc572bcd8a5e7cc0",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "gettext-0.25.1-h0e23cf9_2.conda",
+      "md5": "9b6567ae3ec9c82e453d1a1c289746c9",
+      "sha256": "d1e6ef6759c207e3d7c65162033c803a5ae48cf6c8b9929c6d7e504d5cd2123f",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "gettext-tools-0.25.1-h0e23cf9_2.conda",
+      "md5": "34cbda88de5f6fb5b1b967510b9c1df3",
+      "sha256": "c9e1c26e0d5f0cdcf11f2a02f87b4f833ae0b57a0ea7827d09b67ef1fbc5776e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "giflib-5.2.2-ha257d8a_1.conda",
+      "md5": "bd7c3a8586ed0101f094962100d30a63",
+      "sha256": "3611c5d605cd56017704e6c01c7bd849e74a656a546d4c49d655fde49ddfeecc",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "graphite2-1.3.15-h54a6638_1.conda",
+      "md5": "f9fe2984587fa8235a6af6004760cd18",
+      "sha256": "7fa3b6a9c081fa3e545573152a788d061a0a0ba57df7251cc0f4f75225fc93e7",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "graphviz-2.49.1-h85b4f2f_0.tar.bz2",
+      "md5": "9705e060a5e6395db9b0784220aa0b92",
+      "sha256": "63c1583045e6649cadc1dfdbb7a6cfe196ee653d340fdb5b48ed548e365e3d00",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "gtk2-2.24.33-h539f30e_1.tar.bz2",
+      "md5": "606777b4da3664d5c9415f5f165349fd",
+      "sha256": "2a0aef09a947e3768a426b0ea414ddd1e015c9804a46de619a5e67a689ea1dec",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "gts-0.7.6-h64030ff_2.tar.bz2",
+      "md5": "112eb9b5b93f0c02e59aea4fd1967363",
+      "sha256": "ed9ae774aa867ad41bb0aa3f4a088f326dec32ab3468040322dbbd6c5bf33b0a",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "harfbuzz-3.0.0-h83ec7ef_1.tar.bz2",
+      "md5": "5dbf3f949c17cc12482e5440b8c4770e",
+      "sha256": "310eba7bc1c6146d1916c6e289a4ac1ac7b6fd1349f1b4d10510a720cad58584",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "icu-68.2-h9c3ff4c_0.tar.bz2",
+      "md5": "6618c9b191638993f2a818c6529e1b49",
+      "sha256": "8b39b408cc8b1450454ac8bb7bf7b56ca8b787fbfc26c767a21d5df57dffeab7",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "jpeg-9e-h0b41bf4_3.conda",
+      "md5": "c7a069243e1fbe9a556ed2ec030e6407",
+      "sha256": "8f73194d09c9ea4a7e2b3562766b8d72125cc147b62c7cf83393e3a3bbfd581b",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "lcms2-2.14-h6ed2654_0.tar.bz2",
+      "md5": "dcc588839de1445d90995a0a2c4f3a39",
+      "sha256": "cbadb4150850941bf0518ba948effbbdd89b2c28dfdfed54eae196037e015b43",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "ld_impl_linux-64-2.46.1-bootstrap_ha15bf96_3.conda",
+      "md5": "e82d33173910cc8da8da4e51d732ff3e",
+      "sha256": "c3111ef2fcc5372d3c9fc36116f571107f7cd5de94a0f443a803fc037a5aeea7",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "lerc-4.3.0-he78707d_0.conda",
+      "md5": "78908f9592dbe2cebd57082bf8c57000",
+      "sha256": "467aa52e9ba7a438f17944909e1904399eab863778ab501cf271e30cfa4bc6f3",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libasprintf-0.25.1-h0e23cf9_2.conda",
+      "md5": "708966b4a89392fe7b7d348f41501ffc",
+      "sha256": "cd1acde49a1915b7a62a9678bdf42557f083d63f08d4ccc5cd9834553be96eb1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libasprintf-devel-0.25.1-h0e23cf9_2.conda",
+      "md5": "c0dd9a89527063ff9b238987c428eb2d",
+      "sha256": "bb39b2e6c77cd794089161eb41a89f9af5e7b200fa4ffa6eea7bb48203959736",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libblas-3.9.0-8_mkl.tar.bz2",
+      "md5": "00e60cc02f730434fdc532cc0be11c98",
+      "sha256": "8a095eeda923b44e5c3787496843729f006db3de82de740f87939d368b356a5e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libcblas-3.9.0-8_mkl.tar.bz2",
+      "md5": "9f1aa95bf795cc168ee500a39e0ce3a1",
+      "sha256": "f288d8b2ac85f8416fbc0d10bf320ceb0ed1717a7c8d5c53ccdbad435dff8e9e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libdeflate-1.25-hd45a770_1.conda",
+      "md5": "40f9b31aa9cf007789867df0decd0492",
+      "sha256": "82e134c8a08b1eed9a2ed8ab578b89aa1730dcde3dea8dd87645ed0637878e54",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libexpat-2.9.0-hd2095e1_0.conda",
+      "md5": "317ecabe4a58b3068c7958dc5eb89e43",
+      "sha256": "7b930a8b6bc6553cb754b4977a11f9c862c719a652fc2d128d89270992ce8beb",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libffi-3.3-h58526e2_2.tar.bz2",
+      "md5": "665369991d8dd290ac5ee92fce3e6bf5",
+      "sha256": "bfa80758d38a4f50089c38340b4577d476daaf10967ab2dfc2de9650854705f0",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libgcc-16.2.0-ha9f2e26_7.conda",
+      "md5": "735629b400b70eeab21a2ba8f5b1c2ce",
+      "sha256": "e031634c3a928f9594eba868bc46ef5230d6571a364a0c63215b06c4563bfcea",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libgcc-ng-16.2.0-h69a702a_7.conda",
+      "md5": "2005515ac9340f816fb2ac7e83afe553",
+      "sha256": "03b54d7008de080a17cc2174b0e4acd6d06e1c981b2eb19846f46d8f59966034",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libgd-2.3.3-h6ad9fb6_0.tar.bz2",
+      "md5": "45142dc44fcd04934f9ad68ce205e54d",
+      "sha256": "3d180465ebe394c9dfcdb741b00754625e31342f123ccd643b7edd3d61717c24",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libgettextpo-0.25.1-h0e23cf9_2.conda",
+      "md5": "de2346aa9d78288e6924b01a2db091c1",
+      "sha256": "58bbdb3ee8ab85fff94435bcf4a335fd5e7b61d4d84f15d9afc8b4207d522ea3",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libgettextpo-devel-0.25.1-h0e23cf9_2.conda",
+      "md5": "e98641c8a9e77ee9825c3064d96df89d",
+      "sha256": "33f62b42aae11d94fda9bc1c65e8d272488ddf58e997766736e71e5973a4700e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libglib-2.68.4-h3e27bee_0.tar.bz2",
+      "md5": "23767bef4fd0fb2bda64405df72c9454",
+      "sha256": "be3cb15ddabaccd0114cb8cd126a32587485370c1489e86714ef405565a85c7d",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libiconv-1.18-h0cb94f2_3.conda",
+      "md5": "f92233bf33e24a25668bb2119e2c51f9",
+      "sha256": "f943117edb9cd4d9c61cc972eee5a34291dc55ea7a6e9e38da104995841cbcb6",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "liblapack-3.9.0-8_mkl.tar.bz2",
+      "md5": "2bd1d6d072bcd2e94517a977cd5e3316",
+      "sha256": "1aceef2d42a820c222e6be6db975f41921490710fa69c77d83d3133470007239",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libltdl-2.4.3a-h5888daf_0.conda",
+      "md5": "8e5de39cab514fa908fcaa7ba37a8738",
+      "sha256": "7620c6425d4491e17083106ca49624448fc16186c30a93cf2b58f862bba416d1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "liblzma-5.8.3-hb03c661_1.conda",
+      "md5": "1390b7c5ac0b1d8e447bc5efa6d3c8c2",
+      "sha256": "9787df8c22a59c9a70d3e5a10db9ad663485e75e9ccc3f09bd092cb7b95e0dab",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "liblzma-devel-5.8.3-hb03c661_1.conda",
+      "md5": "6d83d6a332c19424e9e66b69b180ec11",
+      "sha256": "adef6e8b60afb684110b06b5310977c6836e1c923ce3ec199f45c0f000b42f20",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libpng-1.6.43-h2797004_0.conda",
+      "md5": "009981dd9cfcaa4dbfa25ffaed86bcae",
+      "sha256": "502f6ff148ac2777cc55ae4ade01a8fc3543b4ffab25c4e0eaa15f94e90dd997",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "librsvg-2.52.2-hc3c00ef_0.tar.bz2",
+      "md5": "3cd7a9c521da1d3dbfdc37fc62ea9e47",
+      "sha256": "875eb421d24097f8342a7635275a9358020357e2a4f3c976088507aaab8da230",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libsqlite-3.46.0-hde9e2c9_0.conda",
+      "md5": "18aa975d2094c34aef978060ae7da7d8",
+      "sha256": "daee3f68786231dad457d0dfde3f7f1f9a7f2018adabdbb864226775101341a8",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libstdcxx-16.2.0-h934c35e_7.conda",
+      "md5": "9b6707e0caca917fa6ea9ee473f37a5d",
+      "sha256": "fa7018298629fc429971fffd6ecba3d27a7b02e4e890d6a93ea01ffebe8cb745",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libstdcxx-ng-16.2.0-hdf11a46_7.conda",
+      "md5": "25a23bde5e26d548374f3e02b4669670",
+      "sha256": "337f481db36cc357884f05f404ccd1b3a7e0fc1ee48ec5c884e4281d213bc863",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libtiff-4.4.0-h82bc61c_5.conda",
+      "md5": "e712a63a21f9db647982971dc121cdcf",
+      "sha256": "f81d38e7458c6ba2fcf93bef4ed2c12c2977e89ca9a7f936ce53a3338a88352f",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libtool-2.5.4-h5888daf_0.conda",
+      "md5": "90697d80c181414aa3472199e136a04e",
+      "sha256": "c8245c70ba5b075e0cd61f430afbda00b60931603ed4ea31ce89e7fe930e4e3d",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libuuid-2.42.4-hcfc3c73_1.conda",
+      "md5": "d852293faea3c04a6e896b908b43aded",
+      "sha256": "0e2e8f2daa9306e67f046e31092d637431d8cf0a26c407ab22401d108c2d4631",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libwebp-1.2.4-h522a892_0.tar.bz2",
+      "md5": "802e43f480122a85ae6a34c1909f8f98",
+      "sha256": "56520354bc39baeab8df964138639110eafa6069e34e9545f8818c8abd742f32",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libwebp-base-1.2.4-h166bdaf_0.tar.bz2",
+      "md5": "ac2ccf7323d21f2994e4d1f5da664f37",
+      "sha256": "221f2e138dd264b7394b88f08884d93825d38800a51415059e813c02467abfd1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libxcb-1.13-h7f98852_1004.tar.bz2",
+      "md5": "b3653fdc58d03face9724f602218a904",
+      "sha256": "8d5d24cbeda9282dd707edd3156e5fde2e3f3fe86c802fa7ce08c8f1e803bfd9",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libxml2-2.9.12-h72842e0_0.tar.bz2",
+      "md5": "bd14fdf5b9ee5568056a40a6a2f41866",
+      "sha256": "f6a73e130baa4aac43b8dd7cda64c74ef603590930cee6be2d0efe6552822446",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "libzlib-1.2.13-h4ab18f5_6.conda",
+      "md5": "27329162c0dc732bcf67a4e0cd488125",
+      "sha256": "8ced4afed6322172182af503f21725d072a589a6eb918f8a58135c1e00d35980",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "llvm-openmp-23.1.6-h7148c6a_0.conda",
+      "md5": "877df5737d112b7e276884b5f333a925",
+      "sha256": "5fc94ed497a20960338062443deb22bff9b5a653b4d0650dfc53944de56692a8",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "ncurses-6.6-hdb14827_1.conda",
+      "md5": "ee6c0cd80a60961a1f48aa3e0b91f986",
+      "sha256": "5d46557214ed184381dafe835b7c94a474a1c3b307a08a250b1ea4779b44ffb3",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "networkx-2.5.1-pyhd8ed1ab_0.tar.bz2",
+      "md5": "c949bad9afedd108f9c6a00faa93e8e2",
+      "sha256": "a709929c8da3313c0be7a611e76cdc6c5ae7725b727893c520881014f915c0f9",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "ninja-1.13.2-h171cf75_1.conda",
+      "md5": "2db7a395d7dc2b6ed5effaf68fb99443",
+      "sha256": "2b5f2e865122f9fc0637f520a7cb22e16b9727b2db6761ee16cb5e6404412c81",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "numpy-1.19.5-py37h3e96413_3.tar.bz2",
+      "md5": "7d74599bf4ce2f2e70bdf4ba65ca8620",
+      "sha256": "fc9a2424fee2bdf35389564044cb7a32f19750f8b9a47a77b4fc88d40108e9f8",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "openjpeg-2.5.0-h7d73246_1.tar.bz2",
+      "md5": "a11b4df9271a8d7917686725aa04c8f2",
+      "sha256": "a715cba5649f12a1dca53dfd72fc49577152041f033d7595cf4b6a655a5b93b6",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "openssl-1.1.1w-hd590300_0.conda",
+      "md5": "301e70057a3bd399640bb16bbdf87995",
+      "sha256": "4fe19885c77f0758084feb54954bd1977dfeeab7134fba0a1d9c0cfff821d6bd",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pandas-1.1.5-py37hdc94413_0.tar.bz2",
+      "md5": "b554d3848d0b53d6d1065a957627f141",
+      "sha256": "03e4188997a20643100a1c3ab2dd0cd4dbfbd8ba7e8a8574bf34974bacb3975f",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pango-1.48.10-h54213e6_2.tar.bz2",
+      "md5": "b7ed7c76c9360db1f91afba2e220007b",
+      "sha256": "f7570969dd2eadeedcedaf122d1ef62e1275582753972cafba3314e8a97af472",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pcre-8.45-h9c3ff4c_0.tar.bz2",
+      "md5": "c05d1820a6d34ff07aaaab7a9b7eddaa",
+      "sha256": "8f35c244b1631a4f31fb1d66ab6e1d9bfac0ca9b679deced1112c7225b3ad138",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pillow-9.2.0-py37h850a105_2.tar.bz2",
+      "md5": "9532a440710f0245e79070561762e138",
+      "sha256": "92257e51569c8a91b99b9c04b0642e3bab77cbaa71e45bf38d9445a749a040f0",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pip-22.3.1-pyhd8ed1ab_0.tar.bz2",
+      "md5": "da66f2851b9836d3a7c5190082a45f7d",
+      "sha256": "7a86b2427abbf5cf695da192ba1c03130115f157297e7bfde65f0a18a345a7bc",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pixman-0.46.4-h54a6638_3.conda",
+      "md5": "0ee5bb30034b081a1386c1e2c98ab0a7",
+      "sha256": "829d8288764282de5a9f7b9169acb75cc7dc0b6c3fe2535cfe87dea3436bbc5d",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pthread-stubs-0.4-h7cc23a3_1004.conda",
+      "md5": "bb66b610707b811e3c65181a6431e7a8",
+      "sha256": "4a44fd00ea73b79ca2c89b0727b9ccf61c506ead71e67a9abfa4c590042b5a4a",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pycairo-1.21.0-py37h0afab05_1.tar.bz2",
+      "md5": "f85f4c73d9e9a6c3879ed23dc0e46599",
+      "sha256": "3d8e26704ae287d71efd66433d4c96204363f9da599b801878ecc89d67ccef8b",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pycparser-2.21-pyhd8ed1ab_0.tar.bz2",
+      "md5": "076becd9e05608f8dc72757d5f3a91ff",
+      "sha256": "74c63fd03f1f1ea2b54e8bc529fd1a600aaafb24027b738d0db87909ee3a33dc",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "python-dateutil-2.9.0-pyhd8ed1ab_0.conda",
+      "md5": "2cf4264fffb9e6eff6031c5b6884d61c",
+      "sha256": "f3ceef02ac164a8d3a080d0d32f8e2ebe10dd29e3a685d240e38b3599e146320",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "python-graphviz-0.16-pyh243d235_2.tar.bz2",
+      "md5": "8a37b68eb6fd242a4112781c2f7b4b98",
+      "sha256": "993103be8abb96b9583d117248a804a4a341a075744180c3d9537207495cac7e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "python_abi-3.7-4_cp37m.conda",
+      "md5": "d5fa71a1bac31ad985348ffff6b399c4",
+      "sha256": "41e24c44ace2f1c1e72995deb7feb00d537eb2327d8d3fea35e5042015e4dcab",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pytorch-1.7.1-cpu_py37hf1c21f6_2.tar.bz2",
+      "md5": "170712c41560cebaf70ab02b95e359c8",
+      "sha256": "37a82783fb0e4541203e68a8beb1a9fe19feded89145594ec6340ed823923c61",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pytorch-mutex-1.0-cpu.tar.bz2",
+      "md5": "49565ed726991fd28d08a39885caa88d",
+      "sha256": "d48c964188ca49660d750cffd73698d217cf94e694cd51987f9f186425435e76",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "pytz-2024.2-pyhd8ed1ab_0.conda",
+      "md5": "260009d03c9d5c0f111904d851f053dc",
+      "sha256": "81c16d9183bb4a6780366ce874e567ee5fc903722f85b2f8d1d9479ef1dafcc9",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "rdkit-2020.09.1-py37h0c252aa_0.tar.bz2",
+      "md5": "fa7ef0f755e7da7ad4800f9d92c4a83a",
+      "sha256": "403213a89801bd6f27446124787feb5b50f66a1cd5225039b9cd363593b13e20",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "readline-8.3-hd6e31c0_1.conda",
+      "md5": "69c01c781e7c8190bbdaf79e3848c5ca",
+      "sha256": "01b3fe073a66e321970d09e04b388708f8cbdca5cdfbfcb7c9eeb470ad10383d",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "setuptools-59.8.0-py37h89c1867_1.tar.bz2",
+      "md5": "136867136f5a231f42cb5ea0e0b5a18b",
+      "sha256": "d61584de40532593160e3838b6da23c7b4168813aaa3d89463178abf28232bd2",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "six-1.16.0-pyh6c4a22f_0.tar.bz2",
+      "md5": "e5f25f8dbc060e9a8d912e432202afc2",
+      "sha256": "a85c38227b446f42c5b90d9b642f2c0567880c15d72492d8da074a59c8f91dd6",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "sqlite-3.46.0-h6d4b2fc_0.conda",
+      "md5": "77ea8dff5cf8550cc8f5629a6af56323",
+      "sha256": "e849d576e52bf3e6fc5786f89b7d76978f2e2438587826c95570324cb572e52b",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "tk-8.6.13-noxft_h4845f30_101.conda",
+      "md5": "d453b98d9c83e71da0741bb0ff4d76bc",
+      "sha256": "e0569c9caa68bf476bead1bed3d79650bb080b532c64a4af7d8ca286c08dea4e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "tqdm-4.56.0-pyhd8ed1ab_0.tar.bz2",
+      "md5": "63018cb9f2c144516a081028651ed4ed",
+      "sha256": "1b0b3aac7b1ee558e355a540cf4b616b9b9db9c5db464eec2754ae2165e693cd",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "typing_extensions-4.7.1-pyha770c72_0.conda",
+      "md5": "c39d6a09fe819de4951c2642629d9115",
+      "sha256": "6edd6d5be690be492712cb747b6d62707f0d0c34ef56eefc796d91e5a03187d1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "wheel-0.42.0-pyhd8ed1ab_0.conda",
+      "md5": "1cdea58981c5cbc17b51973bcaddcea7",
+      "sha256": "80be0ccc815ce22f80c141013302839b0ed938a2edb50b846cf48d8a8c1cfa01",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-kbproto-1.0.7-hb9d3cd8_1003.conda",
+      "md5": "e87bfacb110d85e1eb6099c9ed8e7236",
+      "sha256": "849555ddf7fee334a5a6be9f159d2931c9d076ffb310a9e75b9124f789049d3e",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libice-1.1.2-h280c20c_0.conda",
+      "md5": "85c9442aec283b4e464fa9ecc484a2f3",
+      "sha256": "49b532d1df875c6749d9078b56a76f3f5db49a5abe0ca620b593ed474ef0ebf1",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libsm-1.2.6-h0d788c3_1.conda",
+      "md5": "aa7459ed9ad086ba11dda843d764b33d",
+      "sha256": "ef907caee0665cf3b0f775602cc50e388e3bade8ce22ecade0873ff26604b2fd",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libx11-1.8.4-h0b41bf4_0.conda",
+      "md5": "ea8fbfeb976ac49cbeb594e985393514",
+      "sha256": "3c6862a01a39cdea3870b132706ad7256824299947a3a94ae361d863d402d704",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libxau-1.0.12-h7cc23a3_2.conda",
+      "md5": "da33efee1a93603d92e06d4a2b68def6",
+      "sha256": "3ec065b94554dc48a4ca582a960a5484bc166b26e83ce0954653e08d17e8bd53",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libxdmcp-1.1.5-h7cc23a3_2.conda",
+      "md5": "eabfc45786244de252090cf8d55128a8",
+      "sha256": "8a095df9bc1d2e50f2504ce8858a047ae29ea634aad6cc0b43298c63361da6d9",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libxext-1.3.4-h0b41bf4_2.conda",
+      "md5": "82b6df12252e6f32402b96dacc656fec",
+      "sha256": "73e5cfbdff41ef8a844441f884412aa5a585a0f0632ec901da035a03e1fe1249",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-libxrender-0.9.10-h7f98852_1003.tar.bz2",
+      "md5": "f59c1242cc1dd93e72c2ee2b360979eb",
+      "sha256": "7d907ed9e2ec5af5d7498fb3ab744accc298914ae31497ab6dcc6ef8bd134d00",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-renderproto-0.11.1-hb9d3cd8_1003.conda",
+      "md5": "bf90782559bce8447609933a7d45995a",
+      "sha256": "54dd934b0e1c942e54759eb13672fd59b7e523fabea6e69a32d5bf483e45b329",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-xextproto-7.3.0-hb9d3cd8_1004.conda",
+      "md5": "bc4cd53a083b6720d61a1519a1900878",
+      "sha256": "f302a3f6284ee9ad3b39e45251d7ed15167896564dc33e006077a896fd3458a6",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xorg-xproto-7.0.31-h7cc23a3_1009.conda",
+      "md5": "14b34da0e15f765bf8b0bafe3a030a63",
+      "sha256": "de88a3b3c97a75ba88153242e01b6f85401108d7ab2e70e7d45b3a19961c0116",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xz-5.8.3-ha02ee65_1.conda",
+      "md5": "36a079606b3aaf9d726211825f182452",
+      "sha256": "547b2392d8f7b76efd4a0970946f6da2a1136ad5fe3dc936af81e02eb7181076",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xz-gpl-tools-5.8.3-ha02ee65_1.conda",
+      "md5": "137db930adb0b3c5407485e0e1a50cfa",
+      "sha256": "ed6dbec5e4f0f71e7ac629b90dc4c9fba38d194cc88eab891c29e461b408977a",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "xz-tools-5.8.3-hb03c661_1.conda",
+      "md5": "10d693a2db6e8339e4eebcb3a3dae88d",
+      "sha256": "c74fa3eddd3ea648456517948f85068d8a07acad7752fd83c7e95b6cebb7114a",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "zlib-1.2.13-h4ab18f5_6.conda",
+      "md5": "559d338a4234c2ad6e676f460a093e67",
+      "sha256": "534824ea44939f3e59ca8ebb95e3ece6f50f9d2a0e69999fbc692311252ed6ac",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "zstd-1.5.6-ha6fb4c9_0.conda",
+      "md5": "4d056880988120e29d75bfff282e0f45",
+      "sha256": "c558b9cc01d9c1444031bd1ce4b9cff86f9085765f17627a6cd85fc623c8a02b",
+      "source": "existing-cache"
+    },
+    {
+      "filename": "mkl-2020.4-h726a3e6_304.tar.bz2",
+      "md5": "b9b35a50e5377b19da6ec0709ae77fc3",
+      "sha256": "bf8dd4ebff7555c60961f6138dc0f1c4cc1dee0031537c02d542d3610f2e2e00",
+      "source": "resumed-fragments",
+      "metadata_sha256_available": false
+    },
+    {
+      "filename": "python-3.7.9-hffdb5ce_100_cpython.tar.bz2",
+      "md5": "cd891924d5e323c03bb8f77f37b225f8",
+      "sha256": "3ed4651791ba637f4696f9260caaf10fd6e6c0dc67277b760464f5bcaf67960c",
+      "source": "resumed-fragments",
+      "metadata_sha256_available": false
+    }
+  ],
+  "elapsed_seconds": 217.27,
+  "installed_package_records": 0
+}

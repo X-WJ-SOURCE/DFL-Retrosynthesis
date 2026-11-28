@@ -1,0 +1,47 @@
+{
+  "status": "PASS_PUBLIC_IMPLEMENTATION_E2_ENGINEERING_VALIDATION",
+  "scope": "Fixed n1 indices 0,1,2 CPU beam5; checkpoint recovery/skip and offline author-score recalculation only; not paper numerical reproduction",
+  "pre_execution_observation": "Windows and Ubuntu process lists contained no residual inference process; no existing E2 run directory or artifacts found. E1 existed and was left unchanged.",
+  "command": "wsl -d Ubuntu -- bash /mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.sh",
+  "exit_code": 0,
+  "run_directory": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\run-e2-n1-indices012-beam5",
+  "log": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\logs\\e2-20261126T075628Z.log",
+  "exit_code_file": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\logs\\e2-20261126T075628Z.exitcode",
+  "manifest": "preflight/run-e2-n1-indices012-beam5/manifest.json",
+  "conditions": {"dataset":"n1","indices":[0,1,2],"model":"explorer XL","device":"cpu","beam":5,"seed":42,"threads":4,"n_steps":null,"starting_material":null,"max_length":1074,"check_stock":false,"check_true_reacs":false},
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "per_index": [
+    {"index":0,"generation_seconds":128.80101013183594,"raw":5,"safe_literal":5,"author_valid":5,"author_processed_no_stock":3,"valid_exact_rank":null,"valid_permutation_rank":null,"processed_exact_rank":null,"processed_permutation_rank":null},
+    {"index":1,"generation_seconds":1203.4520676136017,"raw":5,"safe_literal":5,"author_valid":5,"author_processed_no_stock":3,"valid_exact_rank":3,"valid_permutation_rank":1,"processed_exact_rank":null,"processed_permutation_rank":1},
+    {"index":2,"generation_seconds":180.7003412246704,"raw":5,"safe_literal":5,"author_valid":5,"author_processed_no_stock":4,"valid_exact_rank":null,"valid_permutation_rank":null,"processed_exact_rank":null,"processed_permutation_rank":null}
+  ],
+  "aggregate": {
+    "denominator":3,"raw_candidates":15,"literal_safe":15,"author_valid":15,"author_processed_no_stock":10,
+    "valid_exact_top1_through_top5_counts":[0,0,1,1,1],
+    "valid_permutation_top1_through_top5_counts":[1,1,1,1,1],
+    "processed_exact_top1_through_top5_counts":[0,0,0,0,0],
+    "processed_permutation_top1_through_top5_counts":[1,1,1,1,1],
+    "processed_permutation_top1_through_top5_percent_author_rounded":["33.3","33.3","33.3","33.3","33.3"],
+    "targets_with_remaining_processed_candidate":3,
+    "warning":"Author solved (correct)=3 means candidates remain after enabled filters; it is not reference-route match accuracy. Exact rank may disappear after permutation-aware deduplication retains an earlier equivalent representation."
+  },
+  "recovery_validation": {
+    "method":"Intentional clean process boundary after index0 atomically completed, then fresh-process resume. No forced crash or actual interrupted mid-decode recovery was claimed.",
+    "checkpoint_phase":{"generated":[0],"exit_code":0,"receipt":"preflight/run-e2-n1-indices012-beam5/run-1795679790303104928.json"},
+    "resume_phase":{"skipped":[0],"generated":[1,2],"exit_code":0,"receipt":"preflight/run-e2-n1-indices012-beam5/run-1795679981989710985.json"},
+    "full_resume_phase":{"skipped":[0,1,2],"generated":[],"exit_code":0,"receipt":"preflight/run-e2-n1-indices012-beam5/run-1795681434635869960.json"},
+    "completed_artifact_hashes_verified_before_skip":true
+  },
+  "offline_validation": {
+    "receipt":"preflight/run-e2-n1-indices012-beam5/offline-1795681515535086215.json",
+    "directory":"preflight/run-e2-n1-indices012-beam5/offline-1795681566751944701",
+    "source":"Saved per-index raw-candidates-with-scores.json and input-reference.json, with completed checkpoint SHA256 verified",
+    "model_loaded":false,"generation_calls":0,"exit_code":0,"per_index_scores_identical":true,
+    "author_functions":"find_valid_paths, find_matching_paths, find_top_n_accuracy, process_path_single and ModelEvaluator.calculate_valid_paths_accuracy/calculate_processed_paths_accuracy",
+    "safety_prefilter":"ast.literal_eval before upstream eval; all 15 candidates passed, none removed",
+    "upstream_pickled_valid_and_processed_paths_equal_independent_author_function_outputs":true
+  },
+  "integrity": {"e1_all_existing_file_hashes_unchanged":true,"formal_plan_hash_unchanged":true,"frozen_inputs_source_scoring_files_and_adapter_hashes_in_manifest":true},
+  "limitations":["No correct n1 stock acquired: stock-filtered scoring remains BLOCKED; check_stock and check_true_reacs disabled explicitly","Three samples beam5 are engineering validation, not comparable to paper full-set beam50 metrics","Public checkpoint/tag 6 encoder layers versus paper Table5 8 layers remains unresolved; no preset edits or strict-load bypass","No full evaluation, training, E1 overwrite, formal-plan change, or old Retro results/environment modifications"],
+  "first_error":null
+}

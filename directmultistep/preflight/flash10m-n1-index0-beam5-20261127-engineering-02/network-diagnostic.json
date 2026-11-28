@@ -1,0 +1,47 @@
+{
+  "started_utc": "2026-11-27T06:45:07.861588+00:00",
+  "scope": "At most one HEAD per curl client, no body GET, no retries, no TLS bypass, no URL guessing.",
+  "probes": [
+    {
+      "argv": [
+        "curl.exe",
+        "--head",
+        "--silent",
+        "--show-error",
+        "--connect-timeout",
+        "15",
+        "--max-time",
+        "30",
+        "--retry",
+        "0",
+        "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt"
+      ],
+      "exit_code": 0,
+      "stdout": "HTTP/1.1 200 OK\r\nDate: Fri, 27 Nov 2026 06:45:21 GMT\r\nContent-Type: application/octet-stream\r\nContent-Length: 39498716\r\nConnection: keep-alive\r\nServer: cloudflare\r\nLast-Modified: Sun, 22 Dec 2024 23:27:40 GMT\r\nETag: \"6768a06c-25ab3dc\"\r\nAccept-Ranges: bytes\r\ncf-cache-status: DYNAMIC\r\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=wNX7eBpWC9xCt%2BhbkZ6g8VV%2BJUnoSYZbxpMJ9X0FnqihspJnNQpv%2FDvcDKXHuV0NUvSzmLlcMUVRBd%2BCdhAVsPwTpIfGC2LlHE6sN%2FPL8uPZkr24C7aKAuO0B5sNybg9ACFZzPYpQQ%3D%3D\"}]}\r\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\r\nCF-RAY: a60f2b66af86fffa-AMS\r\nalt-svc: h3=\":443\"; ma=86400\r\n\r\n",
+      "stderr": ""
+    },
+    {
+      "argv": [
+        "wsl",
+        "-d",
+        "Ubuntu",
+        "--",
+        "curl",
+        "--head",
+        "--silent",
+        "--show-error",
+        "--connect-timeout",
+        "15",
+        "--max-time",
+        "30",
+        "--retry",
+        "0",
+        "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt"
+      ],
+      "exit_code": 0,
+      "stdout": "HTTP/1.1 200 Connection established\r\n\r\nHTTP/2 200 \r\ndate: Fri, 27 Nov 2026 06:45:24 GMT\r\ncontent-type: application/octet-stream\r\ncontent-length: 39498716\r\nserver: cloudflare\r\nlast-modified: Sun, 22 Dec 2024 23:27:40 GMT\r\netag: \"6768a06c-25ab3dc\"\r\naccept-ranges: bytes\r\ncf-cache-status: DYNAMIC\r\nreport-to: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=tYX1PpnaUBjaB5wEb7llfVmZBj2dKOw2fwMC9y6gNa5yGrBejzFb4XSuVVMTCX3dcgj5EOj%2FU14oq9ZpxM6qTDFEVqWJrnl5AA5P8MzebdYC9EmTIpOoeI%2BrbwIq%2Ff89qbtjklznUg%3D%3D\"}]}\r\nnel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\r\ncf-ray: a60f2b7e2ab84b6f-SJC\r\nalt-svc: h3=\":443\"; ma=86400\r\n\r\n",
+      "stderr": ""
+    }
+  ],
+  "finished_utc": "2026-11-27T06:45:23.972803+00:00"
+}

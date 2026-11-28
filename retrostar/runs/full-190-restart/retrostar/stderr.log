@@ -1,0 +1,98 @@
+root        : INFO     Loading starting molecules from dataset/origin_dict.csv
+root        : INFO     23081629 starting molecules loaded
+root        : INFO     190 routes extracted from dataset/routes_possible_test_hard.pkl loaded
+root        : INFO     Templates: one_step_model/template_rules_1.dat
+root        : INFO     Loading trained mlp model from one_step_model/saved_rollout_state_1_2048.ckpt
+
+template rules: 0it [00:00, ?it/s]
+template rules: 5839it [00:00, 58385.32it/s]
+template rules: 11678it [00:00, 56382.15it/s]
+template rules: 17376it [00:00, 56571.26it/s]
+template rules: 23037it [00:00, 55708.48it/s]
+template rules: 28611it [00:00, 54165.27it/s]
+template rules: 34035it [00:00, 53125.46it/s]
+template rules: 39353it [00:00, 52837.46it/s]
+template rules: 44711it [00:00, 53055.50it/s]
+template rules: 50148it [00:00, 53457.51it/s]
+template rules: 55497it [00:01, 52629.55it/s]
+template rules: 60764it [00:01, 52426.60it/s]
+template rules: 66009it [00:01, 51504.21it/s]
+template rules: 71164it [00:01, 51080.66it/s]
+template rules: 76414it [00:01, 51426.88it/s]
+template rules: 81560it [00:01, 51362.51it/s]
+template rules: 86698it [00:01, 51079.33it/s]
+template rules: 91808it [00:01, 50624.89it/s]
+template rules: 96872it [00:01, 49784.93it/s]
+template rules: 101854it [00:01, 49777.54it/s]
+template rules: 106908it [00:02, 49925.75it/s]
+template rules: 111934it [00:02, 49955.29it/s]
+template rules: 116931it [00:02, 49005.99it/s]
+template rules: 121836it [00:02, 48992.95it/s]
+template rules: 127045it [00:02, 49905.75it/s]
+template rules: 132110it [00:02, 50039.98it/s]
+template rules: 137130it [00:02, 50039.65it/s]
+template rules: 142334it [00:02, 50608.92it/s]
+template rules: 147397it [00:02, 50316.56it/s]
+template rules: 152430it [00:02, 49986.34it/s]
+template rules: 157565it [00:03, 50311.75it/s]
+template rules: 162598it [00:03, 49843.83it/s]
+template rules: 167584it [00:03, 49475.48it/s]
+template rules: 172533it [00:03, 48810.36it/s]
+template rules: 177474it [00:03, 48985.92it/s]
+template rules: 182566it [00:03, 49556.04it/s]
+template rules: 187758it [00:03, 50257.20it/s]
+template rules: 192838it [00:03, 50386.92it/s]
+template rules: 197974it [00:03, 50609.04it/s]
+template rules: 203037it [00:03, 49749.47it/s]
+template rules: 208016it [00:04, 49733.01it/s]
+template rules: 212992it [00:04, 49687.47it/s]
+template rules: 217963it [00:04, 49578.06it/s]
+template rules: 222936it [00:04, 49543.45it/s]
+template rules: 227892it [00:04, 49458.91it/s]
+template rules: 232839it [00:04, 48297.57it/s]
+template rules: 237861it [00:04, 48825.58it/s]
+template rules: 242749it [00:04, 48254.45it/s]
+template rules: 247579it [00:04, 47454.01it/s]
+template rules: 252349it [00:05, 47494.77it/s]
+template rules: 257429it [00:05, 48435.13it/s]
+template rules: 262277it [00:05, 48440.18it/s]
+template rules: 267134it [00:05, 48407.03it/s]
+template rules: 271977it [00:05, 48329.56it/s]
+template rules: 276812it [00:05, 48318.67it/s]
+template rules: 281645it [00:05, 47641.23it/s]
+template rules: 286580it [00:05, 48081.84it/s]
+template rules: 291428it [00:05, 48146.12it/s]
+template rules: 296308it [00:05, 48328.00it/s]
+template rules: 301143it [00:06, 47011.06it/s]
+template rules: 305853it [00:06, 46894.40it/s]
+template rules: 310803it [00:06, 47653.22it/s]
+template rules: 315574it [00:06, 47513.60it/s]
+template rules: 320329it [00:06, 46795.60it/s]
+template rules: 325020it [00:06, 46811.31it/s]
+template rules: 329705it [00:06, 46802.17it/s]
+template rules: 334548it [00:06, 47284.36it/s]
+template rules: 339478it [00:06, 47884.04it/s]
+template rules: 344269it [00:06, 47363.70it/s]
+template rules: 349008it [00:07, 46278.55it/s]
+template rules: 353642it [00:07, 44045.13it/s]
+template rules: 358070it [00:07, 43887.33it/s]
+template rules: 362475it [00:07, 43090.97it/s]
+template rules: 366952it [00:07, 43501.49it/s]
+template rules: 371407it [00:07, 43775.87it/s]
+template rules: 375793it [00:07, 43754.08it/s]
+template rules: 380388it [00:07, 44314.61it/s]
+template rules: 381302it [00:07, 48921.24it/s]
+root        : INFO     Initializing value model: latent_dim=128
+root        : INFO     Loading value nn from saved_models/best_epoch_final_4.pt
+root        : INFO     Final search status | success value | iter: 7.796088958522578 | inf | 500
+root        : INFO     Succ: 0/1/190 | avg time: 189.24 s | avg iter: 500.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.045176397771474 | 10.716546304653393 | 159
+root        : INFO     Succ: 1/2/190 | avg time: 122.27 s | avg iter: 329.50
+root        : INFO     Expansion fails on Cl[Sb](Cl)(Cl)(Cl)Cl!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.94498869957381 | 12.447833980377464 | 41
+root        : INFO     Succ: 2/3/190 | avg time: 87.19 s | avg iter: 233.33
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.009890662867541 | 6.905859560092188 | 7
+root        : INFO     Succ: 3/4/190 | avg time: 66.03 s | avg iter: 176.75

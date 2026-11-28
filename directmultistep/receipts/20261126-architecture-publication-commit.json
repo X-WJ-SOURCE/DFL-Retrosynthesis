@@ -1,0 +1,166 @@
+{
+  "checked_at": "2026-11-26T14:16:34.448289+00:00",
+  "requests": [
+    {
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+      "status": 200,
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Expose-Headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "Content-Length": "2186",
+        "Content-Security-Policy": "default-src 'none'",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Thu, 26 Nov 2026 14:16:06 GMT",
+        "ETag": "\"ead69accef1df303be136b80e21855bc6aabeb39\"",
+        "Last-Modified": "Tue, 08 Apr 2025 18:51:04 GMT",
+        "Referrer-Policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains; preload",
+        "Vary": "Accept, Accept-Encoding, Accept, X-Requested-With",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "x-github-api-version-selected": "2022-11-28",
+        "X-GitHub-Media-Type": "github.v3; format=json",
+        "X-XSS-Protection": "0",
+        "Server": "github.com",
+        "Accept-Ranges": "bytes",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "2",
+        "X-RateLimit-Used": "58",
+        "X-RateLimit-Resource": "core",
+        "X-RateLimit-Reset": "1795703151",
+        "X-GitHub-Request-Id": "4A72:110AE4:31E32C:5608E6:6B083F25",
+        "x-github-edge-region": "koreacentral",
+        "connection": "close"
+      },
+      "body": {
+        "name": "explorer_xl_50M.yaml",
+        "path": "src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "sha": "ead69accef1df303be136b80e21855bc6aabeb39",
+        "size": 608,
+        "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+        "html_url": "https://github.com/batistagroup/DirectMultiStep/blob/27371f237cac00ed545983cf291f6b5189ec0a94/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "git_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/ead69accef1df303be136b80e21855bc6aabeb39",
+        "download_url": "https://raw.githubusercontent.com/batistagroup/DirectMultiStep/27371f237cac00ed545983cf291f6b5189ec0a94/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "type": "file",
+        "content": "ZW5jb2RlcjoKICB2b2NhYl9kaW06IDUzCiAgaGlkX2RpbTogMjU2CiAgbl9s\nYXllcnM6IDYKICBuX2hlYWRzOiA4CiAgZmZfbXVsdDogMwogIGZmX2FjdGl2\nYXRpb246IGdlbHUKICBkcm9wb3V0OiAwLjEKICBhdHRuX2JpYXM6IGZhbHNl\nCiAgY29udGV4dF93aW5kb3c6IDE0NQogIHN0YXJ0X2lkeDogMAogIG1hc2tf\naWR4OiA1MQogIHBhZF9pZHg6IDUyCiAgaW5pdGlhdGVfc3RlcHM6IHRydWUK\nICBpbmNsdWRlX3N0ZXBzOiBmYWxzZQogIG5fZXhwZXJ0czogMwogIHRvcF9r\nOiAyCiAgY2FwYWNpdHlfZmFjdG9yOiAxCiAgbW9kZWxfdHlwZTogTW9FRW5j\nb2RlckNvbmZpZwpkZWNvZGVyOgogIHZvY2FiX2RpbTogNTMKICBoaWRfZGlt\nOiAyNTYKICBuX2xheWVyczogMjQKICBuX2hlYWRzOiA4CiAgZmZfbXVsdDog\nMwogIGZmX2FjdGl2YXRpb246IGdlbHUKICBkcm9wb3V0OiAwLjEKICBhdHRu\nX2JpYXM6IGZhbHNlCiAgY29udGV4dF93aW5kb3c6IDEwNzUKICBzdGFydF9p\nZHg6IDAKICBtYXNrX2lkeDogNTEKICBwYWRfaWR4OiA1MgogIG5fZXhwZXJ0\nczogMwogIHRvcF9rOiAyCiAgY2FwYWNpdHlfZmFjdG9yOiAxCiAgbW9kZWxf\ndHlwZTogTW9FRGVjb2RlckNvbmZpZwo=\n",
+        "encoding": "base64",
+        "_links": {
+          "self": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+          "git": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/ead69accef1df303be136b80e21855bc6aabeb39",
+          "html": "https://github.com/batistagroup/DirectMultiStep/blob/27371f237cac00ed545983cf291f6b5189ec0a94/src/directmultistep/model/default_configs/explorer_xl_50M.yaml"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=3fb441b046861449c9b1460ccc12cc160f9fcbb4",
+      "status": 200,
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Expose-Headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "Content-Length": "2186",
+        "Content-Security-Policy": "default-src 'none'",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Thu, 26 Nov 2026 14:16:06 GMT",
+        "ETag": "\"ead69accef1df303be136b80e21855bc6aabeb39\"",
+        "Last-Modified": "Tue, 21 Jan 2025 18:04:40 GMT",
+        "Referrer-Policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains; preload",
+        "Vary": "Accept, Accept-Encoding, Accept, X-Requested-With",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "x-github-api-version-selected": "2022-11-28",
+        "X-GitHub-Media-Type": "github.v3; format=json",
+        "X-XSS-Protection": "0",
+        "Server": "github.com",
+        "Accept-Ranges": "bytes",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "4",
+        "X-RateLimit-Used": "56",
+        "X-RateLimit-Resource": "core",
+        "X-RateLimit-Reset": "1795703151",
+        "X-GitHub-Request-Id": "4A6E:175823:31523B:557CA1:6B083F25",
+        "x-github-edge-region": "koreacentral",
+        "connection": "close"
+      },
+      "body": {
+        "name": "explorer_xl_50M.yaml",
+        "path": "src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "sha": "ead69accef1df303be136b80e21855bc6aabeb39",
+        "size": 608,
+        "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=3fb441b046861449c9b1460ccc12cc160f9fcbb4",
+        "html_url": "https://github.com/batistagroup/DirectMultiStep/blob/3fb441b046861449c9b1460ccc12cc160f9fcbb4/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "git_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/ead69accef1df303be136b80e21855bc6aabeb39",
+        "download_url": "https://raw.githubusercontent.com/batistagroup/DirectMultiStep/3fb441b046861449c9b1460ccc12cc160f9fcbb4/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "type": "file",
+        "content": "ZW5jb2RlcjoKICB2b2NhYl9kaW06IDUzCiAgaGlkX2RpbTogMjU2CiAgbl9s\nYXllcnM6IDYKICBuX2hlYWRzOiA4CiAgZmZfbXVsdDogMwogIGZmX2FjdGl2\nYXRpb246IGdlbHUKICBkcm9wb3V0OiAwLjEKICBhdHRuX2JpYXM6IGZhbHNl\nCiAgY29udGV4dF93aW5kb3c6IDE0NQogIHN0YXJ0X2lkeDogMAogIG1hc2tf\naWR4OiA1MQogIHBhZF9pZHg6IDUyCiAgaW5pdGlhdGVfc3RlcHM6IHRydWUK\nICBpbmNsdWRlX3N0ZXBzOiBmYWxzZQogIG5fZXhwZXJ0czogMwogIHRvcF9r\nOiAyCiAgY2FwYWNpdHlfZmFjdG9yOiAxCiAgbW9kZWxfdHlwZTogTW9FRW5j\nb2RlckNvbmZpZwpkZWNvZGVyOgogIHZvY2FiX2RpbTogNTMKICBoaWRfZGlt\nOiAyNTYKICBuX2xheWVyczogMjQKICBuX2hlYWRzOiA4CiAgZmZfbXVsdDog\nMwogIGZmX2FjdGl2YXRpb246IGdlbHUKICBkcm9wb3V0OiAwLjEKICBhdHRu\nX2JpYXM6IGZhbHNlCiAgY29udGV4dF93aW5kb3c6IDEwNzUKICBzdGFydF9p\nZHg6IDAKICBtYXNrX2lkeDogNTEKICBwYWRfaWR4OiA1MgogIG5fZXhwZXJ0\nczogMwogIHRvcF9rOiAyCiAgY2FwYWNpdHlfZmFjdG9yOiAxCiAgbW9kZWxf\ndHlwZTogTW9FRGVjb2RlckNvbmZpZwo=\n",
+        "encoding": "base64",
+        "_links": {
+          "self": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=3fb441b046861449c9b1460ccc12cc160f9fcbb4",
+          "git": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/ead69accef1df303be136b80e21855bc6aabeb39",
+          "html": "https://github.com/batistagroup/DirectMultiStep/blob/3fb441b046861449c9b1460ccc12cc160f9fcbb4/src/directmultistep/model/default_configs/explorer_xl_50M.yaml"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/download_files.sh?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+      "status": 200,
+      "headers": {
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Expose-Headers": "ETag, Link, Location, Retry-After, X-GitHub-OTP, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Used, X-RateLimit-Resource, X-RateLimit-Reset, X-OAuth-Scopes, X-Accepted-OAuth-Scopes, X-Poll-Interval, X-GitHub-Media-Type, X-GitHub-SSO, X-GitHub-Request-Id, Deprecation, Sunset, Warning",
+        "Cache-Control": "public, max-age=60, s-maxage=60",
+        "Content-Length": "4428",
+        "Content-Security-Policy": "default-src 'none'",
+        "Content-Type": "application/json; charset=utf-8",
+        "Date": "Thu, 26 Nov 2026 14:16:06 GMT",
+        "ETag": "\"07bcefb8583a711d4a9e8783dd459a61b723aecb\"",
+        "Last-Modified": "Tue, 08 Apr 2025 18:51:04 GMT",
+        "Referrer-Policy": "origin-when-cross-origin, strict-origin-when-cross-origin",
+        "Strict-Transport-Security": "max-age=31536000; includeSubdomains; preload",
+        "Vary": "Accept, Accept-Encoding, Accept, X-Requested-With",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "deny",
+        "x-github-api-version-selected": "2022-11-28",
+        "X-GitHub-Media-Type": "github.v3; format=json",
+        "X-XSS-Protection": "0",
+        "Server": "github.com",
+        "Accept-Ranges": "bytes",
+        "X-RateLimit-Limit": "60",
+        "X-RateLimit-Remaining": "3",
+        "X-RateLimit-Used": "57",
+        "X-RateLimit-Resource": "core",
+        "X-RateLimit-Reset": "1795703151",
+        "X-GitHub-Request-Id": "4A64:1A65F0:313747:5551AA:6B083F25",
+        "x-github-edge-region": "koreacentral",
+        "connection": "close"
+      },
+      "body": {
+        "name": "download_files.sh",
+        "path": "download_files.sh",
+        "sha": "07bcefb8583a711d4a9e8783dd459a61b723aecb",
+        "size": 2433,
+        "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/download_files.sh?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+        "html_url": "https://github.com/batistagroup/DirectMultiStep/blob/27371f237cac00ed545983cf291f6b5189ec0a94/download_files.sh",
+        "git_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/07bcefb8583a711d4a9e8783dd459a61b723aecb",
+        "download_url": "https://raw.githubusercontent.com/batistagroup/DirectMultiStep/27371f237cac00ed545983cf291f6b5189ec0a94/download_files.sh",
+        "type": "file",
+        "content": "IyEvYmluL2Jhc2gKCiMgQ3JlYXRlIG5lY2Vzc2FyeSBkaXJlY3Rvcmllcwpl\nY2hvICJDcmVhdGluZyBuZWNlc3NhcnkgZGlyZWN0b3JpZXMuLi4iCm1rZGly\nIC1wIGRhdGEvY2hlY2twb2ludHMgXAogICAgICAgICBkYXRhL3Byb2Nlc3Nl\nZCBcCiAgICAgICAgIGRhdGEvZGF0YXNldHMvY29tcG91bmRzIFwKCiMgRGVm\naW5lIFVSTHMKQ0tQVF9VUkw9Imh0dHBzOi8vZmlsZXMuYmF0aXN0YWxhYi5j\nb20vRGlyZWN0TXVsdGlTdGVwL2NrcHRzIgpEQVRBU0VUX1VSTD0iaHR0cHM6\nLy9maWxlcy5iYXRpc3RhbGFiLmNvbS9EaXJlY3RNdWx0aVN0ZXAvZGF0YXNl\ndHMiCgojIE1vZGVsIGNoZWNrcG9pbnQgY29uZmlndXJhdGlvbnMKZGVjbGFy\nZSAtQSBtb2RlbHMKbW9kZWxzPSgKICAgIFsiRmxhc2giXT0iZmxhc2guY2tw\ndHwzOCIKICAgIFsiRmxleCJdPSJmbGV4LmNrcHR8NzQiCiAgICBbIkRlZXAi\nXT0iZGVlcC5ja3B0fDE1OSIgCiAgICBbIldpZGUiXT0id2lkZS5ja3B0fDE0\nNyIKICAgIFsiRXhwbG9yZXIiXT0iZXhwbG9yZXIuY2twdHw3NCIKICAgIFsi\nRXhwbG9yZXItWEwiXT0iZXhwbG9yZXJfeGwuY2twdHwxOTIiCiAgICBbIkZs\nYXNoLTIwIl09ImZsYXNoXzIwLmNrcHR8NzQiCikKCiMgRG93bmxvYWQgbW9k\nZWwgY2hlY2twb2ludHMKcmVhZCAtcCAiRG8geW91IHdhbnQgdG8gZG93bmxv\nYWQgYWxsIG1vZGVsIGNoZWNrcG9pbnRzPyBbeS9OXTogIiBhbGxfY2hvaWNl\nCmNhc2UgIiRhbGxfY2hvaWNlIiBpbgogICAgeXxZICkKICAgICAgICBmb3Ig\nbW9kZWwgaW4gIiR7IW1vZGVsc1tAXX0iOyBkbwogICAgICAgICAgICBJRlM9\nInwiIHJlYWQgLXIgZmlsZW5hbWUgc2l6ZSA8PDwgIiR7bW9kZWxzWyRtb2Rl\nbF19IgogICAgICAgICAgICBlY2hvICJEb3dubG9hZGluZyAke21vZGVsfSBt\nb2RlbCBja3B0ICgke3NpemV9IE1CKS4uLiIKICAgICAgICAgICAgY3VybCAt\nbyAiZGF0YS9jaGVja3BvaW50cy8ke2ZpbGVuYW1lfSIgIiR7Q0tQVF9VUkx9\nLyR7ZmlsZW5hbWV9IgogICAgICAgIGRvbmUKICAgICAgICA7OwogICAgKiAp\nCiAgICAgICAgZm9yIG1vZGVsIGluICIkeyFtb2RlbHNbQF19IjsgZG8KICAg\nICAgICAgICAgSUZTPSJ8IiByZWFkIC1yIGZpbGVuYW1lIHNpemUgPDw8ICIk\ne21vZGVsc1skbW9kZWxdfSIKICAgICAgICAgICAgcmVhZCAtcCAiRG8geW91\nIHdhbnQgdG8gZG93bmxvYWQgJHttb2RlbH0gbW9kZWwgY2twdD8gKCR7c2l6\nZX0gTUIpIFt5L05dOiAiIGNob2ljZQogICAgICAgICAgICBjYXNlICIkY2hv\naWNlIiBpbgogICAgICAgICAgICAgICAgeXxZICkKICAgICAgICAgICAgICAg\nICAgICBjdXJsIC1vICJkYXRhL2NoZWNrcG9pbnRzLyR7ZmlsZW5hbWV9IiAi\nJHtDS1BUX1VSTH0vJHtmaWxlbmFtZX0iCiAgICAgICAgICAgICAgICAgICAg\nOzsKICAgICAgICAgICAgICAgICogKQogICAgICAgICAgICAgICAgICAgIGVj\naG8gIlNraXBwaW5nICR7bW9kZWx9IGNrcHQuIgogICAgICAgICAgICAgICAg\nICAgIDs7CiAgICAgICAgICAgIGVzYWMKICAgICAgICBkb25lCiAgICAgICAg\nOzsKZXNhYwoKIyBEb3dubG9hZCBwcmVwcm9jZXNzZWQgZGF0YXNldHMKcmVh\nZCAtcCAiRG8geW91IHdhbnQgdG8gZG93bmxvYWQgcHJlcHJvY2Vzc2VkIGRh\ndGFzZXRzPyAoMTkgTUIpIFt5L05dOiAiIGNob2ljZQpjYXNlICIkY2hvaWNl\nIiBpbgogICAgeXxZICkKICAgICAgICBjdXJsIC1vIGRhdGEvcHJvY2Vzc2Vk\nL3Byb2NfZHMudGFyLmd6ICR7REFUQVNFVF9VUkx9L3Byb2NfZHMudGFyLmd6\nCiAgICAgICAgKGNkIGRhdGEvcHJvY2Vzc2VkICYmIHRhciAteHZmIHByb2Nf\nZHMudGFyLmd6KQogICAgICAgIDs7CiAgICAqICkKICAgICAgICBlY2hvICJT\na2lwcGluZyBwcmVwcm9jZXNzZWQgZGF0YXNldHMuIgogICAgICAgIDs7CmVz\nYWMKCiMgRG93bmxvYWQgY2Fub25pY2FsaXplZCBlTW9scywgYnV5YWJsZXMs\nIENoRU1CTC01MDAwLCBhbmQgVVNQVE8tMTkwCnJlYWQgLXAgIkRvIHlvdSB3\nYW50IHRvIGRvd25sb2FkIGNhbm9uaWNhbGl6ZWQgZU1vbHMsIGJ1eWFibGVz\nLCBhbmQgdGFyZ2V0IGRhdGFzZXRzPyAoMjQ0IE1CKSBbeS9OXTogIiBjaG9p\nY2UKY2FzZSAiJGNob2ljZSIgaW4KICAgIHl8WSApCiAgICAgICAgZWNobyAi\nRG93bmxvYWRpbmcgY2Fub25pY2FsaXplZCBlTW9scywgYnV5YWJsZXMsIENo\nRU1CTC01MDAwLCBhbmQgVVNQVE8tMTkwIC4uLiIKICAgICAgICB3Z2V0IC1P\nICJkYXRhL2NvbXBvdW5kcy56aXAiICJodHRwczovL2ZpZ3NoYXJlLmNvbS9u\nZG93bmxvYWRlci9maWxlcy81MzExNzk1NyIKICAgICAgICAoY2QgZGF0YSAm\nJiB1bnppcCAtbyBjb21wb3VuZHMuemlwICYmIHJtIGNvbXBvdW5kcy56aXAp\nCiAgICAgICAgOzsKICAgICogKQogICAgICAgIGVjaG8gIlNraXBwaW5nIGNh\nbm9uaWNhbGl6ZWQgZU1vbHMgYW5kIGJ1eWFibGVzLiIKICAgICAgICA7Owpl\nc2Fj\n",
+        "encoding": "base64",
+        "_links": {
+          "self": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/download_files.sh?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+          "git": "https://api.github.com/repos/batistagroup/DirectMultiStep/git/blobs/07bcefb8583a711d4a9e8783dd459a61b723aecb",
+          "html": "https://github.com/batistagroup/DirectMultiStep/blob/27371f237cac00ed545983cf291f6b5189ec0a94/download_files.sh"
+        }
+      }
+    },
+    {
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/commits/27371f237cac00ed545983cf291f6b5189ec0a94",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
+    {
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/README.md?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+      "error": "HTTP Error 403: rate limit exceeded"
+    }
+  ]
+}

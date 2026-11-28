@@ -1,0 +1,239 @@
+{
+  "files": [
+    {
+      "id": 53505118,
+      "name": "ci4c01982_si_002.pdf",
+      "size": 840722,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/53505118",
+      "supplied_md5": "929c1eb975dc3cf44f8ee49126a1e06c",
+      "computed_md5": "929c1eb975dc3cf44f8ee49126a1e06c",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 20747595,
+      "full_name": "Yu Shee",
+      "first_name": "Yu",
+      "last_name": "Shee",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 17870663,
+      "full_name": "Anton Morgunov",
+      "first_name": "Anton",
+      "last_name": "Morgunov",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 16876244,
+      "full_name": "Haote Li",
+      "first_name": "Haote",
+      "last_name": "Li",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1342758,
+      "full_name": "Victor S. Batista",
+      "first_name": "Victor S.",
+      "last_name": "Batista",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://acs.figshare.com/articles/journal_contribution/DirectMultiStep_Direct_Route_Generation_for_Multistep_Retrosynthesis/28751134",
+  "download_disabled": false,
+  "description": "Traditional computer-aided synthesis planning (CASP)\nmethods rely\non iterative single-step predictions, leading to exponential search\nspace growth that limits efficiency and scalability. We introduce\na series of transformer-based models that leverage a mixture of experts\napproach to directly generate multistep synthetic routes as a single\nstring, conditionally predicting each transformation based on all\npreceding ones. Our DMS Explorer XL model, which requires only target\ncompounds as input, outperforms state-of-the-art methods on the PaRoutes\ndataset\nwith 1.9x and 3.1x improvements in Top-1 accuracy on the n<sub>1</sub> and n<sub>5</sub> test sets, respectively. Providing additional\ninformation, such as the desired number of steps and starting materials,\nenables both a reduction in model size and an increase in accuracy,\nhighlighting the benefits of incorporating more constraints into the\nprediction process. The top-performing DMS-Flex (Duo) model scores\n25\u201350% higher on Top-1 and Top-10 accuracies for both n<sub>1</sub> and n<sub>5</sub> sets. Additionally, our models successfully\npredict routes for the FDA-approved drugs not included in the training\ndata, demonstrating strong generalization capabilities. While the\nlimited diversity of the training set may affect performance on less\ncommon reaction types, our multistep-first approach presents a promising\ndirection toward fully automated retrosynthetic planning.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 840722,
+  "created_date": "2025-04-08T14:35:38Z",
+  "modified_date": "2025-04-08T14:45:04Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "providing additional information",
+    "direct route generation",
+    "aided synthesis planning",
+    "first approach presents",
+    "5 </ sub",
+    "1 </ sub",
+    "experts approach",
+    "transformation based",
+    "training data",
+    "target compounds",
+    "step predictions",
+    "starting materials",
+    "single string",
+    "prediction process",
+    "preceding ones",
+    "performing dms",
+    "paroutes dataset",
+    "outperforms state",
+    "model size",
+    "methods rely",
+    "limits efficiency",
+    "limited diversity",
+    "iterative single",
+    "desired number",
+    "conditionally predicting",
+    "based models",
+    "art methods",
+    "approved drugs",
+    "1x improvements",
+    "10 accuracies"
+  ],
+  "keywords": [
+    "providing additional information",
+    "direct route generation",
+    "aided synthesis planning",
+    "first approach presents",
+    "5 </ sub",
+    "1 </ sub",
+    "experts approach",
+    "transformation based",
+    "training data",
+    "target compounds",
+    "step predictions",
+    "starting materials",
+    "single string",
+    "prediction process",
+    "preceding ones",
+    "performing dms",
+    "paroutes dataset",
+    "outperforms state",
+    "model size",
+    "methods rely",
+    "limits efficiency",
+    "limited diversity",
+    "iterative single",
+    "desired number",
+    "conditionally predicting",
+    "based models",
+    "art methods",
+    "approved drugs",
+    "1x improvements",
+    "10 accuracies"
+  ],
+  "categories": [
+    {
+      "id": 4,
+      "title": "Biochemistry",
+      "parent_id": 38,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 146,
+      "title": "Space Science",
+      "parent_id": 43,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 13,
+      "title": "Genetics",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 16,
+      "title": "Physiology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 21,
+      "title": "Biotechnology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 734,
+      "title": "Biological Sciences not elsewhere classified",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 931,
+      "title": "Information Systems not elsewhere classified",
+      "parent_id": 52,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1021/acs.jcim.4c01982"
+  ],
+  "has_linked_file": false,
+  "citation": "Shee, Yu; Morgunov, Anton; Li, Haote; Batista, Victor S. (2025). DirectMultiStep:\nDirect Route Generation for Multistep\nRetrosynthesis. ACS Publications. Journal contribution. https://doi.org/10.1021/acs.jcim.4c01982.s002",
+  "related_materials": [
+    {
+      "id": 215750743,
+      "identifier": "10.1021/acs.jcim.4c01982",
+      "title": "DirectMultiStep:\nDirect Route Generation for Multistep\nRetrosynthesis",
+      "relation": "IsSupplementTo",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1021/acs.jcim.4c01982"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 28751134,
+  "title": "DirectMultiStep:\nDirect Route Generation for Multistep\nRetrosynthesis",
+  "doi": "10.1021/acs.jcim.4c01982.s002",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/28751134",
+  "published_date": "2025-04-08T14:35:38Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/ppreviews-acs-4898564/53505118/thumb.png",
+  "defined_type": 6,
+  "defined_type_name": "journal contribution",
+  "group_id": 2409,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/28751134",
+  "url_public_api": "https://api.figshare.com/v2/articles/28751134",
+  "url_private_html": "https://figshare.com/account/articles/28751134",
+  "url_public_html": "https://acs.figshare.com/articles/journal_contribution/DirectMultiStep_Direct_Route_Generation_for_Multistep_Retrosynthesis/28751134",
+  "timeline": {
+    "posted": "2025-04-08T14:35:38",
+    "publisherPublication": "2025-04-08T00:00:00",
+    "firstOnline": "2025-04-08"
+  },
+  "resource_title": "DirectMultiStep:\nDirect Route Generation for Multistep\nRetrosynthesis",
+  "resource_doi": "10.1021/acs.jcim.4c01982"
+}

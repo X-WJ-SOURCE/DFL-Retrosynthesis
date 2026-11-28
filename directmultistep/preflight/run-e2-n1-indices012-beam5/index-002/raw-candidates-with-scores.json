@@ -1,0 +1,24 @@
+[
+  [
+    [
+      "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CC(Br)C#N'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1'}]},{'smiles':'[N-]=[N+]=[N-]'}]}",
+      -2.516599655151367
+    ],
+    [
+      "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1'},{'smiles':'CC(Oc1cccc(Oc2ccccc2N)c1)c1nnn[nH]1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1'}]}]}",
+      -2.7487246990203857
+    ],
+    [
+      "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'[N-]=[N+]=[N-]'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CC(Br)C#N'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1'}]}]}",
+      -3.0655975341796875
+    ],
+    [
+      "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CC(Br)C#N'},{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(O)c2)cc1'}]},{'smiles':'C[Sn](C)N=[N+]=[N-]'}]}",
+      -4.026676177978516
+    ],
+    [
+      "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)C#N)c2)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1'},{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2N)c1','children':[{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CC(C#N)Oc1cccc(O)c1'},{'smiles':'O=[N+]([O-])c1ccccc1F'}]}]}]},{'smiles':'C[Sn](C)(C)N=[N+]=[N-]'}]}",
+      -6.381758689880371
+    ]
+  ]
+]

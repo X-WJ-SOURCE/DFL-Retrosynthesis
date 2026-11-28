@@ -1,0 +1,158 @@
+{
+  "audit_date": "2026-11-23",
+  "scope": "Static review and small asset integrity only; no model load or planning run",
+  "original_package": {
+    "source": "https://www.dropbox.com/s/ar9cupb18hv96gj/retro_data.zip?dl=1",
+    "archive_size": 1333026190,
+    "entries": [
+      {
+        "name": "dataset/",
+        "method": 0,
+        "crc32": "00000000",
+        "compressed_size": 0,
+        "size": 0,
+        "offset": 0
+      },
+      {
+        "name": "dataset/routes_possible_test_hard.pkl",
+        "method": 8,
+        "crc32": "f1e36a02",
+        "compressed_size": 22793,
+        "size": 156273,
+        "offset": 66
+      },
+      {
+        "name": "dataset/origin_dict.csv",
+        "method": 8,
+        "crc32": "13b9378e",
+        "compressed_size": 279956219,
+        "size": 1292471932,
+        "offset": 22954
+      },
+      {
+        "name": "dataset/train_mol_fp_value_step.pt",
+        "method": 8,
+        "crc32": "d79fb268",
+        "compressed_size": 239771104,
+        "size": 4294967295,
+        "offset": 279979254
+      },
+      {
+        "name": "dataset/val_mol_fp_value_step.pt",
+        "method": 8,
+        "crc32": "3e179f17",
+        "compressed_size": 72760899,
+        "size": 1367430861,
+        "offset": 519750470
+      },
+      {
+        "name": "one_step_model/",
+        "method": 0,
+        "crc32": "00000000",
+        "compressed_size": 0,
+        "size": 0,
+        "offset": 592511459
+      },
+      {
+        "name": "one_step_model/template_rules_1.dat",
+        "method": 8,
+        "crc32": "27382c9e",
+        "compressed_size": 14272396,
+        "size": 88916403,
+        "offset": 592511532
+      },
+      {
+        "name": "one_step_model/saved_rollout_state_1_2048.ckpt",
+        "method": 8,
+        "crc32": "f8a0fc96",
+        "compressed_size": 725266092,
+        "size": 786637894,
+        "offset": 606784021
+      },
+      {
+        "name": "saved_models/",
+        "method": 0,
+        "crc32": "00000000",
+        "compressed_size": 0,
+        "size": 0,
+        "offset": 1332050217
+      },
+      {
+        "name": "saved_models/best_epoch_final_4.pt",
+        "method": 8,
+        "crc32": "248e515d",
+        "compressed_size": 974723,
+        "size": 1050492,
+        "offset": 1332050288
+      }
+    ],
+    "verified_small_files": [
+      {
+        "name": "dataset/routes_possible_test_hard.pkl",
+        "size": 156273,
+        "md5": "c70f7074f02d38d83addf480de6cbe29",
+        "sha256": "a9fdde23fc044a1ca6e2c67f24f7d713e457c303b835a5c8383eeeb5e90a4981",
+        "pickle_globals": [],
+        "route_count": 190,
+        "unique_target_count": 190
+      },
+      {
+        "name": "saved_models/best_epoch_final_4.pt",
+        "size": 1050492,
+        "md5": "d2d8a0f67be7570837592c78722162fd",
+        "sha256": "90b9dbf7fafa0650f309018b97bc09cb086826ee247acb3ce4b2b90927d7824c"
+      }
+    ]
+  },
+  "official_code": {
+    "commit": "60e7a24213810706a7075d113704c9320158d726",
+    "scope": "key files only; full source archive download failed",
+    "files": {
+      "README.md": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/README.md",
+        "sha256": "8063c99f2449ff3e310cb8bb80681503742d5dd59dadaf033f24250df645ed7a"
+      },
+      "environment.yml": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/environment.yml",
+        "sha256": "8a64196dee108d7beaca3b207aed94bacf35b01fa3524545c628b769f8b2b7b5"
+      },
+      "retro_star/retro_plan.py": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/retro_star/retro_plan.py",
+        "sha256": "950a2029b8e1c2a8b33594ceee4a2857ccf67337d4356c4210092567ff5db012"
+      },
+      "retro_star/common/parse_args.py": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/retro_star/common/parse_args.py",
+        "sha256": "5fa9385f35877870b6b8263de96505861299b20e6cd3a8873b5a30e9374c9c91"
+      },
+      "retro_star/common/prepare_utils.py": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/retro_star/common/prepare_utils.py",
+        "sha256": "4fcf2f792ed959e7ce6909158b94b45dbb7cdf3f4223ee6306d90810e6eb2a50"
+      },
+      "retro_star/alg/molstar.py": {
+        "url": "https://raw.githubusercontent.com/binghong-ml/retro_star/60e7a24213810706a7075d113704c9320158d726/retro_star/alg/molstar.py",
+        "sha256": "39fc956f8ff3cc247d7644732b7499de5c9b821c9b5f9ed75caf9f2fa90796fd"
+      }
+    }
+  },
+  "previous_mirror_receipt": {
+    "scope": "文件完整性核验，不表示模型加载或搜索通过",
+    "files": {
+      "template_rules_1.clean.dat": {
+        "figshare_file_id": 44956072,
+        "bytes": 88916403,
+        "official_md5": "3b2247b52de915ea5ac39ddcb7c5de37",
+        "actual_md5": "3b2247b52de915ea5ac39ddcb7c5de37",
+        "sha256": "1981c26fed5eaffc5a7b21f299986c74cbdb7891d3410f954f9685089037d59c",
+        "verified": true
+      },
+      "pretrained-reaction-model.clean.ckpt": {
+        "figshare_file_id": 44956078,
+        "bytes": 786637894,
+        "official_md5": "cf28c8792682c8596d95ff7d460ddd56",
+        "actual_md5": "cf28c8792682c8596d95ff7d460ddd56",
+        "sha256": "25a92c7c902ecec1c16a8229febe211cba063086c1399728b8cb2bcc031f3a46",
+        "verified": true
+      }
+    }
+  }
+}

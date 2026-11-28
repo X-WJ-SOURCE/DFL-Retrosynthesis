@@ -1,0 +1,2 @@
+Filesystem        1B-blocks         Used    Available Use% Mounted on
+D:\            592323801088 476826058752 115497742336  81% /mnt/d

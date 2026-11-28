@@ -1,0 +1,52 @@
+{
+  "snapshot_at": "2026-11-24T12:46:07.330960",
+  "packages": [
+    {
+      "filename": "mkl-2020.4-h726a3e6_304.tar.bz2",
+      "expected_size": 226066205,
+      "original_partial_bytes": 66408165,
+      "range_count": 13,
+      "range_total_bytes": 9904029,
+      "range_paths": [
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-99962597",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-83185381",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-108351205",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-78991077",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-91573989",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-95768293",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-112545509",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-70602469",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-116739813",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-74796773",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-66408165",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-104156901",
+        "/tmp/mkl-2020.4-h726a3e6_304.tar.bz2.range-87379685"
+      ]
+    },
+    {
+      "filename": "python-3.7.9-hffdb5ce_100_cpython.tar.bz2",
+      "expected_size": 60109694,
+      "original_partial_bytes": 0,
+      "range_count": 13,
+      "range_total_bytes": 10756351,
+      "range_paths": [
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-8388608",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-37748736",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-41943040",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-29360128",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-20971520",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-50331648",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-33554432",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-25165824",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-12582912",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-0",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-4194304",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-46137344",
+        "/tmp/python-3.7.9-hffdb5ce_100_cpython.tar.bz2.range-16777216"
+      ]
+    }
+  ],
+  "installed_record_count": 0,
+  "metadata_provenance": "113 cached repodata records; missing-package hashes from api.anaconda.org release distributions; complete original solve transaction retained exactly",
+  "closure_validation": "exact 115 name/version/build transaction match and all nonvirtual dependency names present; no new solving, no claim of independent constraint re-solving"
+}

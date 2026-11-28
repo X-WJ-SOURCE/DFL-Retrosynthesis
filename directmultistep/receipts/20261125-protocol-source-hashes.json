@@ -1,0 +1,51 @@
+{
+    "commit":  "95608cd266ebe85303a44e44808644a0f9e3380e",
+    "purpose":  "Freeze upstream protocol source files before local adaptation",
+    "files":  [
+                  {
+                      "relative_path":  "pyproject.toml",
+                      "bytes":  2010,
+                      "sha256":  "777ae81dc88c74c1d9c443b533f3f61c5d22f96123f61264b8a213d5603d94c8"
+                  },
+                  {
+                      "relative_path":  "use-examples\\train-model.py",
+                      "bytes":  2489,
+                      "sha256":  "15f7c61b88d3aa49569e24f19ea36f4d8f57b6aeb150b5a356aae565bc9d48f8"
+                  },
+                  {
+                      "relative_path":  "use-examples\\eval-subset.py",
+                      "bytes":  1781,
+                      "sha256":  "2336dda700ac6ec7f3ef45aabdc864294b13a6addd5c43339d0ea14d96f90adb"
+                  },
+                  {
+                      "relative_path":  "use-examples\\paper-figures.py",
+                      "bytes":  8905,
+                      "sha256":  "c6ecef42f05fc78ef47232758e61bbb9b619e4c789354c6b990f24c4ce51d4eb"
+                  },
+                  {
+                      "relative_path":  "src\\directmultistep\\generation\\eval.py",
+                      "bytes":  15028,
+                      "sha256":  "d5a7a37a6c0e2a627acb816ef9972481e82c1ba7c3be677e87c684af8f6db758"
+                  },
+                  {
+                      "relative_path":  "src\\directmultistep\\utils\\post_process.py",
+                      "bytes":  10432,
+                      "sha256":  "f1fbd2f6d77cca49d703fecb4f4f214c669944bfda29a58927877ec5a4d64c0b"
+                  },
+                  {
+                      "relative_path":  "src\\directmultistep\\utils\\io.py",
+                      "bytes":  3637,
+                      "sha256":  "aa0af4aeea2a5f7ffe381d589f162544a7949eaba7e7817ddfdf332f1212cf8f"
+                  },
+                  {
+                      "relative_path":  "src\\directmultistep\\model\\default_configs\\explorer_xl_50M.yaml",
+                      "bytes":  644,
+                      "sha256":  "d7f7c9947235e41901977a86789c8740479be30b5082be31369bf13de0228611"
+                  },
+                  {
+                      "relative_path":  "data\\configs\\dms_dictionary.yaml",
+                      "bytes":  1162,
+                      "sha256":  "96cc831cc4b9055ad7df0148d00a1685ed6d53773341cd3e8536fe1cca7206aa"
+                  }
+              ]
+}

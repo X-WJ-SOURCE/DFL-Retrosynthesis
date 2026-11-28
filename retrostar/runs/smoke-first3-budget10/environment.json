@@ -1,0 +1,150 @@
+{
+  "scope": "compatibility smoke only, original first three in order; not 190-target evaluation",
+  "python": "3.7.9 | packaged by conda-forge | (default, Feb 13 2021, 20:03:11) \n[GCC 9.3.0]",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-debian-forky-sid",
+  "versions": {
+    "torch": "1.7.1.post2",
+    "numpy": "1.19.5",
+    "pandas": "1.1.5",
+    "rdkit": "2020.09.1",
+    "networkx": "2.5.1",
+    "graphviz": "0.16"
+  },
+  "env": {
+    "PYTHONHASHSEED": "1234",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "torch_threads": 1,
+  "argv": [
+    "retro_plan.py",
+    "--use_value_fn",
+    "--gpu",
+    "-1",
+    "--seed",
+    "1234",
+    "--iterations",
+    "10",
+    "--expansion_topk",
+    "50",
+    "--test_routes",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/runs/smoke-first3-budget10/first3.pkl",
+    "--starting_molecules",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/source/dataset/origin_dict.csv",
+    "--mlp_templates",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/template_rules_1.dat",
+    "--mlp_model_dump",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/source/one_step_model/saved_rollout_state_1_2048.ckpt",
+    "--save_folder",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/source/saved_models",
+    "--result_folder",
+    "/mnt/d/LatentState-assets/retrostar-reproduction/runs/smoke-first3-budget10/results"
+  ],
+  "test_sha256": "a9fdde23fc044a1ca6e2c67f24f7d713e457c303b835a5c8383eeeb5e90a4981",
+  "targets": [
+    "C[C@H](c1ccccc1)N1C[C@]2(C(=O)OC(C)(C)C)C=CC[C@@H]2C1=S",
+    "CCCC[C@@H](C(=O)N1CCC[C@H]1C(=O)O)[C@@H](F)C(=O)OC",
+    "CC(C)c1ccc(-n2nc(O)c3c(=O)c4ccc(Cl)cc4[nH]c3c2=O)cc1"
+  ],
+  "patches": "No source edits. Wrap model.run for call count and planner return for incremental trace only.",
+  "budget_semantics": "At most 10 actual model.run calls per target; original success and no-open-node early stopping retained. Completion means execution completed, not that a route was found.",
+  "asset_verification": [
+    {
+      "bytes": 156273,
+      "sha256": "a9fdde23fc044a1ca6e2c67f24f7d713e457c303b835a5c8383eeeb5e90a4981",
+      "md5": "c70f7074f02d38d83addf480de6cbe29",
+      "crc32": "f1e36a02",
+      "name": "dataset/routes_possible_test_hard.pkl",
+      "source": "https://dl.dropboxusercontent.com/s/ar9cupb18hv96gj/retro_data.zip",
+      "verification_level": "original_zip_entry_extracted_crc32_and_recorded_hashes",
+      "verified_original_zip": true
+    },
+    {
+      "bytes": 1050492,
+      "sha256": "90b9dbf7fafa0650f309018b97bc09cb086826ee247acb3ce4b2b90927d7824c",
+      "md5": "d2d8a0f67be7570837592c78722162fd",
+      "crc32": "248e515d",
+      "name": "saved_models/best_epoch_final_4.pt",
+      "source": "https://dl.dropboxusercontent.com/s/ar9cupb18hv96gj/retro_data.zip",
+      "verification_level": "original_zip_entry_extracted_crc32_and_recorded_hashes",
+      "verified_original_zip": true
+    },
+    {
+      "bytes": 88916403,
+      "sha256": "1981c26fed5eaffc5a7b21f299986c74cbdb7891d3410f954f9685089037d59c",
+      "md5": "3b2247b52de915ea5ac39ddcb7c5de37",
+      "crc32": "27382c9e",
+      "name": "one_step_model/template_rules_1.dat",
+      "source": "https://dl.dropboxusercontent.com/s/ar9cupb18hv96gj/retro_data.zip",
+      "verification_level": "original_zip_entry_extracted_crc32_and_recorded_hashes",
+      "verified_original_zip": true,
+      "mirror_identical": true
+    },
+    {
+      "name": "dataset/origin_dict.csv",
+      "source": "https://ndownloader.figshare.com/files/44956075",
+      "status": "available",
+      "verification_level": "verified_mirror_gzip_md5_and_original_zip_entry_crc32_size_only",
+      "verified_original_zip": false,
+      "local_file_present": true,
+      "expected_mirror_gzip": {
+        "bytes": 273194394,
+        "md5": "48b61a98b9d62876c9d082d2014c6e7a"
+      },
+      "expected_original_zip_entry": {
+        "bytes": 1292471932,
+        "crc32": "13b9378e"
+      },
+      "latest_download_attempt": {
+        "status": "success",
+        "prefix_path": "D:\\LatentState-assets\\retrostar-reproduction\\downloads\\ORIGINAL-inventory.csv.gz.part",
+        "prefix_bytes": 47710208,
+        "prefix_sha256": "7dd99b9c969d48f5dc6a9f3fec37f8d780abad0f9cfc57b7156b4f15f48d9c3c",
+        "log_path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\inventory-parallel-recovery.log",
+        "range_directory": "D:\\LatentState-assets\\retrostar-reproduction\\downloads\\inventory-ranges",
+        "max_seconds": 1800,
+        "threads": 8,
+        "attempts_per_range": 3,
+        "range_bytes": 524288,
+        "requests_timeout": [
+          20,
+          45
+        ],
+        "verification_receipt": "D:\\LatentState-assets\\retrostar-reproduction\\receipts\\inventory-download-verification.json",
+        "elapsed_seconds": 521.984,
+        "verified_range_count": 431,
+        "verified_range_bytes": 225484186,
+        "retained_attempt_bytes": 2293760,
+        "recovered_unique_bytes": 273194394,
+        "expected_compressed_bytes": 273194394,
+        "prefix_unchanged": true
+      },
+      "notes": "Complete mirror gzip MD5 verified; extracted CSV size and CRC32 match original ZIP entry. Original-package cryptographic identity is not established. Admitted for compatibility smoke only.",
+      "bytes": 1292471932,
+      "md5": "214abd175aee28324ce9778eb6bdb324",
+      "sha256": "92b490c76e741212c82e177b22a89687aab0e53c4c78772aed333e540d0e38d8",
+      "crc32": "13b9378e",
+      "original_zip_entry_size_crc32_match": true,
+      "download_verification": "D:\\LatentState-assets\\retrostar-reproduction\\receipts\\inventory-download-verification.json"
+    },
+    {
+      "name": "one_step_model/saved_rollout_state_1_2048.ckpt",
+      "source": "D:\\LatentState-assets\\sprs-reproduction\\downloads\\pretrained-reaction-model.clean.ckpt",
+      "upstream_mirror_source": "https://ndownloader.figshare.com/files/44956078",
+      "bytes": 786637894,
+      "sha256": "25a92c7c902ecec1c16a8229febe211cba063086c1399728b8cb2bcc031f3a46",
+      "md5": "cf28c8792682c8596d95ff7d460ddd56",
+      "crc32": "f8a0fc96",
+      "status": "available",
+      "verification_level": "verified_mirror_hashes_and_original_zip_entry_crc32_size_only",
+      "verified_original_zip": false,
+      "source_and_copy_hashes_verified": true,
+      "original_zip_entry_size_crc32_match": true,
+      "original_zip_evidence": "<WINDOWS_HOME>\\workspace\\LatentState\\RetroStar\u590d\u73b0\u5ba1\u67e5\u8bc1\u636e.json",
+      "notes": "Source and copied file SHA256, MD5, CRC32 and byte count checked. Comparison to original ZIP entry is CRC32 plus size only, not original-package SHA256 identity. Mirror may be admitted for compatibility smoke testing; strict 190-case reproduction requires further original-asset identity verification. No model load or planning run performed."
+    }
+  ],
+  "admission": "Compatibility smoke only. Mirror assets may have size/CRC agreement without original-package cryptographic identity.",
+  "stock_unique_count": 23081629
+}

@@ -1,0 +1,48 @@
+{
+  "status": "PASS_OFFLINE_REPLAY",
+  "pid": 12,
+  "parent_pid": 11,
+  "denominator": 1,
+  "generation_calls": 0,
+  "weight_load_calls": 0,
+  "training_calls": 0,
+  "network_calls": 0,
+  "runtime_guards": [
+    "weight file access denied",
+    "torch.load denied",
+    "beam decode denied",
+    "socket connect/DNS denied"
+  ],
+  "stock_unique": 13432,
+  "counts": {
+    "valid": [
+      3
+    ],
+    "canonicalized": [
+      3
+    ],
+    "unique_before_stock": [
+      2
+    ],
+    "available_after_stock": [
+      1
+    ],
+    "processed_stock": [
+      1
+    ]
+  },
+  "itemwise_checks": 344,
+  "mismatches": 0,
+  "environment": {
+    "executable": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python",
+    "python": "3.11.15 (main, Jul 18 2026, 17:02:49) [Clang 22.1.3 ]",
+    "packages": {
+      "torch": "2.3.0+cpu",
+      "rdkit": "2023.9.3",
+      "numpy": "1.26.4",
+      "pandas": "1.5.3",
+      "lightning": "2.2.5",
+      "pyyaml": "6.0.1"
+    }
+  }
+}

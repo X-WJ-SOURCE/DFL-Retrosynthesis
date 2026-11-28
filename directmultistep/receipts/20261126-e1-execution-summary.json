@@ -1,0 +1,40 @@
+{
+  "status": "PASS_PUBLIC_IMPLEMENTATION_PREFLIGHT",
+  "scope": "E0/E1 only; not paper numerical reproduction",
+  "command": "wsl.exe -d Ubuntu -- bash /mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_single.sh",
+  "exit_code": 0,
+  "run_directory": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\run-n1-first-beam5",
+  "log": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\logs\\run-single.log",
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "source_observation": "Windows git status clean; WSL raw diff reports line-ending differences; WSL git diff --ignore-space-at-eol --stat empty. No source or git configuration changed.",
+  "dependency_install": {
+    "original_wrapper_exit_code": 2,
+    "observation": "uv reported Installed 46 packages; wrapper then reported unexpected EOF while looking for matching quote. Current script bash -n passes. Original failure log retained; original installation was not rerun.",
+    "first_run_exit_code": 1,
+    "first_run_error": "ModuleNotFoundError: No module named 'pkg_resources'",
+    "first_run_log": "preflight/logs/run-single-attempt1.log",
+    "first_run_receipt": "preflight/run-n1-first-beam5/receipt-attempt1.json",
+    "repair": "Added setuptools==80.9.0 for Lightning 2.2.5 pkg_resources import; original author pinned dependencies unchanged.",
+    "repair_command": "wsl.exe -d Ubuntu -- bash /mnt/d/LatentState-assets/directmultistep-reproduction/tools/repair_setuptools.sh",
+    "repair_exit_code": 0,
+    "repair_log": "preflight/logs/repair-setuptools.log",
+    "import_verification": "IMPORT_PASS 2.3.0+cpu 2.2.5"
+  },
+  "conditions": {"dataset": "n1", "index": 0, "model": "explorer XL", "device": "cpu", "beam": 5, "starting_material": null, "n_steps": null, "seed": 42, "threads": 4, "check_true_reacs": false, "check_stock": false},
+  "architecture": {"checkpoint_encoder_layers": 6, "checkpoint_decoder_layers": 24, "preset_encoder_layers": 6, "preset_decoder_layers": 24, "paper_encoder_layers": 8, "paper_decoder_layers": 24, "strict_load": "PASS using unchanged upstream default strict=True", "trainable_parameters": 50093801},
+  "generation_seconds": 131.6069300174713,
+  "counts": {"raw": 5, "literal_safe": 5, "author_valid": 5, "author_processed": 3},
+  "scoring": {
+    "denominator": 1,
+    "valid_exact_rank": null,
+    "valid_permutation_rank": null,
+    "processed_exact_rank": null,
+    "processed_permutation_rank": null,
+    "valid_and_processed_top1_through_top5_percent": "0.0",
+    "official_processed_matches_generate": true,
+    "warning": "Author solved (correct): 1 means a route remains after enabled filters; it is NOT reference-route match accuracy and stock/true-reactant checks were disabled."
+  },
+  "safety_prefilter": "ast.literal_eval gate before original author find_valid_paths; all five candidates passed, so no candidate removed by this gate.",
+  "limitations": ["Correct n1 stock absent: stock-filtered metrics BLOCKED and cannot be compared to paper stock metrics", "Single sample beam5 cannot establish paper beam50 full-set accuracy", "Checkpoint 6/24 versus paper 8/24 architecture equivalence NOT ESTABLISHED", "Training/validation split leakage NOT ASSESSED"],
+  "constraints": "No full evaluation, training, paid services, source preset changes, strict-load bypass, formal plan edits, or old Retro environment/results modifications. Task artifacts and environment stored on D drive."
+}

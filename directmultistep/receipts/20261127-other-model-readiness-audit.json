@@ -1,0 +1,845 @@
+{
+  "date": "2026-11-27",
+  "timestamp_utc": "2026-11-27T05:14:12.017162+00:00",
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "source_worktree_porcelain": "",
+  "scope": "Read-only fixed source, existing official publication extraction/images, bounded checkpoint HEADs. No weights downloaded, no model instantiated, no training/inference, no formal plan changed.",
+  "gate_legend": {
+    "PASS": "Evidence supports this specifically scoped claim only.",
+    "PARTIAL": "Some evidence exists but content/identity/protocol not fully verified.",
+    "BLOCKED": "Known discrepancy or no published target prevents strict published-equivalent execution."
+  },
+  "matrix": [
+    {
+      "model": "Flash",
+      "published_size_label": "10M",
+      "source_preset": "flash_10M",
+      "checkpoint_filename": "flash.ckpt",
+      "published_table5": {
+        "encoder_layers": 6,
+        "decoder_layers": 6,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 1,
+        "active_experts_training": 1,
+        "active_experts_generation": 1
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 280,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "model_type": "EncoderAConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "model_type": "TransformerConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 5,
+          "steps": true,
+          "sm_train": true,
+          "sm_gen": true
+        },
+        {
+          "row": 6,
+          "steps": true,
+          "sm_train": true,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+      "paper_figures_epoch_label": 46,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": null,
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/flash_10M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Explorer",
+      "published_size_label": "19M",
+      "source_preset": "explorer_19M",
+      "checkpoint_filename": "explorer.ckpt",
+      "published_table5": {
+        "encoder_layers": 6,
+        "decoder_layers": 6,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 3,
+        "active_experts_training": 2,
+        "active_experts_generation": 2
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 280,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": false,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEEncoderConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEDecoderConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 3,
+          "steps": false,
+          "sm_train": true,
+          "sm_gen": true
+        },
+        {
+          "row": 4,
+          "steps": false,
+          "sm_train": true,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/explorer.ckpt",
+      "paper_figures_epoch_label": 18,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": null,
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/explorer_19M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Flex (Mono)",
+      "published_size_label": "19M",
+      "source_preset": "flex_20M",
+      "checkpoint_filename": "flex.ckpt",
+      "published_table5": {
+        "encoder_layers": 6,
+        "decoder_layers": 6,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 3,
+        "active_experts_training": 2,
+        "active_experts_generation": 1
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 280,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEEncoderConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEDecoderConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 8,
+          "steps": true,
+          "sm_train": true,
+          "sm_gen": true
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/flex.ckpt",
+      "paper_figures_epoch_label": 20,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": "Source 20M/40M suffix and paper 19M/41M/38M are labels, not themselves proof of differing tensors. Static Table5 comparison is separate. Flash20 really is 12/12 versus published Flash6/6 and has no separate Tables3/4 row.",
+      "required_runtime_adjustment": "Flex Mono must explicitly use encoder/decoder top_k=1; preset and generic loader default to 2. Training remains 2, do not relabel as a different checkpoint.",
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/flex_20M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Flex (Duo)",
+      "published_size_label": "19M",
+      "source_preset": "flex_20M",
+      "checkpoint_filename": "flex.ckpt",
+      "published_table5": {
+        "encoder_layers": 6,
+        "decoder_layers": 6,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 3,
+        "active_experts_training": 2,
+        "active_experts_generation": 2
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 280,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEEncoderConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEDecoderConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 9,
+          "steps": true,
+          "sm_train": true,
+          "sm_gen": true
+        },
+        {
+          "row": 10,
+          "steps": true,
+          "sm_train": true,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/flex.ckpt",
+      "paper_figures_epoch_label": 20,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": "Source 20M/40M suffix and paper 19M/41M/38M are labels, not themselves proof of differing tensors. Static Table5 comparison is separate. Flash20 really is 12/12 versus published Flash6/6 and has no separate Tables3/4 row.",
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/flex_20M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Deep",
+      "published_size_label": "41M",
+      "source_preset": "deep_40M",
+      "checkpoint_filename": "deep.ckpt",
+      "published_table5": {
+        "encoder_layers": 12,
+        "decoder_layers": 36,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 1,
+        "active_experts_training": 1,
+        "active_experts_generation": 1
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 12,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 145,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "model_type": "EncoderAConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 36,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "model_type": "TransformerConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 2,
+          "steps": true,
+          "sm_train": false,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/deep.ckpt",
+      "paper_figures_epoch_label": 47,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": "Source 20M/40M suffix and paper 19M/41M/38M are labels, not themselves proof of differing tensors. Static Table5 comparison is separate. Flash20 really is 12/12 versus published Flash6/6 and has no separate Tables3/4 row.",
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/deep_40M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Wide",
+      "published_size_label": "38M",
+      "source_preset": "wide_40M",
+      "checkpoint_filename": "wide.ckpt",
+      "published_table5": {
+        "encoder_layers": 12,
+        "decoder_layers": 12,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 3,
+        "active_experts_training": 2,
+        "active_experts_generation": 2
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 12,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 145,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEEncoderConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 12,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEDecoderConfig"
+        }
+      },
+      "architecture_gate": "PASS",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 7,
+          "steps": true,
+          "sm_train": false,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/wide.ckpt",
+      "paper_figures_epoch_label": 31,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "PARTIAL",
+      "name_vs_architecture_note": "Source 20M/40M suffix and paper 19M/41M/38M are labels, not themselves proof of differing tensors. Static Table5 comparison is separate. Flash20 really is 12/12 versus published Flash6/6 and has no separate Tables3/4 row.",
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/wide_40M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Explorer XL",
+      "published_size_label": "50M",
+      "source_preset": "explorer_xl_50M",
+      "checkpoint_filename": "explorer_xl.ckpt",
+      "published_table5": {
+        "encoder_layers": 8,
+        "decoder_layers": 24,
+        "hidden_dimension": 256,
+        "ff_multiplier": 3,
+        "total_experts": 3,
+        "active_experts_training": 2,
+        "active_experts_generation": 2
+      },
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 6,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 145,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": false,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEEncoderConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 24,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "n_experts": 3,
+          "top_k": 2,
+          "capacity_factor": 1,
+          "model_type": "MoEDecoderConfig"
+        }
+      },
+      "architecture_gate": "BLOCKED",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [
+        {
+          "row": 1,
+          "steps": false,
+          "sm_train": false,
+          "sm_gen": false
+        }
+      ],
+      "input_condition_gate": "PASS",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/explorer_xl.ckpt",
+      "paper_figures_epoch_label": 16,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "BLOCKED",
+      "exact_publication_checkpoint_gate": "BLOCKED",
+      "overall_readiness": "BLOCKED",
+      "name_vs_architecture_note": null,
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    },
+    {
+      "model": "Flash-20 source-only",
+      "published_size_label": null,
+      "source_preset": "flash_20M",
+      "checkpoint_filename": "flash_20.ckpt",
+      "published_table5": null,
+      "source_preset_contents": {
+        "encoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 12,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 280,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "initiate_steps": true,
+          "include_steps": true,
+          "model_type": "EncoderAConfig"
+        },
+        "decoder": {
+          "vocab_dim": 53,
+          "hid_dim": 256,
+          "n_layers": 12,
+          "n_heads": 8,
+          "ff_mult": 3,
+          "ff_activation": "gelu",
+          "dropout": 0.1,
+          "attn_bias": false,
+          "context_window": 1075,
+          "start_idx": 0,
+          "mask_idx": 51,
+          "pad_idx": 52,
+          "model_type": "TransformerConfig"
+        }
+      },
+      "architecture_gate": "PARTIAL",
+      "architecture_gate_scope": "Only Table5 stated dimensions/layers/expert count versus preset, not checkpoint tensor verification or full publication equivalence.",
+      "main_table_conditions": [],
+      "input_condition_gate": "PARTIAL",
+      "official_download_claim_gate": "PASS",
+      "head_gate": "PASS",
+      "head_http_status": 200,
+      "checkpoint_url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash_20.ckpt",
+      "paper_figures_epoch_label": 31,
+      "epoch_label_limitation": "Figure script label, not proof that downloadable checkpoint has this epoch or generated the publication scores.",
+      "checkpoint_tensor_gate": "PARTIAL",
+      "exact_publication_checkpoint_gate": "PARTIAL",
+      "overall_readiness": "BLOCKED",
+      "name_vs_architecture_note": "Source 20M/40M suffix and paper 19M/41M/38M are labels, not themselves proof of differing tensors. Static Table5 comparison is separate. Flash20 really is 12/12 versus published Flash6/6 and has no separate Tables3/4 row.",
+      "required_runtime_adjustment": null,
+      "citations": [
+        "paper/author-copy-extracted/pages/page_0010.txt:96-106 (published p3912 Table5)",
+        "paper/table5-alignment-audit-20261126.png",
+        "paper/tables3-4.png (published p3906)",
+        "receipts/20261126-tables3-4-transcription.json",
+        "source/src/directmultistep/model/default_configs/flash_20M.yaml",
+        "source/src/directmultistep/generate.py:14-32",
+        "source/download_files.sh",
+        "source/use-examples/paper-figures.py:90-102",
+        "receipts/20261127-other-model-head-evidence.json"
+      ]
+    }
+  ],
+  "summary": {
+    "only_xl_has_public_weight_evidence": false,
+    "official_advertised_checkpoint_count": 7,
+    "current_head_success_count": 7,
+    "historical_probe": "receipts/20261125-weight-url-probes.json reports HTTP206 and 16-byte ranges for all seven named URLs; historical not current HEAD proof.",
+    "static_architecture_pass_variants": [
+      "Flash",
+      "Explorer",
+      "Flex (Mono)",
+      "Flex (Duo)",
+      "Deep",
+      "Wide"
+    ],
+    "formal_small_sample_unit_ready_now": false,
+    "engineering_small_sample_ready_now": false,
+    "reason": "Non-XL weights were not acquired or content-verified here. Static matching and a successful HEAD do not establish exact published checkpoint identity. XL remains 8/24 versus 6/24 BLOCKED.",
+    "next_independent_unit": "With explicit acquisition approval, Flash10M is smallest advertised candidate (38MB; prior range total39498716 bytes), followed by Explorer19M (74MB; prior77464931). Acquire official named artifact with provenance/hash, inspect tensor architecture and strict load without silent adaptation; obtain authoritative checkpoint-to-publication/condition mapping before any published-equivalent sample inference.",
+    "suggested_flash_conditions": {
+      "main_table_rows": [
+        5,
+        6
+      ],
+      "training_sm": true,
+      "step_count": true,
+      "generation_sm_options": [
+        true,
+        false
+      ],
+      "preset": "flash_10M",
+      "layers": [
+        6,
+        6
+      ]
+    },
+    "suggested_explorer_conditions": {
+      "main_table_rows": [
+        3,
+        4
+      ],
+      "training_sm": true,
+      "step_count": false,
+      "generation_sm_options": [
+        true,
+        false
+      ],
+      "preset": "explorer_19M",
+      "layers": [
+        6,
+        6
+      ],
+      "active_experts": [
+        2,
+        2
+      ]
+    },
+    "minimal_unlock_evaluation": [
+      "Authorized acquisition of Flash or Explorer exact official checkpoint, provenance and SHA256; strict tensor/config verification.",
+      "Authoritative publication result/epoch/input-condition mapping for the acquired artifact, or equally auditable release evidence; do not infer this from filename, byte length or figure-script epoch.",
+      "Before numeric comparison independently recheck table scores, freeze full beam50, stock, exact/permutation ranking and denominator protocol; a beam5 single sample is engineering only."
+    ],
+    "minimal_unlock_training": [
+      "Actual publication train/val partitions or authoritative route-ID manifests/hashes and no-SM augmentation/dedup/partition rules.",
+      "Resolve precise training configuration/checkpoint selection and resources; independent process truncation is not the actual training call path."
+    ],
+    "xl_unlock": "Author clarification or exact 8/24 checkpoint/config and auditable published-results mapping; do not change preset, ignore tensor keys or adopt public6/24 as strict publication equivalence."
+  },
+  "transcription_scope": "Input booleans/model names checked against existing Tables3/4 image; numerical score arrays reused only as source references, not newly independently certified.",
+  "evidence_sha256": [
+    {
+      "path": "DirectMultiStep复现方案.md",
+      "sha256": "e4ea6c8e32f4a8adc652e3d98aaccf2acdc08baab0cb3a1c08b331a1ff32c94b"
+    },
+    {
+      "path": "paper\\table5-alignment-audit-20261126.png",
+      "sha256": "2bb2fae2d58af529c2733b56615d47f8701684541648c6d7a28135dd38a1cb37"
+    },
+    {
+      "path": "paper\\tables3-4.png",
+      "sha256": "58b9f43855ca353c19b53e40151b155b760c04bd75302068a9cb6db5c5eded78"
+    },
+    {
+      "path": "paper\\author-copy-extracted\\pages\\page_0010.txt",
+      "sha256": "831379afbdda8da715b55551d6758f179cc1294b70ec8d4c4e65e56d48d52fc3"
+    },
+    {
+      "path": "receipts\\20261126-tables3-4-transcription.json",
+      "sha256": "aac77299c49a058ec326b29ed82c0e0de7e70946014c777d5cacae4ebde5abc3"
+    },
+    {
+      "path": "receipts\\20261125-weight-url-probes.json",
+      "sha256": "6a497190cbc03bc894d17609fdd1f871f460e24cae776d45c4c3feeb954cf4f0"
+    },
+    {
+      "path": "source\\README.md",
+      "sha256": "b20105e918a7205869a7f9702b367a33e15c27c42deef45cae72c4c0852326a5"
+    },
+    {
+      "path": "source\\download_files.sh",
+      "sha256": "b08b30e4326df113d6404b0c0bd8af8639fe478bf9f56b88cbe1083be7f4efb9"
+    },
+    {
+      "path": "source\\src\\directmultistep\\generate.py",
+      "sha256": "2582d118c7de004de72e4d90832f6cd03d7e706045db090be95770c2239f0506"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\factory.py",
+      "sha256": "3d7ed30971e00dd69e9fbe65199652c55810ce66f48a69337d79fbccff09ed81"
+    },
+    {
+      "path": "source\\use-examples\\paper-figures.py",
+      "sha256": "c6ecef42f05fc78ef47232758e61bbb9b619e4c789354c6b990f24c4ce51d4eb"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\deep_40M.yaml",
+      "sha256": "99669a8d2c160ca875d38e2261e3b6ed138694246c940fca41bbd088b8de6353"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\explorer_19M.yaml",
+      "sha256": "08f7e064bb31683d41c49529f643dd9fd08c92a1acc6ee89321e36a618cca03f"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\explorer_xl_50M.yaml",
+      "sha256": "d7f7c9947235e41901977a86789c8740479be30b5082be31369bf13de0228611"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\flash_10M.yaml",
+      "sha256": "fdb6a4d0521b0ddf15904e1c9ff205334fec1c344903d90c1d39ccff2a8dc08a"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\flash_20M.yaml",
+      "sha256": "a2dcf34ecfc2184f75b995f04076fe1df3db1bd85aad52cf1d0d4617a4917106"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\flex_20M.yaml",
+      "sha256": "1a87005ce5679548c2ae63a38b7ed0a088391df652d734cca299a50226dc14f9"
+    },
+    {
+      "path": "source\\src\\directmultistep\\model\\default_configs\\wide_40M.yaml",
+      "sha256": "ad4cdb8f8dda5566709690cd2f391b22c0e046e4ba7b0e348cd507db65e9e899"
+    }
+  ],
+  "network_evidence": "receipts\\20261127-other-model-head-evidence.json"
+}

@@ -1,0 +1,53 @@
+{
+  "status": "BLOCKED_FIRST_CONFIGURATION_ERROR_STOPPED",
+  "failed_phase": "initialization/source_worktree_gate",
+  "first_error": "AssertionError at run_flash10m_single.py:71: assert not rec['source_status_before']",
+  "actual_exit_code": 1,
+  "download_body_requests": 0,
+  "downloaded_checkpoint_bytes": 0,
+  "weights_only_load_calls": 0,
+  "strict_load_calls": 0,
+  "generation_calls": 0,
+  "evaluation_calls": 0,
+  "source_commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+  "observed_environment": {
+    "python": "3.11.15",
+    "torch": "2.3.0+cpu",
+    "cuda_available": false,
+    "interpreter": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/venv/bin/python"
+  },
+  "intended_artifact": {
+    "url_from_official_download_script": "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+    "expected_length_from_prior_evidence": 39498716,
+    "preset": "flash_10M",
+    "not_flash20M": true,
+    "sha256": null,
+    "integrity": "NOT_EXECUTED"
+  },
+  "intended_conditions_not_executed": {
+    "dataset": "n1",
+    "index": 0,
+    "seed": 42,
+    "beam": 5,
+    "device": "cpu",
+    "input": "target + true reference steps; no starting material",
+    "check_true_reacs": false,
+    "check_stock": true,
+    "denominator": 1
+  },
+  "read_only_diagnostic_findings": [
+    "WSL git status --porcelain reports tracked modifications across the fixed source tree, including model code/configuration and downloader.",
+    "Windows git status --porcelain and git diff --stat report clean. WSL git diff --summary is empty.",
+    "Observed git settings: core.filemode=false, core.autocrlf=true. These observations suggest cross-platform working-tree/index interpretation, but do not prove a root cause or authorize bypassing the source gate.",
+    "Only read-only follow-up diagnostics were run; no retry, source edit, dependency installation, git setting change, reset or forced loading was performed."
+  ],
+  "logs": {
+    "full_stdout_stderr": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\logs\\flash10m-single-acquire-20261127T052432Z.log",
+    "shell_exitcode": "D:\\LatentState-assets\\directmultistep-reproduction\\preflight\\logs\\flash10m-single-acquire-20261127T052432Z.exitcode"
+  },
+  "formal_numerical_gate": "BLOCKED",
+  "comparison_limit": "Flash true-step-conditioned inference must not be mixed with previous no-step Explorer XL. No new numerical results exist.",
+  "plan_modified": false,
+  "historical_assets_overwritten": false,
+  "next_action_requires_resolution": "Read-only verify tracked file contents against the fixed commit and reconcile the Windows/WSL source-worktree interpretation before a new separately authorized attempt; retain this first-error directory unchanged."
+}

@@ -1,0 +1,8 @@
+{
+  "author_evaluator_stock_path": "D:\\LatentState-assets\\directmultistep-reproduction\\source\\data\\paroutes\\n1-stock.txt",
+  "sha256": "b8641e2028846d995953b30f7acd36e7521d0301159518d172497340a0bfb115",
+  "bytes": 368802,
+  "matches_prior_official_stock_audit": true,
+  "check_true_reacs": false,
+  "check_stock": true
+}

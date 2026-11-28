@@ -1,0 +1,1571 @@
+{
+  "load": "torch.load(map_location=cpu, weights_only=True)",
+  "layers": {
+    "encoder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "decoder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "preset": "flash_10M",
+  "preset_sha256": "fdb6a4d0521b0ddf15904e1c9ff205334fec1c344903d90c1d39ccff2a8dc08a",
+  "key_count": 205,
+  "keys_exact": true,
+  "tensor_schema": {
+    "decoder.tok_embedding.weight": {
+      "shape": [
+        53,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.pos_embedding.weight": {
+      "shape": [
+        1075,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.0.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.1.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.2.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.3.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.4.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.enc_attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.enc_attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.self_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.encoder_attn.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.encoder_attn.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.encoder_attn.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.encoder_attn.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.encoder_attn.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.layers.5.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.fc_out.weight": {
+      "shape": [
+        53,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "decoder.fc_out.bias": {
+      "shape": [
+        53
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.tok_embedding.weight": {
+      "shape": [
+        53,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.pos_embedding.weight": {
+      "shape": [
+        280,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.step_embedding.weight": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.0.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.1.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.2.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.3.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.4.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attn_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attn_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.ff_ln.weight": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.ff_ln.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attention.query.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attention.key.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attention.value.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attention.projection.weight": {
+      "shape": [
+        256,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.attention.projection.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.mlp.fc_1.weight": {
+      "shape": [
+        768,
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.mlp.fc_1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.mlp.fc_2.weight": {
+      "shape": [
+        256,
+        768
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    },
+    "encoder.layers.5.mlp.fc_2.bias": {
+      "shape": [
+        256
+      ],
+      "dtype": "torch.float32",
+      "finite": true
+    }
+  },
+  "strict": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "parameters": 9857333,
+  "checkpoint_sha256": "4b55c0b59b9fce2b788619185d63d7fdb44c0426cbafdd422909a2646fb985e1",
+  "device": "cpu",
+  "status": "PASS"
+}

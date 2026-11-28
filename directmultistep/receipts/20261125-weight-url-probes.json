@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/39498716",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/flex.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/77462107",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/deep.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/165843313",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/wide.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/153232369",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/explorer.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/77464931",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/explorer_xl.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/200679587",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/ckpts/flash_20.ckpt",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/77445188",
+    "type": "application/octet-stream"
+  },
+  {
+    "url": "https://files.batistalab.com/DirectMultiStep/datasets/proc_ds.tar.gz",
+    "status": 206,
+    "content_length": "16",
+    "content_range": "bytes 0-15/19312315",
+    "type": "application/octet-stream"
+  }
+]

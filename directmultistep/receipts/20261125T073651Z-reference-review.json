@@ -1,0 +1,331 @@
+{
+  "references": [
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\acquire_run_assets.py",
+        "bytes": 3314,
+        "sha256": "b5168e061bf47a985ae0159f20afb20649a962a5a3370bbd1bf5e9eb26a68c0b",
+        "md5": "950cac6f69206c1c1c719a88cd9ed04b",
+        "crc32": "2f3d63f8",
+        "mtime_ns": 1795410850415671000
+      },
+      "hits": [
+        {
+          "line": 25,
+          "text": "  cache=root/'download-chunks'/dest.name; cache.mkdir(parents=True,exist_ok=True)"
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\archive_execution_status.py",
+        "bytes": 3412,
+        "sha256": "7fd9db72c6f7d1e5d7925913741506445813bf988dff2cfe7bc60badb67b5fcc",
+        "md5": "6b91462e4a21d3143bf424245291bee0",
+        "crc32": "7b82ef08",
+        "mtime_ns": 1795497429372868900
+      },
+      "hits": [
+        {
+          "line": 12,
+          "text": "partial=root/'downloads/ORIGINAL-inventory.csv.gz.part'"
+        },
+        {
+          "line": 13,
+          "text": "ranges=root/'downloads/inventory-ranges'"
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\download_inventory.py",
+        "bytes": 5504,
+        "sha256": "59bf7a72fc162f4cc3913430d8ecb92ef2a041d2c73cb655b85228f0ea87c0b7",
+        "md5": "fb8ef3f70b6a192de408a7778cb4be22",
+        "crc32": "36485e00",
+        "mtime_ns": 1795413438023359500
+      },
+      "hits": [
+        {
+          "line": 14,
+          "text": "archive = downloads / 'ORIGINAL-inventory.csv.gz'"
+        },
+        {
+          "line": 15,
+          "text": "partial = downloads / 'ORIGINAL-inventory.csv.gz.part'"
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\recover_inventory_parallel.py",
+        "bytes": 9989,
+        "sha256": "a1a8063d0e5dadb47612e0882936f5c1ac738e20ef91023e9440a4158c5936c8",
+        "md5": "64c907ec72e4f8582387618cc598c065",
+        "crc32": "93ab11b9",
+        "mtime_ns": 1795495522862788500
+      },
+      "hits": [
+        {
+          "line": 19,
+          "text": "PREFIX = DOWNLOADS / 'ORIGINAL-inventory.csv.gz.part'"
+        },
+        {
+          "line": 20,
+          "text": "RANGES = DOWNLOADS / 'inventory-ranges'"
+        },
+        {
+          "line": 22,
+          "text": "ARCHIVE = DOWNLOADS / 'ORIGINAL-inventory.csv.gz'"
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\workspace\\LatentState\\RetroStar复现审查证据.json",
+        "bytes": 5649,
+        "sha256": "20aaaedb6cc84773804dffb42807e55df624432b69918f71a2a3dfe8775ddb65",
+        "md5": "045b7b7b724be564271f4524c2ac466e",
+        "crc32": "1ed54803",
+        "mtime_ns": 1795409615745687100
+      },
+      "hits": [],
+      "role": "original_zip_metadata_evidence"
+    },
+    {
+      "file": {
+        "path": "<WINDOWS_HOME>\\workspace\\LatentState\\RetroStar复现执行进展.json",
+        "bytes": 155393,
+        "sha256": "d8248ae1e9f7b0efe84c336e358aeab69b50d4af51099d4b180af10e4c340ba4",
+        "md5": "2a24e6a4b74ab1b117da8636d71f8858",
+        "crc32": "ac150958",
+        "mtime_ns": 1795499857196777100
+      },
+      "hits": [
+        {
+          "line": 58,
+          "text": "        \"prefix_path\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz.part\","
+        },
+        {
+          "line": 62,
+          "text": "        \"range_directory\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\inventory-ranges\","
+        },
+        {
+          "line": 3872,
+          "text": "      \"prefix_path\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz.part\","
+        },
+        {
+          "line": 3876,
+          "text": "      \"range_directory\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\inventory-ranges\","
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "D:\\LatentState-assets\\retrostar-reproduction\\receipts\\inventory-download-verification.json",
+        "bytes": 688,
+        "sha256": "eb6661533c7ba7c0cb53ccb8ceaa76a7d1bb263876352cc28996fd7f30a2be6d",
+        "md5": "05402b787a3509fd943a0f53830419f1",
+        "crc32": "12a6946e",
+        "mtime_ns": 1795496075302803000
+      },
+      "hits": [
+        {
+          "line": 3,
+          "text": "  \"archive\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz\","
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "D:\\LatentState-assets\\retrostar-reproduction\\receipts\\inventory-parallel-recovery-result.json",
+        "bytes": 1178,
+        "sha256": "1e30bb1073e9a9c1f0a248299c70d3472e2dbfc5fd968fba659e2371fa63a0dc",
+        "md5": "5fd934816f4479a43979bbd7de48485f",
+        "crc32": "47368e2f",
+        "mtime_ns": 1795415753407811300
+      },
+      "hits": [
+        {
+          "line": 3,
+          "text": "  \"prefix_path\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz.part\","
+        },
+        {
+          "line": 7,
+          "text": "  \"range_directory\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\inventory-ranges\","
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "D:\\LatentState-assets\\retrostar-reproduction\\receipts\\planning-assets.json",
+        "bytes": 4765,
+        "sha256": "c4a5f85bebf5a21572c07ebd965c136090845456db07d1988397a64d8062a726",
+        "md5": "59d29ae6118e03327985aa8f955f5172",
+        "crc32": "780ce640",
+        "mtime_ns": 1795496077244071300
+      },
+      "hits": [
+        {
+          "line": 50,
+          "text": "      \"prefix_path\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz.part\","
+        },
+        {
+          "line": 54,
+          "text": "      \"range_directory\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\inventory-ranges\","
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    },
+    {
+      "file": {
+        "path": "D:\\LatentState-assets\\retrostar-reproduction\\runs\\smoke-first3-budget10\\environment.json",
+        "bytes": 7119,
+        "sha256": "6ab8d2f35014bdacd9b6c10ee751e3640b0a9314cc34503b73eff038bd952ab3",
+        "md5": "3e7bac0899779fd6853e2ccde2d89c97",
+        "crc32": "f13f2353",
+        "mtime_ns": 1795497618639096200
+      },
+      "hits": [
+        {
+          "line": 101,
+          "text": "        \"prefix_path\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\ORIGINAL-inventory.csv.gz.part\","
+        },
+        {
+          "line": 105,
+          "text": "        \"range_directory\": \"D:\\\\LatentState-assets\\\\retrostar-reproduction\\\\downloads\\\\inventory-ranges\","
+        }
+      ],
+      "role": "historical_download_or_audit_reference_not_live_planning_input"
+    }
+  ],
+  "external_snapshots": [
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\acquire_run_assets.py",
+        "bytes": 3314,
+        "sha256": "b5168e061bf47a985ae0159f20afb20649a962a5a3370bbd1bf5e9eb26a68c0b",
+        "md5": "950cac6f69206c1c1c719a88cd9ed04b",
+        "crc32": "2f3d63f8",
+        "mtime_ns": 1795410850415671000
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\acquire_run_assets.py",
+        "bytes": 3314,
+        "sha256": "b5168e061bf47a985ae0159f20afb20649a962a5a3370bbd1bf5e9eb26a68c0b",
+        "md5": "950cac6f69206c1c1c719a88cd9ed04b",
+        "crc32": "2f3d63f8",
+        "mtime_ns": 1795592249149990400
+      }
+    },
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\archive_execution_status.py",
+        "bytes": 3412,
+        "sha256": "7fd9db72c6f7d1e5d7925913741506445813bf988dff2cfe7bc60badb67b5fcc",
+        "md5": "6b91462e4a21d3143bf424245291bee0",
+        "crc32": "7b82ef08",
+        "mtime_ns": 1795497429372868900
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\archive_execution_status.py",
+        "bytes": 3412,
+        "sha256": "7fd9db72c6f7d1e5d7925913741506445813bf988dff2cfe7bc60badb67b5fcc",
+        "md5": "6b91462e4a21d3143bf424245291bee0",
+        "crc32": "7b82ef08",
+        "mtime_ns": 1795592249194798100
+      }
+    },
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\download_inventory.py",
+        "bytes": 5504,
+        "sha256": "59bf7a72fc162f4cc3913430d8ecb92ef2a041d2c73cb655b85228f0ea87c0b7",
+        "md5": "fb8ef3f70b6a192de408a7778cb4be22",
+        "crc32": "36485e00",
+        "mtime_ns": 1795413438023359500
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\download_inventory.py",
+        "bytes": 5504,
+        "sha256": "59bf7a72fc162f4cc3913430d8ecb92ef2a041d2c73cb655b85228f0ea87c0b7",
+        "md5": "fb8ef3f70b6a192de408a7778cb4be22",
+        "crc32": "36485e00",
+        "mtime_ns": 1795592249257503500
+      }
+    },
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\AppData\\Local\\Temp\\retrostar-audit\\recover_inventory_parallel.py",
+        "bytes": 9989,
+        "sha256": "a1a8063d0e5dadb47612e0882936f5c1ac738e20ef91023e9440a4158c5936c8",
+        "md5": "64c907ec72e4f8582387618cc598c065",
+        "crc32": "93ab11b9",
+        "mtime_ns": 1795495522862788500
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\recover_inventory_parallel.py",
+        "bytes": 9989,
+        "sha256": "a1a8063d0e5dadb47612e0882936f5c1ac738e20ef91023e9440a4158c5936c8",
+        "md5": "64c907ec72e4f8582387618cc598c065",
+        "crc32": "93ab11b9",
+        "mtime_ns": 1795592249417723300
+      }
+    },
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\workspace\\LatentState\\RetroStar复现审查证据.json",
+        "bytes": 5649,
+        "sha256": "20aaaedb6cc84773804dffb42807e55df624432b69918f71a2a3dfe8775ddb65",
+        "md5": "045b7b7b724be564271f4524c2ac466e",
+        "crc32": "1ed54803",
+        "mtime_ns": 1795409615745687100
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\RetroStar复现审查证据.json",
+        "bytes": 5649,
+        "sha256": "20aaaedb6cc84773804dffb42807e55df624432b69918f71a2a3dfe8775ddb65",
+        "md5": "045b7b7b724be564271f4524c2ac466e",
+        "crc32": "1ed54803",
+        "mtime_ns": 1795592249534339800
+      }
+    },
+    {
+      "source": {
+        "path": "<WINDOWS_HOME>\\workspace\\LatentState\\RetroStar复现执行进展.json",
+        "bytes": 155393,
+        "sha256": "d8248ae1e9f7b0efe84c336e358aeab69b50d4af51099d4b180af10e4c340ba4",
+        "md5": "2a24e6a4b74ab1b117da8636d71f8858",
+        "crc32": "ac150958",
+        "mtime_ns": 1795499857196777100
+      },
+      "copy": {
+        "path": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-snapshots\\RetroStar复现执行进展.json",
+        "bytes": 155393,
+        "sha256": "d8248ae1e9f7b0efe84c336e358aeab69b50d4af51099d4b180af10e4c340ba4",
+        "md5": "2a24e6a4b74ab1b117da8636d71f8858",
+        "crc32": "ac150958",
+        "mtime_ns": 1795592249566669100
+      }
+    }
+  ],
+  "final_template_verification": {
+    "verified": true,
+    "contiguous_original_zip_range": true,
+    "raw_deflate_eof": true,
+    "decompressed_bytes": 88916403,
+    "decompressed_sha256": "1981c26fed5eaffc5a7b21f299986c74cbdb7891d3410f954f9685089037d59c",
+    "replacement": "D:\\LatentState-assets\\retrostar-reproduction\\source\\one_step_model\\template_rules_1.dat",
+    "original_zip_entry_offset": 592511532,
+    "compressed_data_start": 592511625,
+    "compressed_bytes": 14272396
+  },
+  "policy": "保留原始收据和独有旁车元数据；历史下载工具的引用不是仍需旧下载片段的运行依赖。"
+}

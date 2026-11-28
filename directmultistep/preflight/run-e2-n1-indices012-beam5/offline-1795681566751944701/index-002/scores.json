@@ -1,0 +1,124 @@
+{
+  "denominator": 1,
+  "parse_errors": [],
+  "raw_counts": [
+    5
+  ],
+  "safe_counts": [
+    5
+  ],
+  "valid_counts": [
+    5
+  ],
+  "processed_counts": [
+    4
+  ],
+  "official_valid": {
+    "solved (all)": 1,
+    "solved (valid)": 1,
+    "accuracy (valid, no perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "accuracy (valid, with perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  },
+  "official_processed_no_stock": {
+    "solved (available)": 1,
+    "solved (correct)": 1,
+    "accuracy (processed, no perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "accuracy (processed, with perms)": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  },
+  "valid": {
+    "exact_ranks": [
+      null
+    ],
+    "permutation_ranks": [
+      null
+    ],
+    "exact_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "permutation_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exact_percent": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "permutation_percent": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  },
+  "processed": {
+    "exact_ranks": [
+      null
+    ],
+    "permutation_ranks": [
+      null
+    ],
+    "exact_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "permutation_counts": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "exact_percent": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    },
+    "permutation_percent": {
+      "Top 1": "0.0",
+      "Top 2": "0.0",
+      "Top 3": "0.0",
+      "Top 4": "0.0",
+      "Top 5": "0.0"
+    }
+  }
+}

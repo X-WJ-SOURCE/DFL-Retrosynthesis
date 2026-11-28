@@ -1,0 +1,25 @@
+{
+  "started": 1795679790.3030944,
+  "mode": "run",
+  "command": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.py",
+    "run",
+    "--stop-after",
+    "1"
+  ],
+  "indices": [
+    0,
+    1,
+    2
+  ],
+  "generated": [
+    0
+  ],
+  "skipped": [],
+  "exit_code": 0,
+  "intentional_checkpoint_boundary": true,
+  "status": "PASS",
+  "e1_unchanged": true,
+  "formal_plan_unchanged": true,
+  "finished": 1795679979.5244272
+}

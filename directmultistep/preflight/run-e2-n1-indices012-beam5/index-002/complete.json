@@ -1,0 +1,9 @@
+{
+  "index": 2,
+  "generation_seconds": 180.7003412246704,
+  "hashes": {
+    "input-reference.json": "bb72d6ccd9e88bac2c46d9377c7c096ce0f69a5b729f071cc7cff3ca6d9c7034",
+    "raw-candidates-with-scores.json": "6d504f69d44c6cb894f925e1c8a51b54ed5988ed657f815203483132ad5e6d8b",
+    "scores.json": "dfed8f8f500e1130f9ecfac8f6e4c3fd05ff0653bd80ab03cd82715f940e72a2"
+  }
+}

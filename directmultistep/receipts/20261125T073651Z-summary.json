@@ -1,0 +1,48 @@
+{
+  "candidate_count": 886,
+  "candidate_bytes": 298319254,
+  "deletable_count": 445,
+  "deletable_bytes": 289760550,
+  "deletable_groups": {
+    "downloads": {
+      "count": 1,
+      "bytes": 47710208
+    },
+    "downloads\\inventory-ranges": {
+      "count": 437,
+      "bytes": 227777946
+    },
+    "download-chunks\\template_rules_1.dat": {
+      "count": 7,
+      "bytes": 14272396
+    }
+  },
+  "retained_count": 441,
+  "retained_bytes": 8558704,
+  "retained_groups": {
+    "downloads\\inventory-ranges": {
+      "count": 432,
+      "bytes": 147434
+    },
+    "download-chunks\\origin_dict.csv": {
+      "count": 4,
+      "bytes": 8388608
+    },
+    "__pycache__": {
+      "count": 5,
+      "bytes": 22662
+    }
+  },
+  "minimal_count": 1,
+  "minimal_bytes": 47710208,
+  "manifest": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-precleanup-manifest.json",
+  "freeze_manifest": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-frozen-evidence.json",
+  "deletable_paths": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-deletable-absolute-paths.json",
+  "retain_reasons": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-retain-reasons.json",
+  "minimal_paths": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-minimal-unambiguous-delete-paths.json",
+  "reference_review": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-reference-review.json",
+  "audit_archive_receipt": "D:\\LatentState-assets\\directmultistep-reproduction\\receipts\\20261125T073651Z-audit-archive-verification.json",
+  "archive_copy": "D:\\LatentState-assets\\directmultistep-reproduction\\downloads\\dms-audit-ac42769d-70db-4b48-9435-5b11c2ff0dbe.tar.gz",
+  "frozen_count": 196,
+  "frozen_bytes": 2207329695
+}

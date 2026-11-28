@@ -1,0 +1,24 @@
+{
+  "started": 1795681434.6358564,
+  "mode": "run",
+  "command": [
+    "/mnt/d/LatentState-assets/directmultistep-reproduction/tools/run_e2.py",
+    "run"
+  ],
+  "indices": [
+    0,
+    1,
+    2
+  ],
+  "generated": [],
+  "skipped": [
+    0,
+    1,
+    2
+  ],
+  "exit_code": 0,
+  "status": "PASS",
+  "e1_unchanged": true,
+  "formal_plan_unchanged": true,
+  "finished": 1795681513.388674
+}

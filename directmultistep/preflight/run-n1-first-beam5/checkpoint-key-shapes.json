@@ -1,0 +1,3239 @@
+{
+  "decoder.tok_embedding.weight": [
+    53,
+    256
+  ],
+  "decoder.pos_embedding.weight": [
+    1075,
+    256
+  ],
+  "decoder.layers.0.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.0.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.0.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.0.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.0.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.0.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.0.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.0.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.0.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.0.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.0.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.0.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.0.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.0.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.0.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.0.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.0.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.0.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.0.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.0.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.0.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.0.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.0.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.0.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.0.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.1.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.1.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.1.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.1.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.1.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.1.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.1.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.1.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.1.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.1.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.1.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.1.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.1.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.1.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.1.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.1.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.1.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.1.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.1.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.1.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.1.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.1.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.1.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.1.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.1.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.2.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.2.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.2.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.2.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.2.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.2.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.2.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.2.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.2.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.2.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.2.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.2.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.2.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.2.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.2.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.2.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.2.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.2.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.2.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.2.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.2.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.2.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.2.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.2.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.2.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.3.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.3.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.3.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.3.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.3.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.3.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.3.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.3.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.3.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.3.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.3.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.3.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.3.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.3.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.3.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.3.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.3.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.3.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.3.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.3.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.3.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.3.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.3.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.3.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.3.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.4.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.4.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.4.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.4.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.4.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.4.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.4.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.4.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.4.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.4.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.4.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.4.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.4.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.4.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.4.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.4.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.4.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.4.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.4.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.4.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.4.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.4.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.4.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.4.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.4.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.5.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.5.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.5.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.5.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.5.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.5.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.5.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.5.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.5.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.5.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.5.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.5.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.5.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.5.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.5.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.5.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.5.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.5.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.5.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.5.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.5.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.5.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.5.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.5.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.5.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.6.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.6.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.6.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.6.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.6.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.6.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.6.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.6.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.6.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.6.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.6.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.6.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.6.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.6.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.6.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.6.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.6.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.6.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.6.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.6.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.6.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.6.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.6.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.6.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.6.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.7.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.7.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.7.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.7.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.7.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.7.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.7.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.7.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.7.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.7.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.7.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.7.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.7.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.7.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.7.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.7.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.7.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.7.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.7.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.7.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.7.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.7.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.7.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.7.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.7.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.8.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.8.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.8.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.8.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.8.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.8.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.8.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.8.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.8.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.8.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.8.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.8.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.8.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.8.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.8.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.8.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.8.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.8.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.8.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.8.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.8.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.8.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.8.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.8.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.8.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.9.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.9.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.9.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.9.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.9.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.9.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.9.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.9.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.9.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.9.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.9.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.9.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.9.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.9.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.9.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.9.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.9.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.9.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.9.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.9.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.9.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.9.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.9.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.9.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.9.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.10.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.10.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.10.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.10.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.10.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.10.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.10.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.10.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.10.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.10.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.10.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.10.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.10.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.10.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.10.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.10.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.10.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.10.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.10.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.10.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.10.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.10.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.10.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.10.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.10.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.11.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.11.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.11.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.11.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.11.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.11.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.11.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.11.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.11.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.11.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.11.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.11.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.11.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.11.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.11.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.11.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.11.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.11.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.11.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.11.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.11.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.11.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.11.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.11.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.11.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.12.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.12.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.12.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.12.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.12.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.12.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.12.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.12.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.12.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.12.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.12.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.12.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.12.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.12.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.12.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.12.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.12.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.12.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.12.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.12.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.12.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.12.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.12.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.12.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.12.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.13.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.13.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.13.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.13.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.13.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.13.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.13.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.13.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.13.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.13.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.13.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.13.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.13.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.13.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.13.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.13.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.13.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.13.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.13.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.13.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.13.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.13.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.13.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.13.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.13.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.14.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.14.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.14.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.14.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.14.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.14.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.14.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.14.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.14.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.14.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.14.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.14.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.14.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.14.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.14.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.14.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.14.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.14.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.14.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.14.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.14.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.14.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.14.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.14.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.14.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.15.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.15.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.15.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.15.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.15.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.15.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.15.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.15.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.15.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.15.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.15.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.15.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.15.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.15.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.15.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.15.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.15.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.15.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.15.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.15.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.15.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.15.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.15.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.15.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.15.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.16.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.16.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.16.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.16.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.16.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.16.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.16.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.16.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.16.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.16.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.16.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.16.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.16.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.16.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.16.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.16.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.16.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.16.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.16.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.16.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.16.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.16.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.16.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.16.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.16.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.17.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.17.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.17.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.17.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.17.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.17.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.17.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.17.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.17.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.17.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.17.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.17.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.17.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.17.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.17.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.17.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.17.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.17.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.17.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.17.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.17.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.17.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.17.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.17.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.17.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.18.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.18.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.18.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.18.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.18.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.18.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.18.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.18.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.18.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.18.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.18.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.18.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.18.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.18.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.18.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.18.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.18.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.18.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.18.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.18.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.18.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.18.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.18.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.18.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.18.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.19.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.19.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.19.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.19.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.19.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.19.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.19.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.19.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.19.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.19.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.19.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.19.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.19.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.19.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.19.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.19.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.19.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.19.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.19.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.19.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.19.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.19.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.19.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.19.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.19.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.20.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.20.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.20.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.20.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.20.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.20.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.20.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.20.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.20.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.20.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.20.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.20.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.20.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.20.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.20.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.20.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.20.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.20.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.20.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.20.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.20.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.20.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.20.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.20.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.20.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.21.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.21.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.21.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.21.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.21.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.21.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.21.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.21.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.21.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.21.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.21.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.21.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.21.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.21.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.21.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.21.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.21.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.21.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.21.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.21.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.21.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.21.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.21.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.21.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.21.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.22.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.22.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.22.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.22.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.22.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.22.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.22.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.22.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.22.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.22.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.22.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.22.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.22.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.22.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.22.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.22.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.22.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.22.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.22.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.22.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.22.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.22.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.22.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.22.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.22.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.layers.23.self_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.23.self_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.23.enc_attn_ln.weight": [
+    256
+  ],
+  "decoder.layers.23.enc_attn_ln.bias": [
+    256
+  ],
+  "decoder.layers.23.ff_ln.weight": [
+    256
+  ],
+  "decoder.layers.23.ff_ln.bias": [
+    256
+  ],
+  "decoder.layers.23.self_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.self_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.self_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.self_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.self_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.23.encoder_attn.query.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.encoder_attn.key.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.encoder_attn.value.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.encoder_attn.projection.weight": [
+    256,
+    256
+  ],
+  "decoder.layers.23.encoder_attn.projection.bias": [
+    256
+  ],
+  "decoder.layers.23.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.23.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "decoder.layers.23.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "decoder.layers.23.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "decoder.layers.23.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.23.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "decoder.layers.23.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.23.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "decoder.layers.23.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.23.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "decoder.layers.23.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.23.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "decoder.layers.23.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "decoder.layers.23.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "decoder.layers.23.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "decoder.layers.23.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "decoder.fc_out.weight": [
+    53,
+    256
+  ],
+  "decoder.fc_out.bias": [
+    53
+  ],
+  "encoder.tok_embedding.weight": [
+    53,
+    256
+  ],
+  "encoder.pos_embedding.weight": [
+    145,
+    256
+  ],
+  "encoder.step_embedding.weight": [
+    1,
+    256
+  ],
+  "encoder.layers.0.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.0.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.0.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.0.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.0.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.0.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.0.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.0.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.0.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.0.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.0.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.0.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.0.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.0.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.0.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.0.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.0.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.0.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.0.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.0.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.0.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.0.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.0.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.0.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.0.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "encoder.layers.1.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.1.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.1.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.1.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.1.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.1.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.1.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.1.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.1.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.1.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.1.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.1.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.1.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.1.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.1.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.1.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.1.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.1.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.1.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.1.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.1.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.1.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.1.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.1.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.1.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "encoder.layers.2.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.2.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.2.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.2.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.2.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.2.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.2.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.2.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.2.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.2.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.2.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.2.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.2.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.2.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.2.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.2.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.2.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.2.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.2.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.2.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.2.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.2.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.2.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.2.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.2.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "encoder.layers.3.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.3.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.3.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.3.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.3.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.3.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.3.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.3.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.3.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.3.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.3.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.3.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.3.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.3.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.3.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.3.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.3.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.3.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.3.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.3.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.3.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.3.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.3.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.3.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.3.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "encoder.layers.4.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.4.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.4.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.4.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.4.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.4.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.4.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.4.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.4.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.4.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.4.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.4.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.4.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.4.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.4.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.4.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.4.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.4.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.4.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.4.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.4.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.4.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.4.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.4.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.4.mlp.experts.2.net.2.bias": [
+    256
+  ],
+  "encoder.layers.5.attn_ln.weight": [
+    256
+  ],
+  "encoder.layers.5.attn_ln.bias": [
+    256
+  ],
+  "encoder.layers.5.ff_ln.weight": [
+    256
+  ],
+  "encoder.layers.5.ff_ln.bias": [
+    256
+  ],
+  "encoder.layers.5.attention.query.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.5.attention.key.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.5.attention.value.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.5.attention.projection.weight": [
+    256,
+    256
+  ],
+  "encoder.layers.5.attention.projection.bias": [
+    256
+  ],
+  "encoder.layers.5.mlp.router.topkroute_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.5.mlp.router.topkroute_linear.bias": [
+    3
+  ],
+  "encoder.layers.5.mlp.router.noise_linear.weight": [
+    3,
+    256
+  ],
+  "encoder.layers.5.mlp.router.noise_linear.bias": [
+    3
+  ],
+  "encoder.layers.5.mlp.experts.0.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.5.mlp.experts.0.net.0.bias": [
+    768
+  ],
+  "encoder.layers.5.mlp.experts.0.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.5.mlp.experts.0.net.2.bias": [
+    256
+  ],
+  "encoder.layers.5.mlp.experts.1.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.5.mlp.experts.1.net.0.bias": [
+    768
+  ],
+  "encoder.layers.5.mlp.experts.1.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.5.mlp.experts.1.net.2.bias": [
+    256
+  ],
+  "encoder.layers.5.mlp.experts.2.net.0.weight": [
+    768,
+    256
+  ],
+  "encoder.layers.5.mlp.experts.2.net.0.bias": [
+    768
+  ],
+  "encoder.layers.5.mlp.experts.2.net.2.weight": [
+    256,
+    768
+  ],
+  "encoder.layers.5.mlp.experts.2.net.2.bias": [
+    256
+  ]
+}

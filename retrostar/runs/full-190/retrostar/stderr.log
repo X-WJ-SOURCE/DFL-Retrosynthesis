@@ -1,0 +1,461 @@
+root        : INFO     Loading starting molecules from dataset/origin_dict.csv
+root        : INFO     23081629 starting molecules loaded
+root        : INFO     190 routes extracted from dataset/routes_possible_test_hard.pkl loaded
+root        : INFO     Templates: one_step_model/template_rules_1.dat
+root        : INFO     Loading trained mlp model from one_step_model/saved_rollout_state_1_2048.ckpt
+
+template rules: 0it [00:00, ?it/s]
+template rules: 7931it [00:00, 79264.15it/s]
+template rules: 15858it [00:00, 78174.81it/s]
+template rules: 23677it [00:00, 76790.60it/s]
+template rules: 31741it [00:00, 78284.62it/s]
+template rules: 39574it [00:00, 77270.02it/s]
+template rules: 47305it [00:00, 76960.36it/s]
+template rules: 55118it [00:00, 77326.44it/s]
+template rules: 62853it [00:00, 75278.58it/s]
+template rules: 70392it [00:00, 73933.73it/s]
+template rules: 77796it [00:01, 73860.77it/s]
+template rules: 85189it [00:01, 73405.26it/s]
+template rules: 92534it [00:01, 72178.28it/s]
+template rules: 99825it [00:01, 72367.30it/s]
+template rules: 107066it [00:01, 71102.29it/s]
+template rules: 114182it [00:01, 70293.81it/s]
+template rules: 121412it [00:01, 70870.85it/s]
+template rules: 128511it [00:01, 70897.26it/s]
+template rules: 135604it [00:01, 70600.30it/s]
+template rules: 142667it [00:01, 69972.57it/s]
+template rules: 149667it [00:02, 69260.33it/s]
+template rules: 156596it [00:02, 68981.50it/s]
+template rules: 163537it [00:02, 69095.21it/s]
+template rules: 170448it [00:02, 68730.78it/s]
+template rules: 177398it [00:02, 68948.36it/s]
+template rules: 184315it [00:02, 68959.64it/s]
+template rules: 191529it [00:02, 69906.48it/s]
+template rules: 198521it [00:02, 69533.69it/s]
+template rules: 205476it [00:02, 69221.35it/s]
+template rules: 212454it [00:02, 69374.68it/s]
+template rules: 219393it [00:03, 69322.18it/s]
+template rules: 226398it [00:03, 69508.67it/s]
+template rules: 233350it [00:03, 68360.74it/s]
+template rules: 240191it [00:03, 68171.74it/s]
+template rules: 247051it [00:03, 68276.89it/s]
+template rules: 253881it [00:03, 66780.30it/s]
+template rules: 260567it [00:03, 65934.26it/s]
+template rules: 267167it [00:03, 65370.41it/s]
+template rules: 273709it [00:03, 65198.47it/s]
+template rules: 280289it [00:03, 65346.60it/s]
+template rules: 286826it [00:04, 65054.73it/s]
+template rules: 293333it [00:04, 63695.27it/s]
+template rules: 299709it [00:04, 62729.64it/s]
+template rules: 305988it [00:04, 61831.47it/s]
+template rules: 312176it [00:04, 61810.86it/s]
+template rules: 318361it [00:04, 61103.08it/s]
+template rules: 324598it [00:04, 61473.09it/s]
+template rules: 330946it [00:04, 62035.29it/s]
+template rules: 337216it [00:04, 62231.14it/s]
+template rules: 343442it [00:05, 62034.25it/s]
+template rules: 349647it [00:05, 61300.41it/s]
+template rules: 355780it [00:05, 61053.47it/s]
+template rules: 361887it [00:05, 59629.31it/s]
+template rules: 367857it [00:05, 58978.12it/s]
+template rules: 373760it [00:05, 58967.90it/s]
+template rules: 379933it [00:05, 59771.65it/s]
+template rules: 381302it [00:05, 67442.09it/s]
+root        : INFO     Initializing value model: latent_dim=128
+root        : INFO     Loading value nn from saved_models/best_epoch_final_4.pt
+root        : INFO     Final search status | success value | iter: 7.796088958522578 | inf | 500
+root        : INFO     Succ: 0/1/190 | avg time: 192.71 s | avg iter: 500.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.045176397771474 | 10.716546304653393 | 159
+root        : INFO     Succ: 1/2/190 | avg time: 124.04 s | avg iter: 329.50
+root        : INFO     Expansion fails on Cl[Sb](Cl)(Cl)(Cl)Cl!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.94498869957381 | 12.447833980377464 | 41
+root        : INFO     Succ: 2/3/190 | avg time: 88.44 s | avg iter: 233.33
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.009890662867541 | 6.905859560092188 | 7
+root        : INFO     Succ: 3/4/190 | avg time: 66.98 s | avg iter: 176.75
+root        : INFO     Final search status | success value | iter: 13.395534610022214 | inf | 500
+root        : INFO     Succ: 3/5/190 | avg time: 95.70 s | avg iter: 241.40
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.489201720339318 | 11.454012892712978 | 44
+root        : INFO     Succ: 4/6/190 | avg time: 82.78 s | avg iter: 208.50
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.51650082409847 | 12.726173399905285 | 409
+root        : INFO     Succ: 5/7/190 | avg time: 103.07 s | avg iter: 237.14
+root        : INFO     Final search status | success value | iter: 10.3258813806632 | inf | 500
+root        : INFO     Succ: 5/8/190 | avg time: 120.19 s | avg iter: 270.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.057601642620096 | 10.430615226389273 | 45
+root        : INFO     Succ: 6/9/190 | avg time: 108.69 s | avg iter: 245.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.899722260298625 | 9.841124904284097 | 135
+root        : INFO     Succ: 7/10/190 | avg time: 103.25 s | avg iter: 234.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.212169616883572 | 4.920669527923199 | 10
+root        : INFO     Succ: 8/11/190 | avg time: 94.23 s | avg iter: 213.64
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 4.028335590530257 | 3.8076254539376886 | 13
+root        : INFO     Succ: 9/12/190 | avg time: 86.75 s | avg iter: 196.92
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.1763878915690906 | 0.7581510207852011 | 4
+root        : INFO     Succ: 10/13/190 | avg time: 80.22 s | avg iter: 182.08
+root        : INFO     Final search status | success value | iter: 13.179312044261831 | inf | 500
+root        : INFO     Succ: 10/14/190 | avg time: 91.75 s | avg iter: 204.79
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.9616520637645465 | 8.009364963708515 | 90
+root        : INFO     Succ: 11/15/190 | avg time: 87.81 s | avg iter: 197.13
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.5482128000734947 | 0.4748679914174139 | 4
+root        : INFO     Succ: 12/16/190 | avg time: 82.43 s | avg iter: 185.06
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.190958885348452 | 9.132361529333924 | 50
+root        : INFO     Succ: 13/17/190 | avg time: 78.70 s | avg iter: 177.12
+root        : INFO     Expansion fails on CC1=CC=CC(C)(C(F)(F)F)C1!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 2.583647664977809 | 0.7421950807165746 | 8
+root        : INFO     Succ: 14/18/190 | avg time: 74.45 s | avg iter: 167.72
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.36695006382304 | 12.967563800370485 | 41
+root        : INFO     Succ: 15/19/190 | avg time: 71.37 s | avg iter: 161.05
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.352768234507602 | 8.22524447493266 | 474
+root        : INFO     Succ: 16/20/190 | avg time: 78.39 s | avg iter: 176.70
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.226162664775042 | 5.197899755539 | 7
+root        : INFO     Succ: 17/21/190 | avg time: 74.78 s | avg iter: 168.62
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.604985691224485 | 10.130765095551647 | 260
+root        : INFO     Succ: 18/22/190 | avg time: 77.76 s | avg iter: 172.77
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.1181620624550939 | 1.0001207154009024 | 4
+root        : INFO     Succ: 19/23/190 | avg time: 74.46 s | avg iter: 165.43
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.367364945640242 | 9.11713194413801 | 109
+root        : INFO     Succ: 20/24/190 | avg time: 73.87 s | avg iter: 163.08
+root        : INFO     Final search status | success value | iter: 9.93320515835094 | inf | 500
+root        : INFO     Succ: 20/25/190 | avg time: 82.02 s | avg iter: 176.56
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.6804606410790627 | 0.1586887880414507 | 3
+root        : INFO     Succ: 21/26/190 | avg time: 78.91 s | avg iter: 169.88
+root        : INFO     Final search status | success value | iter: 9.31335574750515 | inf | 500
+root        : INFO     Succ: 21/27/190 | avg time: 83.86 s | avg iter: 182.11
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.585880231323777 | 7.387999096708152 | 364
+root        : INFO     Succ: 22/28/190 | avg time: 85.58 s | avg iter: 188.61
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.614847896925423 | 0.14932356297256186 | 7
+root        : INFO     Succ: 23/29/190 | avg time: 82.73 s | avg iter: 182.34
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.5176850496461425 | 10.94144325074082 | 62
+root        : INFO     Succ: 24/30/190 | avg time: 80.73 s | avg iter: 178.33
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.516443925463156 | 6.532386247673504 | 52
+root        : INFO     Succ: 25/31/190 | avg time: 79.02 s | avg iter: 174.26
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.945222864903748 | 9.182848376144896 | 185
+root        : INFO     Succ: 26/32/190 | avg time: 79.01 s | avg iter: 174.59
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.716696604305474 | 11.681507776679133 | 21
+root        : INFO     Succ: 27/33/190 | avg time: 76.91 s | avg iter: 169.94
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.9533620809495185 | 9.825979231153394 | 235
+root        : INFO     Succ: 28/34/190 | avg time: 78.49 s | avg iter: 171.85
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.2462792634966 | 5.610577659434781 | 62
+root        : INFO     Succ: 29/35/190 | avg time: 76.98 s | avg iter: 168.71
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.262852269024755 | 12.211165933681578 | 101
+root        : INFO     Succ: 30/36/190 | avg time: 76.16 s | avg iter: 166.83
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.404582818676669 | 7.4931109755696905 | 14
+root        : INFO     Succ: 31/37/190 | avg time: 74.24 s | avg iter: 162.70
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.818043538178395 | 9.182341934116577 | 159
+root        : INFO     Succ: 32/38/190 | avg time: 73.91 s | avg iter: 162.61
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.51569714200365 | 10.726477811152833 | 274
+root        : INFO     Succ: 33/39/190 | avg time: 74.72 s | avg iter: 165.46
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.147354791053681 | 6.7932494883975165 | 63
+root        : INFO     Succ: 34/40/190 | avg time: 73.47 s | avg iter: 162.90
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.507807452110807 | 10.03358685643797 | 259
+root        : INFO     Succ: 35/41/190 | avg time: 75.15 s | avg iter: 165.24
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 3.806964682803204 | 3.035671792651016 | 12
+root        : INFO     Succ: 36/42/190 | avg time: 73.48 s | avg iter: 161.60
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.31877538630950497 | 0.0552378099824006 | 2
+root        : INFO     Succ: 37/43/190 | avg time: 71.79 s | avg iter: 157.88
+root        : INFO     Final search status | success value | iter: 10.596124337467481 | inf | 500
+root        : INFO     Succ: 37/44/190 | avg time: 76.44 s | avg iter: 165.66
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.915605256584172 | 11.880416428957833 | 14
+root        : INFO     Succ: 38/45/190 | avg time: 74.88 s | avg iter: 162.29
+root        : INFO     Final search status | success value | iter: 9.264718979193976 | inf | 500
+root        : INFO     Succ: 38/46/190 | avg time: 79.27 s | avg iter: 169.63
+root        : INFO     Final search status | success value | iter: 8.57394472132326 | inf | 500
+root        : INFO     Succ: 38/47/190 | avg time: 82.57 s | avg iter: 176.66
+root        : INFO     Final search status | success value | iter: 7.4390012600606665 | inf | 500
+root        : INFO     Succ: 38/48/190 | avg time: 84.68 s | avg iter: 183.40
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1S(=O)[O-]!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SC#N!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SC(=O)Cl!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.188219896634965 | 6.987341216401803 | 215
+root        : INFO     Succ: 39/49/190 | avg time: 84.44 s | avg iter: 184.04
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.127040560915134 | 7.307290148069418 | 132
+root        : INFO     Succ: 40/50/190 | avg time: 84.03 s | avg iter: 183.00
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.742863538658645 | 12.146503712965488 | 158
+root        : INFO     Succ: 41/51/190 | avg time: 83.52 s | avg iter: 182.51
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.5025888717306284 | 1.3985577689552762 | 9
+root        : INFO     Succ: 42/52/190 | avg time: 81.98 s | avg iter: 179.17
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.748811683671001 | 5.563442522144301 | 114
+root        : INFO     Succ: 43/53/190 | avg time: 81.29 s | avg iter: 177.94
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.910422508040241 | 5.000992376325961 | 3
+root        : INFO     Succ: 44/54/190 | avg time: 79.84 s | avg iter: 174.70
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.5176970373190315 | 10.941455238413708 | 63
+root        : INFO     Succ: 45/55/190 | avg time: 78.80 s | avg iter: 172.67
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.341991596855138 | 6.908811580224595 | 8
+root        : INFO     Succ: 46/56/190 | avg time: 77.47 s | avg iter: 169.73
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.66385379560025 | 6.5338614247555995 | 73
+root        : INFO     Succ: 47/57/190 | avg time: 76.89 s | avg iter: 168.04
+root        : INFO     Expansion fails on O=S(Cl)Cl!
+root        : INFO     Final search status | success value | iter: 10.439874596788234 | inf | 500
+root        : INFO     Succ: 47/58/190 | avg time: 78.64 s | avg iter: 173.76
+root        : INFO     Expansion fails on C[Mg]Br!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.482054157214767 | 7.612764198256898 | 16
+root        : INFO     Succ: 48/59/190 | avg time: 77.42 s | avg iter: 171.08
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.756180933513031 | 0.29065659956017 | 8
+root        : INFO     Succ: 49/60/190 | avg time: 76.19 s | avg iter: 168.37
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.947780186946294 | 12.68127942428243 | 46
+root        : INFO     Succ: 50/61/190 | avg time: 75.22 s | avg iter: 166.36
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.299045509830085 | 12.508718085636897 | 290
+root        : INFO     Succ: 51/62/190 | avg time: 76.53 s | avg iter: 168.35
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.883446694070077 | 5.558975989655901 | 23
+root        : INFO     Succ: 52/63/190 | avg time: 75.46 s | avg iter: 166.05
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.416375307425737 | 9.166142305923513 | 295
+root        : INFO     Succ: 53/64/190 | avg time: 76.85 s | avg iter: 168.06
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.864828063432354 | 15.333299017768491 | 223
+root        : INFO     Succ: 54/65/190 | avg time: 77.08 s | avg iter: 168.91
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.233740125062626 | 7.53523414651056 | 417
+root        : INFO     Succ: 55/66/190 | avg time: 79.47 s | avg iter: 172.67
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.024698727764104 | 6.908198972781977 | 36
+root        : INFO     Succ: 56/67/190 | avg time: 78.54 s | avg iter: 170.63
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.008392218619392 | 6.667392661101802 | 23
+root        : INFO     Succ: 57/68/190 | avg time: 77.51 s | avg iter: 168.46
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.758414081899983 | 9.534258111256811 | 110
+root        : INFO     Succ: 58/69/190 | avg time: 77.00 s | avg iter: 167.61
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.552831014442374 | 12.762503590249185 | 420
+root        : INFO     Succ: 59/70/190 | avg time: 79.19 s | avg iter: 171.21
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.437960767187093 | 8.714302537565949 | 172
+root        : INFO     Succ: 60/71/190 | avg time: 79.04 s | avg iter: 171.23
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.207393013872121 | 12.036429070595224 | 73
+root        : INFO     Succ: 61/72/190 | avg time: 78.30 s | avg iter: 169.86
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.751486384907462 | 8.16448444654113 | 35
+root        : INFO     Succ: 62/73/190 | avg time: 77.42 s | avg iter: 168.01
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.973507922818131 | 8.61425563682326 | 36
+root        : INFO     Succ: 63/74/190 | avg time: 76.68 s | avg iter: 166.23
+root        : INFO     Expansion fails on C=C1CC2(CC[C@]1(C)[C@H]1CC[C@@]3(C)[C@@H](CC[C@@H]3N(C=O)C3CC3)[C@@H]1CC#C[Si](C)(C)C)OCCO2!
+root        : INFO     Expansion fails on C=C1CC2(CC[C@]1(C)[C@H]1CC[C@@]3(C)[C@@H](CC[C@@H]3N(C=O)C3CC3)[C@@H]1CC#C[Si](C)(C)C)OCCO2!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 14.785482332505099 | 17.18850452585491 | 257
+root        : INFO     Succ: 64/75/190 | avg time: 76.87 s | avg iter: 167.44
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.573298477567647 | 13.815510557964274 | 123
+root        : INFO     Succ: 65/76/190 | avg time: 76.49 s | avg iter: 166.86
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.241738472940145 | 12.975237710276275 | 34
+root        : INFO     Succ: 66/77/190 | avg time: 75.65 s | avg iter: 165.13
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.4964583351859436 | 0.17927052365853083 | 2
+root        : INFO     Succ: 67/78/190 | avg time: 74.69 s | avg iter: 163.04
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 2.4826229877835164 | 4.181744695821145 | 3
+root        : INFO     Succ: 68/79/190 | avg time: 73.78 s | avg iter: 161.01
+root        : INFO     Final search status | success value | iter: 9.70198081147512 | inf | 500
+root        : INFO     Succ: 68/80/190 | avg time: 76.39 s | avg iter: 165.25
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.047045769259924 | 13.205687190495937 | 118
+root        : INFO     Succ: 69/81/190 | avg time: 75.98 s | avg iter: 164.67
+root        : INFO     Final search status | success value | iter: 15.146882226937427 | inf | 500
+root        : INFO     Succ: 69/82/190 | avg time: 79.01 s | avg iter: 168.76
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.116110941172526 | 6.907909577490195 | 242
+root        : INFO     Succ: 70/83/190 | avg time: 79.23 s | avg iter: 169.64
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2cc(Cl)c(F)cc2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2cc(Cl)c(F)cc2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2ccc(F)c(Cl)c2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2ccc(F)c(Cl)c2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2cc(Cl)c(F)cc2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2ccc(F)c(Cl)c2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2ccc(F)c(Cl)c2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2cc(Cl)c(F)cc2F)CO1!
+root        : INFO     Expansion fails on C[C@@H](n1ccn(C(=O)OC(C)(C)C)c1=O)[C@@]1(c2cc(Cl)c(F)cc2F)CO1!
+root        : INFO     Final search status | success value | iter: 10.877415214365689 | inf | 500
+root        : INFO     Succ: 70/84/190 | avg time: 80.42 s | avg iter: 173.57
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.14562593434722 | 10.153771485228026 | 69
+root        : INFO     Succ: 71/85/190 | avg time: 79.86 s | avg iter: 172.34
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.507159530004998 | 13.720678745737978 | 31
+root        : INFO     Succ: 72/86/190 | avg time: 79.07 s | avg iter: 170.70
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.146763405734892 | 12.554107834373452 | 40
+root        : INFO     Succ: 73/87/190 | avg time: 78.38 s | avg iter: 169.20
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.67091890371552 | 16.74039016704214 | 327
+root        : INFO     Succ: 74/88/190 | avg time: 79.18 s | avg iter: 170.99
+root        : INFO     Expansion fails on CC1=CC=CC(C)(C(F)(F)F)C1!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 2.583955969836623 | 0.7425033855753888 | 9
+root        : INFO     Succ: 75/89/190 | avg time: 78.32 s | avg iter: 169.17
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.818006846951787 | 9.18230524288997 | 236
+root        : INFO     Succ: 76/90/190 | avg time: 78.44 s | avg iter: 169.91
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 9.513034958301157 | 8.924091326978676 | 406
+root        : INFO     Succ: 77/91/190 | avg time: 79.24 s | avg iter: 172.51
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.3206816687016072 | 0.9619504777223602 | 6
+root        : INFO     Succ: 78/92/190 | avg time: 78.41 s | avg iter: 170.70
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.5194830267384076 | 1.9179727030042395 | 4
+root        : INFO     Succ: 79/93/190 | avg time: 77.59 s | avg iter: 168.90
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.46880989369668397 | 0.10300113452897676 | 4
+root        : INFO     Succ: 80/94/190 | avg time: 76.78 s | avg iter: 167.15
+root        : INFO     Final search status | success value | iter: 9.916441344655965 | inf | 500
+root        : INFO     Succ: 80/95/190 | avg time: 78.95 s | avg iter: 170.65
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.6169706463307865 | 8.029968707964454 | 26
+root        : INFO     Succ: 81/96/190 | avg time: 78.23 s | avg iter: 169.15
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.539388810866198 | 12.354450074518985 | 169
+root        : INFO     Succ: 82/97/190 | avg time: 78.10 s | avg iter: 169.14
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.796631342774248 | 7.563321889515625 | 225
+root        : INFO     Succ: 83/98/190 | avg time: 78.24 s | avg iter: 169.71
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.0951698715183715 | 12.613830976592274 | 42
+root        : INFO     Succ: 84/99/190 | avg time: 77.67 s | avg iter: 168.42
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.576332423275444 | 13.943664655330513 | 109
+root        : INFO     Succ: 85/100/190 | avg time: 77.28 s | avg iter: 167.83
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.11615366670086 | 10.057556310686332 | 184
+root        : INFO     Succ: 86/101/190 | avg time: 77.28 s | avg iter: 167.99
+root        : INFO     Final search status | success value | iter: 11.403064282899898 | inf | 500
+root        : INFO     Succ: 86/102/190 | avg time: 79.23 s | avg iter: 171.25
+root        : INFO     Final search status | success value | iter: 10.324719911910941 | inf | 500
+root        : INFO     Succ: 86/103/190 | avg time: 80.79 s | avg iter: 174.44
+root        : INFO     Final search status | success value | iter: 12.026173220967781 | inf | 500
+root        : INFO     Succ: 86/104/190 | avg time: 82.13 s | avg iter: 177.57
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.577171773760934 | 13.944504005816006 | 130
+root        : INFO     Succ: 87/105/190 | avg time: 81.80 s | avg iter: 177.11
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.6575621047723 | 9.602766186346898 | 29
+root        : INFO     Succ: 88/106/190 | avg time: 81.14 s | avg iter: 175.72
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.810353323634008 | 8.671365415218759 | 28
+root        : INFO     Succ: 89/107/190 | avg time: 80.50 s | avg iter: 174.34
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.1349776042485102 | 0.7762464132692634 | 6
+root        : INFO     Succ: 90/108/190 | avg time: 79.78 s | avg iter: 172.78
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.212205958016123 | 4.92070586905575 | 11
+root        : INFO     Succ: 91/109/190 | avg time: 79.09 s | avg iter: 171.29
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.018628327658105 | 5.880622060365221 | 26
+root        : INFO     Succ: 92/110/190 | avg time: 78.45 s | avg iter: 169.97
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.724351517982901 | 14.091683750037971 | 142
+root        : INFO     Succ: 93/111/190 | avg time: 78.21 s | avg iter: 169.72
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 2.593433981871707 | 1.822141091719519 | 7
+root        : INFO     Succ: 94/112/190 | avg time: 77.53 s | avg iter: 168.27
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 6.454022078191186 | 7.099916775535021 | 73
+root        : INFO     Succ: 95/113/190 | avg time: 77.12 s | avg iter: 167.42
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.5399266760341455 | 0.31174786178132685 | 7
+root        : INFO     Succ: 96/114/190 | avg time: 76.46 s | avg iter: 166.02
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 12.774547942615627 | 12.4852136236472 | 145
+root        : INFO     Succ: 97/115/190 | avg time: 76.27 s | avg iter: 165.83
+root        : INFO     Final search status | success value | iter: 8.793607538116786 | inf | 500
+root        : INFO     Succ: 97/116/190 | avg time: 77.22 s | avg iter: 168.72
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1S(=O)[O-]!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SC#N!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SC(=O)Cl!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Expansion fails on Cn1oc(=O)nc1SSc1nc(=O)on1C!
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.168810512248895 | 6.967931832015734 | 197
+root        : INFO     Succ: 98/117/190 | avg time: 77.15 s | avg iter: 168.96
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.77653277231262 | 7.2541695028236735 | 21
+root        : INFO     Succ: 99/118/190 | avg time: 76.60 s | avg iter: 167.70
+root        : INFO     Final search status | success value | iter: 10.793134521920983 | inf | 500
+root        : INFO     Succ: 99/119/190 | avg time: 78.34 s | avg iter: 170.50
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 8.897080312600533 | 7.556080755082943 | 46
+root        : INFO     Succ: 100/120/190 | avg time: 77.84 s | avg iter: 169.46
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 0.8509127894732834 | 7.666692610489092 | 6
+root        : INFO     Succ: 101/121/190 | avg time: 77.21 s | avg iter: 168.11
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.87828714695725 | 5.77999070454821 | 19
+root        : INFO     Succ: 102/122/190 | avg time: 76.64 s | avg iter: 166.89
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.14663747247808 | 12.55398190111664 | 40
+root        : INFO     Succ: 103/123/190 | avg time: 76.17 s | avg iter: 165.85
+root        : INFO     Final search status | success value | iter: 9.50227332198535 | inf | 500
+root        : INFO     Succ: 103/124/190 | avg time: 78.01 s | avg iter: 168.55
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 5.964027844618564 | 12.6975270819547 | 48
+root        : INFO     Succ: 104/125/190 | avg time: 77.52 s | avg iter: 167.58
+root        : INFO     Final search status | success value | iter: 8.633950018070916 | inf | 500
+root        : INFO     Succ: 104/126/190 | avg time: 78.40 s | avg iter: 170.22
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 10.312426451950481 | 10.062193450448259 | 435
+root        : INFO     Succ: 105/127/190 | avg time: 79.72 s | avg iter: 172.31
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 4.030035710629317 | 3.809325574036748 | 14
+root        : INFO     Succ: 106/128/190 | avg time: 79.14 s | avg iter: 171.07
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 1.5774199273874165 | 1.2186887364081698 | 6
+root        : INFO     Succ: 107/129/190 | avg time: 78.55 s | avg iter: 169.79
+root        : INFO     Synthesis route found!
+root        : INFO     Final search status | success value | iter: 7.249777273576886 | 9.46355825103761 | 92
+root        : INFO     Succ: 108/130/190 | avg time: 78.22 s | avg iter: 169.19

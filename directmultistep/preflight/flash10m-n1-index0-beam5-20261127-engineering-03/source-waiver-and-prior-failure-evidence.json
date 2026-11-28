@@ -1,0 +1,10 @@
+{
+  "source_equivalence_audit_sha256": "3fb4dbe6e3194c83d55362ea241ce781718aa1bd57c42c1381b087051dad41a0",
+  "original_failure_evidence": {
+    "acquire-receipt.json": "1b187ee757ec71dac307ae0c62c0f23ea3456a51ae36f4f13688f20664ee83dd",
+    "first-error.json": "9784ec4fac9bb7b1cb130d35a73e2a99e9822b59029cf91e22b6acc926a4c620",
+    "stop-summary.json": "66d0872b287b9311bb654314153e01434a24e4bf91b18cbc4a29e43441d65927"
+  },
+  "eol_diagnosis": "80 CRLF/LF-only files; Windows system core.autocrlf=true, WSL unset; both core.filemode=false; index matches fixed commit",
+  "no_config_index_or_author_source_edits": true
+}

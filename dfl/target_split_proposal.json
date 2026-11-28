@@ -1,0 +1,33 @@
+{
+  "status": "APPROVED_TARGETS_AND_STAGE_CALL_CAPS_2026-11-17",
+  "source": "D:/LatentState-assets/paroutes-v1/data/n1-targets.txt",
+  "source_sha256": "c0d1b48379e1ceb1129fba4bf3773f73f27bdb22bb4d468417e6e404d3210c15",
+  "split_sizes": {"train": 120, "validation": 40, "test": 40},
+  "line_index_base": 0,
+  "selection": "Sort (index, original SMILES) by SHA256('dfl-stage1-v1-split:2026-11-17:' + SMILES), then source index; greedily accept RDKit-valid canonical-unique molecules with Morgan radius=2, 2048-bit Tanimoto < 0.8 against all already selected molecules. First 120 train, next 40 validation, final 40 test.",
+  "split_sha256_json_sort_keys_compact": "792e793322154757e6fc7e813e3a89bea26e39ade5670ade5d6bbd34647d8b96",
+  "resource_proposal_requires_separate_protocol_confirmation": {
+    "single_root_prediction_cap": 128,
+    "seeds": [0, 1],
+    "aggregate_prediction_call_cap": 240000,
+    "stage_caps_worst_case": {
+      "train_frontier_collection": {"roots": 480, "calls": 61440, "rule": "120 train targets x 2 seeds x at most 2 collection roots"},
+      "train_continuation_labels": {"runs": 240, "calls": 30720, "rule": "at most 240 train-state continuations x 128 predictions"},
+      "paired_dfl_feedback": {"pairs": 128, "roots": 256, "calls": 32768, "rule": "128 plus/minus root pairs x 2 x 128; train targets only"},
+      "validation_and_test_ABCD": {"roots": 640, "calls": 81920, "rule": "(40 validation + 40 test) x 2 seeds x 4 modes x 128"},
+      "unallocated_reserve": {"calls": 33152, "rule": "Not permission to spend automatically; requires explicit allocation and an auditable purpose"}
+    },
+    "allocated_excluding_reserve": 206848,
+    "stage_stop_gates": [
+      "Stop before any model call until this target list and stage allocations are explicitly confirmed.",
+      "Stop on any frozen-asset drift, mixed runtime, budget overrun, missing receipt, partial expansion, or stock-closure mismatch.",
+      "After collection, inspect available nonterminal frontier states and call costs before committing continuation labels.",
+      "After supervised validation, inspect within-budget ranking and search selection signal; without it, diagnose before DFL.",
+      "After at most 16 feedback pairs (4096 calls), if no nonzero paired reward difference or no changed selections, pause and diagnose; never auto-expand to 128 pairs.",
+      "Freeze model, horizon, comparison protocol, and thresholds using training/validation only before test; no test-set tuning or optional E run without separate approval."
+    ]
+  },
+  "train_indices": [1087,7099,6731,4542,4041,441,8426,8488,6887,4366,1678,5204,9678,1708,1197,6064,9358,2761,5354,3553,1928,9606,7766,6031,838,9676,6043,5546,9370,2955,5098,1734,3793,541,3812,5215,1052,8459,8305,6939,3376,1805,1695,9432,8575,2766,8725,4954,3670,2270,2499,3811,4965,909,6999,3273,3601,352,6072,6847,891,2535,9556,7745,5141,3049,7849,9632,1894,29,4166,9336,3012,4742,2207,4619,1730,5413,5114,3051,1502,5837,6934,9147,9914,5022,5405,1870,6988,8986,6601,6771,7051,6468,6014,2597,8867,8530,2613,5051,469,2894,9532,156,8562,4765,1732,4028,1162,1511,611,585,6047,5750,4773,3085,3758,3114,8467,1217],
+  "validation_indices": [405,3850,2680,5115,1603,3214,8630,2795,6466,5556,9507,3088,6177,4432,9852,3244,47,6152,2564,7100,6426,162,2298,9680,6996,3527,1172,698,605,4684,4367,4074,1102,5961,6788,1615,5997,4834,1573,9239],
+  "test_indices": [5418,1443,583,9652,9202,5163,9576,9242,6874,9500,2537,4342,7565,7595,2143,4806,71,6173,5619,2101,7690,5240,5744,9647,6255,5733,8974,5504,6003,739,1033,354,7035,2572,9660,475,2837,7026,396,4123]
+}

@@ -1,0 +1,30 @@
+{
+  "validation": "Python files parse with Python 3.7 grammar; shell syntax separately validated; no model execution claimed",
+  "files": [
+    {
+      "path": "smoke_runner.py",
+      "bytes": 6250,
+      "sha256": "4a8fe252c14a65f66b39946697fd0b98e400e8acc87981de9e45763469783812"
+    },
+    {
+      "path": "run_smoke.sh",
+      "bytes": 761,
+      "sha256": "3c35859f158511ef698b42880e6c6872410b3ba5b1904ba8fa681e591cb02a40"
+    },
+    {
+      "path": "verify_environment.py",
+      "bytes": 1231,
+      "sha256": "f815f9a96ae99cec0648dff6a55787e9edee0be68d4ffad33350045205c1ee07"
+    },
+    {
+      "path": "verify_source.py",
+      "bytes": 416,
+      "sha256": "db32869fd10ecd39d83be250149c79bb7ef93edf36361061d45280d59050b8bf"
+    },
+    {
+      "path": "summarize_smoke.py",
+      "bytes": 1873,
+      "sha256": "8994801f08e869620fae64f7358354c6b243f3a4dfb9ea2cc3c8869685025f45"
+    }
+  ]
+}

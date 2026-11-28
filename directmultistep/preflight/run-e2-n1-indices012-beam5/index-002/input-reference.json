@@ -1,0 +1,8 @@
+{
+  "dataset": "n1",
+  "index": 2,
+  "target": "CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1",
+  "reference_starting_material_not_given": "CCOC(=O)C(C)Br",
+  "reference_route": "{'smiles':'CCCCCCOc1ccc(C(=O)Nc2ccccc2Oc2cccc(OC(C)c3nnn[nH]3)c2)cc1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2N)c1)c1nnn[nH]1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)c1nnn[nH]1','children':[{'smiles':'CC(C#N)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)C(N)=O','children':[{'smiles':'CC(Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1)C(=O)O','children':[{'smiles':'CCOC(=O)C(C)Oc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'CCOC(=O)C(C)Br'},{'smiles':'O=[N+]([O-])c1ccccc1Oc1cccc(O)c1','children':[{'smiles':'COc1cccc(Oc2ccccc2[N+](=O)[O-])c1','children':[{'smiles':'COc1cccc(O)c1'},{'smiles':'O=[N+]([O-])c1ccccc1Cl'}]}]}]}]},{'smiles':'N'}]}]},{'smiles':'[N-]=[N+]=[N-]'}]}]},{'smiles':'CCCCCCOc1ccc(C(=O)Cl)cc1','children':[{'smiles':'CCCCCCOc1ccc(C(=O)O)cc1'},{'smiles':'O=S(Cl)Cl'}]}]}",
+  "reference_steps_not_given": 9
+}

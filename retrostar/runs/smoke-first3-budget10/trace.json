@@ -1,0 +1,26 @@
+[
+  {
+    "index": 0,
+    "target": "C[C@H](c1ccccc1)N1C[C@]2(C(=O)OC(C)(C)C)C=CC[C@@H]2C1=S",
+    "success": false,
+    "reported_calls": 10,
+    "observed_calls": 10,
+    "elapsed_seconds": 6.3956639766693115
+  },
+  {
+    "index": 1,
+    "target": "CCCC[C@@H](C(=O)N1CCC[C@H]1C(=O)O)[C@@H](F)C(=O)OC",
+    "success": false,
+    "reported_calls": 10,
+    "observed_calls": 10,
+    "elapsed_seconds": 3.793020486831665
+  },
+  {
+    "index": 2,
+    "target": "CC(C)c1ccc(-n2nc(O)c3c(=O)c4ccc(Cl)cc4[nH]c3c2=O)cc1",
+    "success": false,
+    "reported_calls": 10,
+    "observed_calls": 10,
+    "elapsed_seconds": 4.153273105621338
+  }
+]

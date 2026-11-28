@@ -1,0 +1,31 @@
+{
+  "created_date": "2026-11-25",
+  "status": "Primary row transcribed from published table image before local inference result; formal run gated on full protocol compatibility",
+  "source": {
+    "doi": "10.1021/acs.jcim.4c01982",
+    "publication_page": 3906,
+    "local_page_image": "paper/tables3-4.png",
+    "local_pdf": "paper/author-copy.pdf",
+    "verification": "Direct visual reading of Tables 3 and 4; no OCR inferred values"
+  },
+  "model": "Explorer XL",
+  "published_size": "50M",
+  "conditions": {"steps_supplied": false, "starting_material_in_training": false, "starting_material_in_generation": false},
+  "generation_protocol": {"beam_width": 50, "single_sample_smoke_beam": 5, "smoke_is_comparable": false},
+  "reference_rows": [
+    {"table": 3, "dataset": "n1", "denominator": 10000, "top_k_fraction": {"1": 0.32, "2": 0.40, "3": 0.44, "4": 0.45, "5": 0.46, "10": 0.48}},
+    {"table": 4, "dataset": "n5", "denominator": 10000, "top_k_fraction": {"1": 0.31, "2": 0.38, "3": 0.41, "4": 0.42, "5": 0.43, "10": 0.45}}
+  ],
+  "primary_metrics": ["n1 top1", "n1 top10", "n5 top1", "n5 top10"],
+  "secondary_metrics": ["top2", "top3", "top4", "top5", "validity", "stock_filtered_solved"],
+  "working_acceptance": {
+    "relative_error_max": 0.05,
+    "formula": "abs(local_fraction - paper_fraction) / abs(paper_fraction)",
+    "requires_identical_data_model_input_decode_postprocess_metric": true,
+    "report_absolute_percentage_point_difference": true,
+    "paper_rounding": "Published fractions have two decimal digits; report rounding uncertainty separately, do not silently widen tolerance",
+    "zero_reference": "No zero primary references in this row; other zero metrics require separate advance absolute tolerance"
+  },
+  "still_required": ["published checkpoint mapping", "PaRoutes v2 exact full datasets and stock hashes", "published exact matching and permutation/filter sequence audit", "formal run resource confirmation"],
+  "not_claimed": ["full table transcription", "metric reproduction", "single sample equals paper result", "complete paper reproduction"]
+}

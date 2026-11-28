@@ -1,0 +1,1 @@
+/home/USER/retrostar-reproduction/env-copied/bin/python /mnt/d/LatentState-assets/retrostar-reproduction/checkpoint_plan.py --gpu -1 --seed 1234 --iterations 500 --expansion_topk 50 --result_folder /mnt/d/LatentState-assets/retrostar-reproduction/runs/full-190-checkpoint/retrostar0/results

@@ -1,0 +1,51 @@
+{
+  "state_dict_layer_indices": {
+    "encoder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "decoder": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "state_dict_layer_counts": {
+    "encoder": 6,
+    "decoder": 24
+  },
+  "paper_layers": {
+    "encoder": 8,
+    "decoder": 24
+  },
+  "tag_preset_layers": {
+    "encoder": 6,
+    "decoder": 24
+  },
+  "note": "No preset modification or strict-load bypass; paper architecture equivalence NOT ESTABLISHED"
+}

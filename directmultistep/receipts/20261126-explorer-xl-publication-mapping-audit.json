@@ -1,0 +1,134 @@
+{
+  "checked_date": "2026-11-26",
+  "scope": "仅核查发表Explorer XL架构、版本与现有官方权重对应；不执行模型、不训练、不修改正式方案及source checkout",
+  "status": "BLOCKED_PUBLICATION_CHECKPOINT_EQUIVALENCE_NOT_ESTABLISHED",
+  "conclusion": "列对齐不是误读：发表Table 5明确为8/24；公开预设从引入、固定tag、发表日提交到当前master均为6/24。现有官方权重收据同为6/24。未找到作者将此权重明确对应到发表表格结果的声明或纠错，不能解除发表架构/检查点准入。",
+  "evidence": [
+    {
+      "id": "PAPER_TABLE5",
+      "url": "https://cqdmqd.yale.edu/sites/default/files/2025-05/403-dms-arxiv.pdf",
+      "doi_url": "https://doi.org/10.1021/acs.jcim.4c01982",
+      "local_pdf": "paper/author-copy.pdf",
+      "sha256": "cc28b7661ce1d317eadd8b7adfe34f8c795cfc0ecf93677bf38c9301fc4e8fd1",
+      "location": "PDF第10页，期刊3912页，Table 5；paper/author-copy-extracted/pages/page_0010.txt:96-106",
+      "columns_verbatim": "DMS model variant | encoder layers | decoder layers | hidden dimension | FF multiplier | total experts | active experts training | active experts generation",
+      "row_verbatim": "Explorer XL 8 24 256 3 3 2 2",
+      "visual_check": "已从PDF渲染并直接查看图像；8处于encoder layers列，24处于decoder layers列；相邻Explorer行为6/6、Deep为12/36。不是提取顺序或n_heads=8错位。",
+      "image": "paper/table5-alignment-audit-20261126.png",
+      "image_sha256": "2bb2fae2d58af529c2733b56615d47f8701684541648c6d7a28135dd38a1cb37",
+      "provenance_limit": "作者站点保存的ACS排版发表件，含DOI与卷页；未证明与ACS下载件字节一致，旧ACS直链访问为403。"
+    },
+    {
+      "id": "PAPER_DATES",
+      "url": "https://pubs.acs.org/toc/jcisd8/65/8",
+      "local_text": "paper/author-copy-extracted/pages/page_0001.txt:73-82",
+      "excerpt": "Received: October 25, 2024; Revised: March 19, 2025; Accepted: April 1, 2025; Published: April 8, 2025",
+      "status": "发表件首页日期与ACS目录搜索结果的Web发表日期April 8, 2025相符"
+    },
+    {
+      "id": "SI_SCOPE",
+      "url": "https://pubs.acs.org/doi/suppl/10.1021/acs.jcim.4c01982/suppl_file/ci4c01982_si_002.pdf",
+      "local_pdf": "paper/ci4c01982_si_002.pdf",
+      "sha256": "3ebabd4e65d8bd2420dfe26cf98ee30a348ddbcccf7e3bab3ca4781d28e09527",
+      "locations": ["paper/si-extracted/pages/page_0002.txt:8-14", "paper/si-extracted/pages/page_0007.txt:20-43", "paper/si-extracted/pages/page_0008.txt:1-33"],
+      "excerpt": "Table S6 lists additional model architectures that were tested. The Top-K accuracy for these models is provided in Table S7 and Table S8.",
+      "observed": "S6仅列Van-19 6/6、Van-60 8/8、MoE-1/3 6/6；S4/S5是其他vanilla配置的500题实验；S9等有Explorer-XL分组准确率而无层数、commit或权重hash映射。检索全部13页提取未找到8/24与6/24解释。",
+      "status": "NO_RESOLUTION_FOUND_IN_SI"
+    },
+    {
+      "id": "FIXED_SOURCE_AND_WEIGHT",
+      "source_url": "https://github.com/batistagroup/DirectMultiStep/blob/95608cd266ebe85303a44e44808644a0f9e3380e/src/directmultistep/model/default_configs/explorer_xl_50M.yaml",
+      "tag": "v1.0.0",
+      "commit": "95608cd266ebe85303a44e44808644a0f9e3380e",
+      "commit_utc": "2025-01-21T19:20:20Z",
+      "version_file": "source/pyproject.toml: version = 1.0.0",
+      "readme_excerpt": "The preprint for this work is posted on [arXiv](https://arxiv.org/abs/2405.13983).",
+      "preset": {"encoder_n_layers": 6, "encoder_n_heads": 8, "decoder_n_layers": 24},
+      "weight_url": "https://files.batistalab.com/DirectMultiStep/ckpts/explorer_xl.ckpt",
+      "weight_sha256": "3cd82f892707a29c1f342405f4de668ea0a83e72789f501bc87380468314002a",
+      "weight_bytes": 200679587,
+      "previous_runtime_evidence": "preflight/run-n1-first-beam5/receipt.json:261-312",
+      "previous_receipt_sha256": "b3f689864e38289c06a8b57fc825bab6a5129b05dd0999509ef2238f52c2eaf8",
+      "state_dict_indices": {"encoder": [0,1,2,3,4,5], "decoder_min": 0, "decoder_max": 23, "decoder_count": 24},
+      "strict_load_excerpt": "PASS: upstream model.load_state_dict default strict=True",
+      "status": "EXISTING_MEASURED_6_24_REUSED_NO_MODEL_RUN_THIS_AUDIT"
+    },
+    {
+      "id": "PUBLIC_CONFIG_HISTORY",
+      "url": "https://api.github.com/repos/batistagroup/DirectMultiStep/commits?path=src/directmultistep/model/default_configs/explorer_xl_50M.yaml&per_page=99",
+      "returned_commits": 1,
+      "pagination_link": null,
+      "introduction_commit": "3fb441b046861449c9b1460ccc12cc160f9fcbb4",
+      "date_utc": "2025-01-21T18:04:40Z",
+      "message_verbatim": "Refactoring, packaging, and code for paper figures (#6)\n\n* remove old code\n\n* bringing revised & refactored code from private repo\n\n* relax type constraint on steps arg\n\n* absolute imports in test files",
+      "immutable_config_snapshots": [
+        "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=3fb441b046861449c9b1460ccc12cc160f9fcbb4",
+        "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+        "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/src/directmultistep/model/default_configs/explorer_xl_50M.yaml?ref=ef29b0223c8aeac621ae048b3528bcca7a5947c7"
+      ],
+      "all_snapshot_git_blob_sha": "ead69accef1df303be136b80e21855bc6aabeb39",
+      "all_snapshot_layers": "6/24",
+      "interpretation": "该公开路径从引入到当前master没有层数修正；私有仓库内容与更早路径历史并未据此完全证明。"
+    },
+    {
+      "id": "PUBLICATION_DAY_COMMIT_AND_RELEASES",
+      "history_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/commits?per_page=99",
+      "release_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/releases?per_page=99",
+      "tags_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/tags?per_page=99",
+      "history_count": 40,
+      "release_count": 5,
+      "tag_count": 8,
+      "pagination_link": null,
+      "publication_day_commit": "27371f237cac00ed545983cf291f6b5189ec0a94",
+      "publication_day_commit_utc": "2025-04-08T18:51:04Z",
+      "publication_day_message": "DOCS: update readme with link to publication and web interface (#13)",
+      "publication_day_tags_current": ["v1.1.0", "v1.1", "v1"],
+      "publication_day_download_script_url": "https://api.github.com/repos/batistagroup/DirectMultiStep/contents/download_files.sh?ref=27371f237cac00ed545983cf291f6b5189ec0a94",
+      "download_excerpt": "CKPT_URL=\"https://files.batistalab.com/DirectMultiStep/ckpts\"; [\"Explorer-XL\"]=\"explorer_xl.ckpt|192\"",
+      "releases_published_utc": {"v1.0.0": "2025-01-21T18:10:36Z", "v1.1.0": "2025-04-11T20:01:00Z", "v1.1.1": "2025-04-11T20:12:16Z", "v1.1.2": "2025-04-11T20:25:49Z", "v1.1.3": "2025-09-18T00:37:13Z"},
+      "v1_1_0_release_excerpt": "FEAT: scripts for ChEMBL & USPTO-190 solved rate calculation and FP16 Support @randyshee (#10); DOCS: update readme with link to publication and web interface @anmorgunov (#13)",
+      "current_master": "ef29b0223c8aeac621ae048b3528bcca7a5947c7",
+      "current_master_commit_utc": "2026-02-25T20:36:42Z",
+      "interpretation": "固定tag早于修订、接收及发表；公开发表日提交确实存在且仍为6/24，不能仅靠改用较新tag解除差异。所有release说明未找到架构纠错。下载地址无版本或独立历史校验和，因此当前文件与2025年文件字节同一性仍未证明。release发布时间、tag对象提交时间及版本号更新提交时间分别记录，不混为同一时点。"
+    },
+    {
+      "id": "ISSUE_AUTHOR_COVERAGE",
+      "urls": ["https://api.github.com/repos/batistagroup/DirectMultiStep/issues?state=all&per_page=100", "https://api.github.com/repos/batistagroup/DirectMultiStep/issues/comments?per_page=100", "https://api.github.com/repos/batistagroup/DirectMultiStep/comments?per_page=100"],
+      "counts": {"issues_and_prs": 23, "issue_and_pr_comments": 16, "commit_comments": 0},
+      "pagination_link": null,
+      "review_result": "已查看全部标题、检索正文与评论的encoder/explorer/Table 5等词并查看非机器人评论；未见Explorer XL 8/24差异的作者解释。",
+      "related_author_url": "https://github.com/batistagroup/DirectMultiStep/issues/17#issuecomment-3028695947",
+      "related_author_login": "anmorgunov",
+      "related_author_date": "2025-07-02T17:33:33Z",
+      "related_excerpt": "we used epoch 20 for flex 20M ... please note that in the table we use top-k calculated after enforcing stock",
+      "relevance_limit": "该公开说明针对Flex训练与后处理，不是Explorer XL层数、检查点或8/24纠错证据，不能外推等价。",
+      "current_readme_excerpt": "This work has been published in J. Chem. Inf. Model",
+      "readme_limit": "当前README包含发表DOI，但未提供Table 5行到权重hash的专门声明。"
+    }
+  ],
+  "raw_receipts": ["receipts/20261126-architecture-github-raw.json", "receipts/20261126-architecture-github-history.json", "receipts/20261126-architecture-publication-commit.json"],
+  "limitations_and_failed_attempts": [
+    "本地source为shallow仓库，git log单独只有固定提交；未据此声称公开历史只有一条。另用GitHub API取得40条默认分支历史及该路径完整返回。",
+    "初次部分GitHub API请求403 rate limit exceeded，独立分页大小查询成功后已保存完整JSON响应及headers；失败记录原样保留。发表日commit详情及README固定ref请求仍403，但发表日配置与下载脚本成功，日期和message可由成功的40条commit列表独立核查。",
+    "尝试独立bare clone以只读核查历史，网络Connection reset失败；未修改source、未重试同一命令，后改用成功的官方API记录。",
+    "raw.githubusercontent.com当前配置抓取返回空，后用成功的GitHub contents API替代。",
+    "API返回无Link分页续页标记；结论只覆盖当前可公开访问的默认分支、release和issue/comment集合，不涵盖私有历史、未公开作者沟通或无法访问材料。",
+    "不以50M参数名称、文件大小接近、严格加载成功或网页引用发表DOI证明发表架构等价；不猜测表格笔误、改版或训练差异原因。"
+  ],
+  "minimal_author_question_not_sent": {
+    "text": "JCIM DOI 10.1021/acs.jcim.4c01982 Table 5（3912页）将Explorer XL列为encoder=8、decoder=24，但v1.0.0、2025-04-08提交27371f2及当前master的explorer_xl_50M.yaml均为6/24；官方explorer_xl.ckpt（200679587 bytes，SHA-256 3cd82f892707a29c1f342405f4de668ea0a83e72789f501bc87380468314002a）也有6/24层。请确认发表Explorer XL结果实际使用8/24还是6/24，并提供对应源码commit、完整模型配置及检查点URL/SHA-256（含选择epoch）。如Table 5的8为错误，请明确确认该权重是否正是发表Tables 2–4中Explorer XL结果所用检查点；否则请给出正确8/24权重。",
+    "sent": false
+  },
+  "release_conditions": [
+    "作者可审计声明明确纠正Table 5并将当前6/24检查点hash、配置、commit与发表Explorer XL结果对应；或提供正确8/24发表检查点及配置、commit、hash映射。",
+    "收到新权重时仍需独立核对tensor层数及严格加载；若获纠错声明，仅解除被明确覆盖的架构/检查点缺口，不自动解除其他协议缺口。"
+  ],
+  "preservation": {
+    "source_head_before_and_after": "95608cd266ebe85303a44e44808644a0f9e3380e",
+    "windows_git_status_before_and_after": "clean",
+    "formal_plan_unchanged_sha256": "eccd5fc90446838ef4f60badb9793642263fb1f4fbec7ea0f523d41d0c0d60c7",
+    "models_run": 0,
+    "training_runs": 0,
+    "new_weights_or_large_datasets_downloaded": 0
+  }
+}

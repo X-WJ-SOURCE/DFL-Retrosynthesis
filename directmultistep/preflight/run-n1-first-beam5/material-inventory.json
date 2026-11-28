@@ -1,0 +1,57 @@
+[
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1+n5_dataset_nperms=1_nsms=1.pkl",
+    "bytes": 8543572,
+    "sha256": "91d9671af97d588ccda106699719052d50f926515b8a44786cfb8f8e8cc80e47"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_dataset_nperms=1_nsms=1.pkl",
+    "bytes": 3951083,
+    "sha256": "369cc37d215b8b7c5361cb1af1aabe95352bf0b8fda5907f9c9a49b9ab8b1a8d"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_shuffled_seed42_n500.pkl",
+    "bytes": 197999,
+    "sha256": "6cc1e85a8dfaf666da474af55fc77bdb24ecb56abc39113311e63264f77f33ce"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n1_shuffled_seed42_n500_subset50_seed1337.pkl",
+    "bytes": 19335,
+    "sha256": "01146d72e80b93cb29f6538abbd47858b1a435bfb374e4a9e3fb417db2f9727f"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_dataset_nperms=1_nsms=1.pkl",
+    "bytes": 4592499,
+    "sha256": "95d6cd89af2abb34fb23ac2641617a9d91b17bc67b6206a1fcfbf23f2d5d03c7"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_shuffled_seed42_n500.pkl",
+    "bytes": 229138,
+    "sha256": "df5b1d9f6651069e25c07cc065b9fc8c3120fabf61d7f1c0974ae6572b5ef0f6"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/n5_shuffled_seed42_n500_subset50_seed42.pkl",
+    "bytes": 24211,
+    "sha256": "7fec897f7d28e2215ea6f4e48e4dc710ae1310eb53d18ba07255dfd13ea5fd3b"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/preflight/official-data/unique_dataset_nperms=3_nsms=all_noboth.pkl",
+    "bytes": 167315565,
+    "sha256": "bcf4f72e3065368b48e479338c16695725b22c3f366c8a30f28bbb47dbf50694"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/configs/dms_dictionary.yaml",
+    "bytes": 1162,
+    "sha256": "96cc831cc4b9055ad7df0148d00a1685ed6d53773341cd3e8536fe1cca7206aa"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/model_config.yaml",
+    "bytes": 541,
+    "sha256": "fdb6a4d0521b0ddf15904e1c9ff205334fec1c344903d90c1d39ccff2a8dc08a"
+  },
+  {
+    "path": "/mnt/d/LatentState-assets/directmultistep-reproduction/source/data/configs/logbook/van_sm_6x3_6x3_256_noboth_seed=42/training_config.yaml",
+    "bytes": 663,
+    "sha256": "8569b614ab47cf3345dfc2cbd3f411b2afcdc10b517cf8e75068fde7f1264f0d"
+  }
+]
