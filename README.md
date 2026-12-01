@@ -1,39 +1,47 @@
-# DF-CGES
+# Decision-Focused Learning for Computational Retrosynthesis
 
-**DF-CGES (Decision-Focused Claim-Gated Evidence Search)** is a verifier-constrained, budget-aware framework for selecting heterogeneous evidence according to expected downstream decision value, while compiling only claims permitted by the current evidence state.
+The current research direction is **purely computational decision-focused learning (DFL) for retrosynthesis**. DirectMultiStep (DMS) and Retro* are supporting reproduction and evaluation tracks, not evidence that the DFL method already outperforms other approaches. The repository name retains the historical DF-CGES project identity.
 
-## Public manuscript
+## Main track: DFL stage1
 
-- **HTML manuscript source:** [Open on GitHub](https://github.com/X-WJ-SOURCE/DF_CGES/blob/main/index.html)
-- **Rendered HTML preview:** [Open rendered manuscript](https://htmlpreview.github.io/?https://raw.githubusercontent.com/X-WJ-SOURCE/DF_CGES/main/index.html)
-- **PDF manuscript (older export; not updated with Table 1 provenance or validity warnings):** [Download the PDF](https://github.com/X-WJ-SOURCE/DF_CGES/raw/refs/heads/main/DF_CGES_initial_manuscript.pdf). Use the [latest Markdown](./DF_CGES_initial_manuscript.md#71-testbed-a-confirmatory-results) or HTML for the current source notes.
-- **Editable source:** [Markdown source](./DF_CGES_initial_manuscript.md)
-- **Artifact manifest:** [SHA-256 manifest](./DF_CGES_artifact_manifest.json)
+Existing materials:
 
-GitHub Pages URL (requires enabling GitHub Pages for this repository):
+- [Stage1 implementation](./dfl/dfl_stage1/): budget accounting, feedback, policy, search, value model, and bounded runner.
+- [Target split and approval contract](./dfl/target_split_proposal.json) and [approved stage1 ledger](./dfl/approved-stage1-ledger.jsonl).
+- Supervised checkpoints: [diagnostic seed124](./dfl/diag128-supervised-seed124.pt) and [multi-budget seed124](./dfl/multibudget124-supervised.pt).
+- Validation scripts: [diagnostic](./dfl/diagnostic_validation.py) and [multi-budget](./dfl/multibudget_validation.py); recorded [diagnostic ledger](./dfl/diag128-validation-ledger.jsonl) and [multi-budget ledger](./dfl/multibudget124-validation-ledger.jsonl).
+- [Stage1 tests](./dfl/tests/) and [AiZynthFinder configuration](./dfl/dependencies/aizynthfinder_config_mcts_n1.yml).
 
-> https://x-wj-source.github.io/DF_CGES/
+**Evidence boundary:** stage1 implementation, saved models, and validation records exist. They do not establish that DFL is superior to supervised learning or reinforcement learning (RL). The saved checkpoints above are supervised baselines, not proof of a completed decision-focused training result. Scripts reference separately managed local dependencies and assets; this repository is not a self-contained training bundle.
 
-The repository and rendered HTML preview above are already publicly accessible. The Pages workflow is included, but the first deployment cannot enable Pages automatically without a repository administration token.
+## Supporting track: DirectMultiStep (DMS)
 
-## Table 1 numerical provenance
+- [Upstream source documentation](./directmultistep/source/README.md) and [local tools](./directmultistep/tools/).
+- [Flash engineering completion summary](./directmultistep/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/completion-summary.json) and [saved candidate scores](./directmultistep/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/scores.json).
+- [Offline replay audit](./directmultistep/receipts/20261128-flash-offline-replay-audit.json).
 
-- [35/35 cell-level mappings](./DF_CGES_table1_provenance.json) link policy/metric keys and JSON Pointers to full-precision and five-decimal display values.
-- [Complete historical 240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json), [generation script](./scripts/run_testbed_a_phase_grid.py), [simulator](./src/df_cges/simulator.py), [protocol](./.scifn/protocols/EXP-001-df-cges-g1-simulator.yaml), and [historical receipt](./.scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml) are included for inspection. The simulator uses only Python's standard library.
-- This supplement checks existing artifacts; it does **not** independently rerun the experiment. The policy and oracle share the exact action-value function, so 100% first-action agreement is not independent validation. The first metric (0.00799 for budget-aware DVoE) is estimated excess total loss relative to optimal expected total loss, not absolute loss or tool cost. Historical greedy baselines stop on an unaffordable selected action instead of first filtering affordable actions; corrected comparisons are required. These synthetic factor scans and observation-noise replications are not chemical wet-lab experiments.
+**Evidence boundary:** the Flash run is one n1 sample (index 0), beam=5, CPU, conditioned on the true reference step count. Engineering inference passed, but the formal numerical gate remains `BLOCKED`; exact and permutation reference matching are both 0/1 through top-5. A stock-surviving candidate is not a reference success. Offline replay checks saved outputs without training or new generation; it does not establish publication-equivalent reproduction or checkpoint-to-publication identity.
 
-## Current research status
+## Supporting track: Retro*
 
-```text
-G1 = CONDITIONAL_NO_GO
+- [Upstream source documentation](./retrostar/source/README.md), [test protocol](./retrostar/receipts/test-protocol.json), and [evaluation code](./retrostar/evaluate_full.py).
+- [190-target checkpoint summary](./retrostar/runs/full-190-checkpoint/summary.json), [Retro* evaluation](./retrostar/runs/full-190-checkpoint/retrostar/evaluation.json), and [Retro* zero-value evaluation](./retrostar/runs/full-190-checkpoint/retrostar0/evaluation.json).
 
-Testbed A: bounded confirmatory simulator evidence completed.
-Testbed B: reproducible route-handoff infrastructure and calibration assets available;
-target-bearing matched policy comparison remains pending.
-```
+**Evidence boundary:** these are computational reproduction records for 190 targets, not a DFL comparison or wet-lab validation. The summary distinguishes reported successes from route-valid successes (Retro*: 163/163; zero-value variant: 151 reported, 150 route-valid), records route-integrity anomalies, and leaves better-route counts unavailable because expert reaction probabilities are missing. It is not an exact reproduction of every paper metric.
 
-The manuscript does **not** claim universal superiority, chemical synthesis success, wet-lab validity, or submission readiness. `NOT_FOUND` is not treated as negative evidence, and the hard verifier/claim compiler remains the authority for reportable claim level.
+## Historical archive: DF-CGES / 240-cell simulator
 
-## Scope of this repository
+The old manuscript and simulator results are retained for provenance, **not the current research headline or evidence for the DFL main track**.
 
-This public repository contains the initial manuscript and a release manifest. The full internal research workspace, raw source snapshots, private audit paths, and non-redistributable assets are not included automatically. See `PUBLIC_RELEASE_README.md` before redistributing or extending the bundle.
+- Historical manuscript: [Markdown](./DF_CGES_initial_manuscript.md), [HTML](./DF_CGES_initial_manuscript.html), and [PDF](./DF_CGES_initial_manuscript.pdf). The PDF is an older export without the later Table 1 provenance and validity warnings; use Markdown/HTML for those notes.
+- [Artifact SHA-256 manifest](./DF_CGES_artifact_manifest.json), [35/35 Table 1 cell mappings](./DF_CGES_table1_provenance.json), and [original 240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json).
+- [Generation script](./scripts/run_testbed_a_phase_grid.py), [simulator](./src/df_cges/simulator.py), [protocol](./.scifn/protocols/EXP-001-df-cges-g1-simulator.yaml), and [historical receipt](./.scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml).
+
+Historical validity warnings remain applicable: policy and oracle share the same action-value computation, so 100% first-action agreement is not independent validation. The first Table 1 metric is estimated excess total loss, not absolute loss or tool cost. Greedy baselines stop on an unaffordable selected action rather than first filtering affordable actions; corrected comparisons are needed. The 240 cells and observation-noise replications are synthetic, not chemical wet-lab experiments. The historical gate remains `G1 = CONDITIONAL_NO_GO`; target-bearing Testbed B matched policy comparisons remain pending.
+
+## Navigation and release boundaries
+
+- [Plain HTML navigation](./index.html)
+- [Public release scope and redistribution constraints](./PUBLIC_RELEASE_README.md)
+
+No claim is made about wet-lab synthesis, yield, chemical safety, universal superiority, or submission readiness. This navigation update does not run or authorize training, inference, experiments, or downloads. Source snapshots, datasets, stocks, model weights, and derived assets retain their own licensing and redistribution constraints.

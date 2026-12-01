@@ -1,22 +1,34 @@
-# DF-CGES initial manuscript — public-release bundle
+# Public release scope — computational DFL and retrosynthesis
 
-This bundle is an **initial manuscript**, not a submission-ready or G1-approved paper.
-The current project state is `G1 = CONDITIONAL_NO_GO`; Testbed B target-bearing matched policy runs are pending.
+The public entry points now prioritize **purely computational decision-focused learning (DFL) for retrosynthesis**, with DirectMultiStep (DMS) and Retro* as supporting reproduction tracks. The historical DF-CGES manuscript and 240-cell simulator remain an audit archive, not the current headline or a completed DFL result.
 
-## Files
+## Entry points and included materials
 
-- `DF_CGES_initial_manuscript.html` — browser-readable static manuscript.
-- `DF_CGES_initial_manuscript.pdf` — typeset PDF draft.
-- `DF_CGES_initial_manuscript.md` — editable source.
-- `DF_CGES_artifact_manifest.json` — SHA-256 manifest for the draft and load-bearing artifacts.
+- [README](./README.md) — research direction, artifact navigation, and evidence boundaries.
+- [HTML homepage](./index.html) — static, text-only navigation; not the manuscript body.
+- [DFL stage1 implementation](./dfl/dfl_stage1/), [supervised diagnostic checkpoint](./dfl/diag128-supervised-seed124.pt), [supervised multi-budget checkpoint](./dfl/multibudget124-supervised.pt), [diagnostic validation ledger](./dfl/diag128-validation-ledger.jsonl), and [multi-budget validation ledger](./dfl/multibudget124-validation-ledger.jsonl).
+- [DMS source documentation](./directmultistep/source/README.md), [single-sample Flash engineering summary](./directmultistep/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/completion-summary.json), and [offline replay audit](./directmultistep/receipts/20261128-flash-offline-replay-audit.json).
+- [Retro* source documentation](./retrostar/source/README.md) and [190-target evaluation summary](./retrostar/runs/full-190-checkpoint/summary.json).
 
-## Publishing
+DFL implementation, models, and validation exist, but there is no evidence here establishing superiority over supervised learning or RL. DMS Flash evidence is a single sample, beam=5, CPU engineering check; the formal numerical gate is `BLOCKED`, not a publication-equivalent evaluation. Retro* records cover 190 computational targets with documented metric and route-integrity limitations; they are not a DFL comparison or wet-lab validation.
 
-The HTML file can be published as a static page through GitHub Pages, Zenodo, OSF, or an institutional repository. Before public release, review:
+## Historical archive
 
-1. source-data licensing and redistribution constraints;
-2. whether local absolute paths should be replaced with repository-relative paths;
-3. the working bibliography and venue metadata;
-4. the explicit non-claims and `G1 = CONDITIONAL_NO_GO` status.
+- [Markdown manuscript](./DF_CGES_initial_manuscript.md) and [static HTML manuscript](./DF_CGES_initial_manuscript.html) retain the historical paper body.
+- [PDF manuscript](./DF_CGES_initial_manuscript.pdf) is an older export without the later Table 1 provenance and validity warnings; consult Markdown/HTML for those notes.
+- [Historical artifact manifest](./DF_CGES_artifact_manifest.json), [35/35 cell-level provenance](./DF_CGES_table1_provenance.json), and [240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json) support inspection of the old results.
 
-No public URL is embedded in this bundle because the project currently has no configured Git remote or authorized external publication target.
+The manifest describes historical artifacts, not a new integrity manifest for these revised entry points. The old gate remains `G1 = CONDITIONAL_NO_GO`, and Testbed B target-bearing matched policy comparisons remain pending. Shared policy/oracle implementation makes 100% agreement a consistency check rather than independent validation. Greedy affordability handling requires corrected comparisons. None of these synthetic results is chemical wet-lab evidence.
+
+## Licensing and redistribution constraints
+
+Public visibility is **not** a blanket grant to redistribute every dependency or asset. The full internal research workspace, separately managed datasets, source snapshots, stocks, model weights, private audit paths, and non-redistributable assets are not automatically included or authorized for redistribution. Referenced absolute paths are provenance, not portable download locations or promises that those assets are bundled.
+
+Before publishing, mirroring, or extending this bundle:
+
+1. Review source-data licensing and redistribution rights for datasets, stocks, patent/source material, model weights, and derived assets separately.
+2. Retain upstream notices and review the [DMS license](./directmultistep/source/LICENSE), [Retro* license](./retrostar/source/LICENSE), and [vendored rdchiral license](./retrostar/source/retro_star/packages/rdchiral/LICENSE). Inclusion does not replace their terms or grant rights to external assets.
+3. Review local absolute paths and private audit references; replace paths only where appropriate in a separately authorized release, not by altering historical evidence silently.
+4. Recheck bibliography, venue metadata, evidence limitations, and explicit non-claims before submission or wider distribution.
+
+The homepage is a static navigation page and can be hosted as such; hosting does not resolve licensing, establish scientific validity, or imply submission readiness. No universal superiority, chemical synthesis success, yield, or safety claim is authorized. Updating or reading these entry points does not run or authorize training, inference, downloads, or new experiments.
