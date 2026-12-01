@@ -1,0 +1,374 @@
+{
+  "description": "论文表1的35个历史模拟结果逐项来源；只核对产物，不证明历史执行过程或实验有效性。",
+  "source_result": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json",
+  "design": {
+    "mode": "full",
+    "seed": 20260905,
+    "replications_per_cell": 8,
+    "policies": [
+      "BUDGET_AWARE_DVOE",
+      "ONE_STEP_DVOE",
+      "INFORMATION_GREEDY",
+      "FIXED_CHECKLIST",
+      "FIXED_ALL_TOOLS"
+    ],
+    "same_action_universe": true,
+    "same_observation_draws_across_policies": true,
+    "noise_is_typed": true,
+    "run_kind": "confirmatory",
+    "loss_profile": "balanced"
+  },
+  "cell_count": 240,
+  "verified_table_values": 35,
+  "experiment_rerun": false,
+  "validity_warnings": [
+    "方法与oracle共用精确动作价值函数，100%首步一致不是独立验证。",
+    "首列为相对最优期望总损失的超额损失估计，不是绝对损失或工具成本。",
+    "greedy基线超预算即停问题尚未修复重跑，历史优势不可视作公平比较。",
+    "240格为合成模型因子扫描，8次重复主要改变观测噪声，不是化学湿实验。"
+  ],
+  "artifacts": [
+    {
+      "path": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json",
+      "bytes": 1158754,
+      "sha256": "e61109412217bb01ed099abb8bf61dfff86ee0064f601183f47cf2626a1bbe7c"
+    },
+    {
+      "path": "scripts/run_testbed_a_phase_grid.py",
+      "bytes": 16819,
+      "sha256": "d9e523104290c65ab1e8c51ecbcac59fc01a150bd6fdba87921bce22211ae7f0"
+    },
+    {
+      "path": "src/df_cges/simulator.py",
+      "bytes": 29090,
+      "sha256": "e30cf09235bc8ed0e4843d35a68b2f99d2c831cbf86db2d2e84972dc663d8d57"
+    },
+    {
+      "path": ".scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml",
+      "bytes": 9128,
+      "sha256": "6b93f2865afd029c960b0b5e51d53ddd8595104fb0050359b1ba1ff7a123007d"
+    },
+    {
+      "path": ".scifn/protocols/EXP-001-df-cges-g1-simulator.yaml",
+      "bytes": 12049,
+      "sha256": "96a78e8f3169ebb46710c512fadda33b5da7d71e60896a637ccf40586a7edd3e"
+    }
+  ],
+  "entries": [
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Decision regret + tool cost",
+      "metric_key": "mean_decision_regret_plus_tool_cost",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_decision_regret_plus_tool_cost",
+      "full_precision_value": 0.007993229863281277,
+      "table_display_value": "0.00799"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Total loss",
+      "metric_key": "mean_total_loss",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_total_loss",
+      "full_precision_value": 3.9929402669270835,
+      "table_display_value": "3.99294"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Tool cost",
+      "metric_key": "mean_tool_cost",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_tool_cost",
+      "full_precision_value": 0.7230021158854166,
+      "table_display_value": "0.72300"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Unsupported advancement",
+      "metric_key": "mean_unsupported_advancement_rate",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_unsupported_advancement_rate",
+      "full_precision_value": 0.0,
+      "table_display_value": "0.00000"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Abstention",
+      "metric_key": "mean_abstention_rate",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_abstention_rate",
+      "full_precision_value": 0.6539876302083333,
+      "table_display_value": "0.65399"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Certificate completeness",
+      "metric_key": "mean_certificate_completeness",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_certificate_completeness",
+      "full_precision_value": 0.20133056640625,
+      "table_display_value": "0.20133"
+    },
+    {
+      "policy_label": "Budget-aware DVoE",
+      "policy_key": "BUDGET_AWARE_DVOE",
+      "column_label": "Agreement with exhaustive first action",
+      "metric_key": "mean_first_action_agreement_with_exhaustive",
+      "json_pointer": "/summary/BUDGET_AWARE_DVOE/mean_first_action_agreement_with_exhaustive",
+      "full_precision_value": 1,
+      "table_display_value": "1.00000"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Decision regret + tool cost",
+      "metric_key": "mean_decision_regret_plus_tool_cost",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_decision_regret_plus_tool_cost",
+      "full_precision_value": 0.14319423897786462,
+      "table_display_value": "0.14319"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Total loss",
+      "metric_key": "mean_total_loss",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_total_loss",
+      "full_precision_value": 4.128141276041666,
+      "table_display_value": "4.12814"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Tool cost",
+      "metric_key": "mean_tool_cost",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_tool_cost",
+      "full_precision_value": 0.5889973958333333,
+      "table_display_value": "0.58900"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Unsupported advancement",
+      "metric_key": "mean_unsupported_advancement_rate",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_unsupported_advancement_rate",
+      "full_precision_value": 0.0,
+      "table_display_value": "0.00000"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Abstention",
+      "metric_key": "mean_abstention_rate",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_abstention_rate",
+      "full_precision_value": 0.7078287760416667,
+      "table_display_value": "0.70783"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Certificate completeness",
+      "metric_key": "mean_certificate_completeness",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_certificate_completeness",
+      "full_precision_value": 0.13523763020833332,
+      "table_display_value": "0.13524"
+    },
+    {
+      "policy_label": "One-step DVoE",
+      "policy_key": "ONE_STEP_DVOE",
+      "column_label": "Agreement with exhaustive first action",
+      "metric_key": "mean_first_action_agreement_with_exhaustive",
+      "json_pointer": "/summary/ONE_STEP_DVOE/mean_first_action_agreement_with_exhaustive",
+      "full_precision_value": 0.8166666666666667,
+      "table_display_value": "0.81667"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Decision regret + tool cost",
+      "metric_key": "mean_decision_regret_plus_tool_cost",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_decision_regret_plus_tool_cost",
+      "full_precision_value": 0.7080379889778646,
+      "table_display_value": "0.70804"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Total loss",
+      "metric_key": "mean_total_loss",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_total_loss",
+      "full_precision_value": 4.692985026041667,
+      "table_display_value": "4.69299"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Tool cost",
+      "metric_key": "mean_tool_cost",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_tool_cost",
+      "full_precision_value": 1.1545735677083333,
+      "table_display_value": "1.15457"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Unsupported advancement",
+      "metric_key": "mean_unsupported_advancement_rate",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_unsupported_advancement_rate",
+      "full_precision_value": 0.0,
+      "table_display_value": "0.00000"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Abstention",
+      "metric_key": "mean_abstention_rate",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_abstention_rate",
+      "full_precision_value": 0.7076822916666666,
+      "table_display_value": "0.70768"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Certificate completeness",
+      "metric_key": "mean_certificate_completeness",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_certificate_completeness",
+      "full_precision_value": 0.18240559895833333,
+      "table_display_value": "0.18241"
+    },
+    {
+      "policy_label": "Information-greedy",
+      "policy_key": "INFORMATION_GREEDY",
+      "column_label": "Agreement with exhaustive first action",
+      "metric_key": "mean_first_action_agreement_with_exhaustive",
+      "json_pointer": "/summary/INFORMATION_GREEDY/mean_first_action_agreement_with_exhaustive",
+      "full_precision_value": 0.3541666666666667,
+      "table_display_value": "0.35417"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Decision regret + tool cost",
+      "metric_key": "mean_decision_regret_plus_tool_cost",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_decision_regret_plus_tool_cost",
+      "full_precision_value": 0.8162899421028647,
+      "table_display_value": "0.81629"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Total loss",
+      "metric_key": "mean_total_loss",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_total_loss",
+      "full_precision_value": 4.801236979166666,
+      "table_display_value": "4.80124"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Tool cost",
+      "metric_key": "mean_tool_cost",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_tool_cost",
+      "full_precision_value": 1.5059895833333334,
+      "table_display_value": "1.50599"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Unsupported advancement",
+      "metric_key": "mean_unsupported_advancement_rate",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_unsupported_advancement_rate",
+      "full_precision_value": 0.0,
+      "table_display_value": "0.00000"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Abstention",
+      "metric_key": "mean_abstention_rate",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_abstention_rate",
+      "full_precision_value": 0.6590494791666667,
+      "table_display_value": "0.65905"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Certificate completeness",
+      "metric_key": "mean_certificate_completeness",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_certificate_completeness",
+      "full_precision_value": 0.4377237955729167,
+      "table_display_value": "0.43772"
+    },
+    {
+      "policy_label": "Fixed checklist",
+      "policy_key": "FIXED_CHECKLIST",
+      "column_label": "Agreement with exhaustive first action",
+      "metric_key": "mean_first_action_agreement_with_exhaustive",
+      "json_pointer": "/summary/FIXED_CHECKLIST/mean_first_action_agreement_with_exhaustive",
+      "full_precision_value": 0.49583333333333335,
+      "table_display_value": "0.49583"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Decision regret + tool cost",
+      "metric_key": "mean_decision_regret_plus_tool_cost",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_decision_regret_plus_tool_cost",
+      "full_precision_value": 0.8353003587695312,
+      "table_display_value": "0.83530"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Total loss",
+      "metric_key": "mean_total_loss",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_total_loss",
+      "full_precision_value": 4.820247395833333,
+      "table_display_value": "4.82025"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Tool cost",
+      "metric_key": "mean_tool_cost",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_tool_cost",
+      "full_precision_value": 1.525,
+      "table_display_value": "1.52500"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Unsupported advancement",
+      "metric_key": "mean_unsupported_advancement_rate",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_unsupported_advancement_rate",
+      "full_precision_value": 0.0,
+      "table_display_value": "0.00000"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Abstention",
+      "metric_key": "mean_abstention_rate",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_abstention_rate",
+      "full_precision_value": 0.6590494791666667,
+      "table_display_value": "0.65905"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Certificate completeness",
+      "metric_key": "mean_certificate_completeness",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_certificate_completeness",
+      "full_precision_value": 0.4377237955729167,
+      "table_display_value": "0.43772"
+    },
+    {
+      "policy_label": "Fixed all-tools",
+      "policy_key": "FIXED_ALL_TOOLS",
+      "column_label": "Agreement with exhaustive first action",
+      "metric_key": "mean_first_action_agreement_with_exhaustive",
+      "json_pointer": "/summary/FIXED_ALL_TOOLS/mean_first_action_agreement_with_exhaustive",
+      "full_precision_value": 0.49583333333333335,
+      "table_display_value": "0.49583"
+    }
+  ]
+}

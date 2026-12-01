@@ -35,6 +35,53 @@
     ".scifn/receipts/REC-022-df-cges-testbed-b-b8-p1-reaction-procedure-recovery-us5614548-365018.yaml": {
       "bytes": 2175,
       "sha256": "b55e4cf9cb9b9ae1e0401b99c322d34fdcb4b03a5f061e0479a81b39cc603bb8"
+    },
+    "scripts/run_testbed_a_phase_grid.py": {
+      "bytes": 16819,
+      "sha256": "d9e523104290c65ab1e8c51ecbcac59fc01a150bd6fdba87921bce22211ae7f0"
+    },
+    "src/df_cges/simulator.py": {
+      "bytes": 29090,
+      "sha256": "e30cf09235bc8ed0e4843d35a68b2f99d2c831cbf86db2d2e84972dc663d8d57"
+    },
+    ".scifn/protocols/EXP-001-df-cges-g1-simulator.yaml": {
+      "bytes": 12049,
+      "sha256": "96a78e8f3169ebb46710c512fadda33b5da7d71e60896a637ccf40586a7edd3e"
+    },
+    ".scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml": {
+      "bytes": 9128,
+      "sha256": "6b93f2865afd029c960b0b5e51d53ddd8595104fb0050359b1ba1ff7a123007d"
+    },
+    "DF_CGES_table1_provenance.json": {
+      "bytes": 14573,
+      "sha256": "0c1497e60be27fbe0e90291d3d7e772974d76c24d291f75814e4c46ec2b57998"
+    },
+    "DF_CGES_initial_manuscript.md": {
+      "bytes": 35515,
+      "sha256": "2d78fcd990f1c1548bfd330b4c5046c56b451607119705216fe519bf686871ea"
+    },
+    "DF_CGES_initial_manuscript.html": {
+      "bytes": 51789,
+      "sha256": "839ad1b39ee867efced874e164efbc26432a2461d968496ae67325d172680b6c"
+    },
+    "index.html": {
+      "bytes": 51789,
+      "sha256": "839ad1b39ee867efced874e164efbc26432a2461d968496ae67325d172680b6c"
+    },
+    "README.md": {
+      "bytes": 3515,
+      "sha256": "366c0ca004e98115007309b93457068d6476218e6c643a973bbe54be7df50ba0"
+    },
+    "DF_CGES_initial_manuscript.pdf": {
+      "bytes": 104760,
+      "sha256": "41c905f02b796d0d79ca18e6f21419bf8ac872a7e30693dd50624a9d3327fecd"
     }
+  },
+  "provenance_supplement": {
+    "date": "2026-12-01",
+    "experiment_rerun": false,
+    "table_values_verified": 35,
+    "pdf_status": "Older export; unchanged and missing the provenance supplement. Use the current root Markdown or HTML.",
+    "historical_records": "Existing file records are retained, including original paper/ paths from the internal release layout. Added root paths describe the current public manuscript layout."
   }
 }

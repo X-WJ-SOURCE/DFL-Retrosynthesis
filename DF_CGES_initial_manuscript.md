@@ -235,7 +235,13 @@ Table 1 reports the balanced-profile confirmatory run over 240 cells and eight r
 | Fixed checklist | 0.81629 | 4.80124 | 1.50599 | 0.00000 | 0.65905 | 0.43772 | 0.49583 |
 | Fixed all-tools | 0.83530 | 4.82025 | 1.52500 | 0.00000 | 0.65905 | 0.43772 | 0.49583 |
 
-Within the locked simulator, budget-aware DVoE had the lowest mean decision-regret-plus-cost and the lowest mean total loss among the compared policies. It also matched the exhaustive first action in every cell. The one-step DVoE policy was weaker than the budget-aware policy but remained closer to the exhaustive choice than information-greedy and fixed policies.
+**表1数据来源（35/35项）：** 数值取自[完整模拟结果 JSON](results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json) 的 `summary.<policy>.<metric>`，保留五位小数；[逐项来源清单](DF_CGES_table1_provenance.json)记录每个表格单元的策略键、指标键、JSON Pointer、完整精度值及显示值，并记录原始结果、生成脚本与历史收据的 SHA-256。生成逻辑见[网格实验脚本](scripts/run_testbed_a_phase_grid.py)，历史执行声明与核查记录见[REC-004 收据](.scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml)，协议见[EXP-001](.scifn/protocols/EXP-001-df-cges-g1-simulator.yaml)。这是人工合成决策模拟，不是化学湿实验、实际合成成功率或引用自外部论文的实验结果；本次补充来源没有重新运行实验。
+
+**有效性警告：** 以下为既有实现的历史结果，保留原值用于审计，不应解读为已完成独立验证。Budget-aware DVoE 与 exhaustive oracle 共用 `budgeted_action_values`，因此首步100%一致主要是共享实现的一致性检查（包括双方均停止），不是独立最优性证据。首列实际为“平均总损失减去最优期望总损失”，不是绝对损失或工具成本；精确已知模型策略的期望差接近零是设定结果，0.00799还含有限观测噪声重复的估计残差。另已发现greedy基线先选择动作、超预算即停止而非先过滤可负担动作的问题，旧策略差距不能直接作为公平比较结论；240格是固定模型的因子扫描，8次重复主要改变观测噪声，不是独立化学实例。源码定义见[价值函数与oracle别名](src/df_cges/simulator.py#L576-L657)、[greedy预算判断](src/df_cges/simulator.py#L788-L809)及[指标计算](scripts/run_testbed_a_phase_grid.py#L248-L305)。
+
+**版本提示：** [PDF](DF_CGES_initial_manuscript.pdf)为旧导出，未纳入本次来源与局限补充；请以[最新 Markdown](DF_CGES_initial_manuscript.md)及 HTML 为准。
+
+Within this historical simulator implementation, budget-aware DVoE had the lowest reported mean excess total loss and mean total loss. These descriptive values do not establish independently verified superiority: the oracle shares its exact value computation, and the greedy affordability issue requires corrected comparisons before effect sizes can be interpreted.
 
 The safety metric must be read separately. All evaluated policies had zero unsupported advancement in this hard-gated simulator, and the claim-soundness violation count was zero. This is consistent with the hard-verifier invariant under the simulator contract; it does not show that a soft, ungated agent would be safe. Certificate completeness was highest for fixed policies because they spend more of the budget on obligations; this does not make them preferable under the locked loss that prices tool use and downstream decisions.
 

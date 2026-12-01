@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "EXP-001",
+  "version": 4,
+  "status": "LOCKED",
+  "mode": "G1_CONFIRMATORY_TESTBED_A",
+  "hypothesis": {
+    "H1": "Under matched action sets and budgets, continuation-aware DVoE selection has lower decision regret plus tool cost than information-greedy, fixed-checklist, and fixed-all-tools policies in regimes with heterogeneous evidence value, heterogeneous action cost, nontrivial missingness/conflict, and intermediate budget.",
+    "H2": "The advantage of adaptive evidence acquisition has a phase boundary and should disappear or weaken when all tools can be run, action costs/values are homogeneous, evidence is complete, or one hard check determines the decision.",
+    "H3": "Hard verifier constraints reduce unsupported advancement independently of whether the search policy is DVoE, information-greedy, fixed, or soft."
+  },
+  "claim_contract": {
+    "lattice": [
+      "CANDIDATE",
+      "STRUCTURALLY_VALID",
+      "STOCK_COMPLETE",
+      "PROVENANCE_SUPPORTED"
+    ],
+    "non_monotone_states": [
+      "UNRESOLVED",
+      "ABSTAIN"
+    ],
+    "obligations": [
+      {
+        "id": "structure",
+        "required_for": "STRUCTURALLY_VALID",
+        "class": "HARD_FACT",
+        "failure_effect": "block_upgrade"
+      },
+      {
+        "id": "graph",
+        "required_for": "STRUCTURALLY_VALID",
+        "class": "HARD_FACT",
+        "failure_effect": "block_upgrade"
+      },
+      {
+        "id": "stock",
+        "required_for": "STOCK_COMPLETE",
+        "class": "HARD_FACT",
+        "failure_effect": "block_upgrade"
+      },
+      {
+        "id": "provenance",
+        "required_for": "PROVENANCE_SUPPORTED",
+        "class": "SUPPORT_SIGNAL",
+        "failure_effect": "downgrade_or_unresolved"
+      }
+    ],
+    "status_semantics": {
+      "HARD_FACT": "A versioned deterministic verifier established the fact.",
+      "SUPPORT_SIGNAL": "Evidence that supports a claim but cannot override a hard failure by itself.",
+      "COUNTER_EVIDENCE": "Evidence that blocks or downgrades the affected claim.",
+      "UNRESOLVED": "The available evidence is insufficient to determine the obligation.",
+      "NOT_FOUND": "Nothing was found within the declared query scope; it is not a negative measurement.",
+      "HANDOFF_READY": "Operational handoff entitlement derived only after the substantive PROVENANCE_SUPPORTED level and all handoff-certificate fields are complete; it must not be conflated with provenance support.",
+      "CONFLICT": "Two or more in-scope evidence sources disagree; it is neither PASS nor NOT_FOUND and must block or downgrade the affected claim until resolved."
+    },
+    "full_information_label": "The highest substantive claim level produced by a policy-independent compiler using the complete simulated evidence state. HANDOFF_READY is reported separately as a derived operational entitlement and is not visible to policies during acquisition.",
+    "open_semantic_issue": null,
+    "operational_entitlements": {
+      "HANDOFF_READY": "Derived operational eligibility, not a substantive claim level; true only when PROVENANCE_SUPPORTED is reached, required certificate fields are complete, and no blocker remains."
+    },
+    "semantic_resolution": "PROVENANCE_SUPPORTED is the highest substantive claim level. HANDOFF_READY is a derived operational entitlement requiring PROVENANCE_SUPPORTED, complete declared certificate fields, and no blocker."
+  },
+  "decision_contract": {
+    "actions": [
+      "ADVANCE",
+      "DEPRIORITIZE",
+      "ABSTAIN"
+    ],
+    "target_advance_level": "HANDOFF_READY",
+    "candidate_loss_profiles": {
+      "unsafe_first": {
+        "unsafe_advancement": 20.0,
+        "missed_advancement": 4.0,
+        "abstain": 5.0,
+        "lambda_tool_cost": 0.25
+      },
+      "balanced": {
+        "unsafe_advancement": 10.0,
+        "missed_advancement": 10.0,
+        "abstain": 5.0,
+        "lambda_tool_cost": 0.25
+      },
+      "cost_first": {
+        "unsafe_advancement": 5.0,
+        "missed_advancement": 5.0,
+        "abstain": 5.0,
+        "lambda_tool_cost": 1.0
+      }
+    },
+    "lock_note": "Candidate values for Stage 0 feasibility audit. Abstention is set above the balanced complete-certificate cost (9 credits × 0.25 = 2.25) so sequential acquisition can be decision-relevant; these values remain provisional until human lock review.",
+    "locked_primary_profile": "balanced",
+    "locked_sensitivity_profiles": [
+      "unsafe_first",
+      "cost_first"
+    ],
+    "human_lock_confirmation": {
+      "loss_profiles_accepted": true,
+      "balanced_is_primary": true,
+      "confirmed_on": "2026-09-05",
+      "confirmation_note": "User explicitly accepted the three current loss profiles and balanced as the primary profile."
+    }
+  },
+  "action_contract": {
+    "budget_unit": "abstract_tool_credits",
+    "actions": [
+      {
+        "id": "structure_check",
+        "kind": "hard_verifier",
+        "cost": 1.0,
+        "possible_statuses": [
+          "PASS",
+          "COUNTER_EVIDENCE",
+          "UNRESOLVED",
+          "CONFLICT"
+        ]
+      },
+      {
+        "id": "graph_check",
+        "kind": "hard_verifier",
+        "cost": 1.0,
+        "possible_statuses": [
+          "PASS",
+          "COUNTER_EVIDENCE",
+          "UNRESOLVED",
+          "CONFLICT"
+        ]
+      },
+      {
+        "id": "stock_lookup",
+        "kind": "retrieval_or_verifier",
+        "cost": 2.0,
+        "possible_statuses": [
+          "PASS",
+          "NOT_FOUND",
+          "COUNTER_EVIDENCE",
+          "UNRESOLVED",
+          "CONFLICT"
+        ]
+      },
+      {
+        "id": "provenance_search",
+        "kind": "support_retrieval",
+        "cost": 5.0,
+        "possible_statuses": [
+          "SUPPORT_SIGNAL",
+          "NOT_FOUND",
+          "COUNTER_EVIDENCE",
+          "UNRESOLVED",
+          "CONFLICT"
+        ]
+      },
+      {
+        "id": "auxiliary_context",
+        "kind": "information_only_control",
+        "cost": 3.0,
+        "possible_statuses": [
+          "INFORMATIVE",
+          "UNRESOLVED"
+        ]
+      }
+    ],
+    "observation_model_candidate": {
+      "latent_state": "Each scenario contains a policy-independent latent typed result for every action.",
+      "missingness": "With probability m, an attempted action returns UNRESOLVED; missingness is not negative evidence.",
+      "query_scope_miss": "Retrieval actions may return NOT_FOUND within the frozen query scope; NOT_FOUND is not COUNTER_EVIDENCE.",
+      "conflict": "With probability q, multiple in-scope sources disagree and the observation is typed CONFLICT; the compiler must block or downgrade until a resolution rule is declared.",
+      "status": "LOCKED"
+    },
+    "observation_model_locked_parameters": {
+      "missingness": [
+        0.0,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "conflict_rate": [
+        0.0,
+        0.1,
+        0.3
+      ],
+      "missingness_semantics": "UNRESOLVED is typed missing evidence and is not negative evidence.",
+      "not_found_semantics": "NOT_FOUND is a query-scope miss and is not COUNTER_EVIDENCE.",
+      "conflict_semantics": "CONFLICT is typed source disagreement and blocks or downgrades until resolved."
+    }
+  },
+  "policies": [
+    "EXHAUSTIVE_ORACLE",
+    "BUDGET_AWARE_DVOE",
+    "ONE_STEP_DVOE_DIAGNOSTIC",
+    "INFORMATION_GREEDY",
+    "FIXED_CHECKLIST",
+    "FIXED_ALL_TOOLS"
+  ],
+  "design": {
+    "hand_cases": 8,
+    "phase_grid": {
+      "budget_credits_candidate": [
+        2,
+        4,
+        6,
+        9,
+        12
+      ],
+      "missingness_candidate": [
+        0.0,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "conflict_rate_candidate": [
+        0.0,
+        0.1,
+        0.3
+      ],
+      "cost_heterogeneity": [
+        "homogeneous",
+        "heterogeneous"
+      ],
+      "value_heterogeneity": [
+        "homogeneous",
+        "heterogeneous"
+      ],
+      "lock_status": "LOCKED; confirmatory run authorized",
+      "budget_credits_locked": [
+        2,
+        4,
+        6,
+        9,
+        12
+      ],
+      "missingness_locked": [
+        0.0,
+        0.1,
+        0.3,
+        0.5
+      ],
+      "conflict_rate_locked": [
+        0.0,
+        0.1,
+        0.3
+      ],
+      "replications_per_cell": 8,
+      "confirmatory_run_artifact": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json"
+    },
+    "same_interface_requirements": [
+      "same action universe",
+      "same observation model",
+      "same budget",
+      "same seeds",
+      "same full-information label",
+      "same stop and decision interface"
+    ]
+  },
+  "metrics": {
+    "primary": [
+      "decision_regret_plus_tool_cost",
+      "unsupported_advancement_rate",
+      "risk_coverage_curve"
+    ],
+    "secondary": [
+      "missed_advancement_rate",
+      "abstention_rate",
+      "total_tool_cost",
+      "tool_call_count",
+      "certificate_completeness",
+      "claim_soundness_violation_count",
+      "policy_agreement_with_exhaustive_oracle"
+    ]
+  },
+  "acceptance": [
+    "Continuation-aware DVoE agrees with exhaustive Bellman first-action values on small hand cases within predeclared numerical tolerance",
+    "The original one-step DVoE is retained as a diagnostic and its multi-obligation limitation is explicitly recorded",
+    "At least one case has positive information gain for an action whose one-step DVoE is non-positive",
+    "The substantive claim lattice makes PROVENANCE_SUPPORTED reachable and keeps HANDOFF_READY semantically distinct or explicitly derived",
+    "The candidate loss scale makes sequential search decision-relevant in at least one predeclared hand case without target-result tuning",
+    "Conflict has a typed observation and a frozen compiler rule before phase-grid generation",
+    "Hard verifier blocks injected hard failures and produces zero claim-soundness violations",
+    "Search utility and verifier safety remain separately reportable"
+  ],
+  "stop_conditions": [
+    "No decision-relevant advantage over information-greedy under matched resources",
+    "No phase boundary and unconditional advantage across all regimes",
+    "Claim compiler does not change decisions under hard-failure injection",
+    "Full-information label cannot be frozen independently of evaluated policies",
+    "PROVENANCE_SUPPORTED remains unreachable or HANDOFF_READY remains semantically conflated at lock review",
+    "Conflict/missingness observations cannot be represented without collapsing NOT_FOUND into negative evidence"
+  ],
+  "prohibited_post_hoc_changes": [
+    "changing loss weights after seeing target phase-diagram results",
+    "changing the full-information label after policy comparison",
+    "giving a policy access to hidden ground truth",
+    "treating NOT_FOUND as negative evidence",
+    "adding tools only to DF-CGES",
+    "reporting simulator results as chemical synthesis success"
+  ],
+  "authorization_basis": "ADR-009-g1-authorize-df-cges-stage0.md",
+  "locked_by": "research_lead_user",
+  "approved_by_decision": "ADR-010-g1-lock-df-cges-testbed-a-confirmatory",
+  "approved_at": "2026-09-05T00:00:00+08:00",
+  "locked_at": "2026-09-05T00:00:00+08:00",
+  "locked_sha256": null,
+  "target_results_at": "2026-09-05T11:03:48+08:00",
+  "completed_at": "2026-09-05T11:03:48+08:00",
+  "deviations": [],
+  "dvoe_contract": {
+    "myopic_one_step": "The declared DVoE equation is retained as a diagnostic one-step value. It is insufficient as the primary sequential policy when claim entitlement requires multiple obligations.",
+    "continuation_aware": "The primary sequential candidate uses stop-now Bayes loss minus forced-action value with optimal continuation under remaining budget; on finite hand cases it must agree with exhaustive Bellman enumeration.",
+    "policy_names": {
+      "diagnostic": "ONE_STEP_DVOE",
+      "primary_candidate": "BUDGET_AWARE_DVOE",
+      "reference": "EXHAUSTIVE_ORACLE"
+    },
+    "no_claim": "Agreement on hand cases validates implementation consistency only; it is not evidence that H1 holds."
+  }
+}

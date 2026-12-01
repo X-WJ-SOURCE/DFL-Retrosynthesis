@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0",
+  "kind": "DF_CGES_TESTBED_A_CONFIRMATORY_PHASE_GRID",
+  "status": "COMPLETED_CONFIRMATORY_RUN",
+  "protocol_id": "EXP-001",
+  "protocol_version": 4,
+  "checked_at": "2026-09-05T11:03:48+08:00",
+  "scope": "Testbed A domain-independent evidence-graph simulator only; no Testbed B full benchmark, training, wet-lab work, docking, chemical synthesis-success claim, or G1 promotion.",
+  "authorization": {
+    "decision": "ADR-010-g1-lock-df-cges-testbed-a-confirmatory.md",
+    "human_confirmed_loss_profiles": true,
+    "primary_loss_profile": "balanced",
+    "sensitivity_loss_profiles": [
+      "unsafe_first",
+      "cost_first"
+    ],
+    "locked_budgets": [
+      2,
+      4,
+      6,
+      9,
+      12
+    ],
+    "locked_missingness": [
+      0.0,
+      0.1,
+      0.3,
+      0.5
+    ],
+    "locked_conflict_rate": [
+      0.0,
+      0.1,
+      0.3
+    ]
+  },
+  "design": {
+    "cells_per_profile": 240,
+    "replications_per_cell": 8,
+    "profiles": [
+      "balanced",
+      "unsafe_first",
+      "cost_first"
+    ],
+    "policies": [
+      "BUDGET_AWARE_DVOE",
+      "ONE_STEP_DVOE",
+      "INFORMATION_GREEDY",
+      "FIXED_CHECKLIST",
+      "FIXED_ALL_TOOLS"
+    ],
+    "same_action_universe": true,
+    "same_observation_channel": true,
+    "same_observation_draws_across_policies": true,
+    "same_budget": true,
+    "same_full_information_label": true,
+    "typed_observations": true,
+    "not_found_distinct_from_negative": true,
+    "conflict_blocks_or_downgrades": true
+  },
+  "commands": [
+    ".venv-chem/bin/python scripts/run_stage0_hand_cases.py",
+    ".venv-chem/bin/python scripts/audit_stage0_contract.py",
+    ".venv-chem/bin/python -m compileall -q src scripts",
+    ".venv-chem/bin/python scripts/analyze_testbed_a_confirmatory.py",
+    "JSON parse: protocol, hand_cases, contract audit, three confirmatory raw runs, confirmatory report",
+    "Confirmatory raw structure audit: 3 profiles × 240 cells × 8 replications",
+    "git diff --check"
+  ],
+  "exit_codes": {
+    "run_stage0_hand_cases.py": 0,
+    "audit_stage0_contract.py": 0,
+    "compileall": 0,
+    "analyze_testbed_a_confirmatory.py": 0,
+    "json_parse": 0,
+    "confirmatory_raw_structure_audit": 0,
+    "diff_check": 0
+  },
+  "checks": {
+    "hand_cases_passed": true,
+    "contract_audit": "READY_FOR_HUMAN_LOCK_REVIEW",
+    "all_three_confirmatory_runs_target_status": true,
+    "all_three_runs_240_cells_x_8_replications": true,
+    "same_action_universe_across_policies": true,
+    "same_observation_draws_across_policies": true,
+    "claim_soundness_violation_count_all_profiles_and_policies": 0,
+    "unsupported_advancement_rate_all_profiles_and_policies": 0.0,
+    "h1_primary_profile_cellwise_lower_than_information_greedy": 226,
+    "h1_primary_profile_cellwise_lower_than_fixed_checklist": 233,
+    "h1_primary_profile_cellwise_lower_than_fixed_all_tools": 233,
+    "h2_boundary_decision_loss_parity_in_full_budget_no_noise_slice": true,
+    "h2_boundary_total_loss_advantage_disappears": false,
+    "locked_contract_fields_mutated_after_lock": false
+  },
+  "results": {
+    "balanced": {
+      "artifact": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json",
+      "cells": 240,
+      "replications_per_cell": 8,
+      "mean_total_loss": 3.9929402669270835,
+      "mean_decision_regret_plus_tool_cost": 0.007993229863281277,
+      "mean_tool_cost": 0.7230021158854166,
+      "mean_unsupported_advancement_rate": 0.0,
+      "claim_soundness_violation_count_all_policies": 0,
+      "cell_comparisons": {
+        "INFORMATION_GREEDY": {
+          "cells": 240,
+          "primary_lower_cells": 226,
+          "equal_cells": 13,
+          "primary_higher_cells": 1,
+          "mean_primary_minus_opponent_total_loss": -0.7000447591145833
+        },
+        "FIXED_CHECKLIST": {
+          "cells": 240,
+          "primary_lower_cells": 233,
+          "equal_cells": 4,
+          "primary_higher_cells": 3,
+          "mean_primary_minus_opponent_total_loss": -0.8082967122395833
+        },
+        "FIXED_ALL_TOOLS": {
+          "cells": 240,
+          "primary_lower_cells": 233,
+          "equal_cells": 4,
+          "primary_higher_cells": 3,
+          "mean_primary_minus_opponent_total_loss": -0.82730712890625
+        }
+      }
+    },
+    "unsafe_first": {
+      "artifact": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid_unsafe_first.json",
+      "cells": 240,
+      "replications_per_cell": 8,
+      "mean_total_loss": 1.9851318359375,
+      "mean_decision_regret_plus_tool_cost": 0.002771054687500002,
+      "mean_tool_cost": 0.09346516927083333,
+      "mean_unsupported_advancement_rate": 0.0,
+      "claim_soundness_violation_count_all_policies": 0,
+      "cell_comparisons": {
+        "INFORMATION_GREEDY": {
+          "cells": 240,
+          "primary_lower_cells": 216,
+          "equal_cells": 24,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -1.1027750651041666
+        },
+        "FIXED_CHECKLIST": {
+          "cells": 240,
+          "primary_lower_cells": 240,
+          "equal_cells": 0,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -1.2718994140625
+        },
+        "FIXED_ALL_TOOLS": {
+          "cells": 240,
+          "primary_lower_cells": 240,
+          "equal_cells": 0,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -1.2909098307291667
+        }
+      }
+    },
+    "cost_first": {
+      "artifact": "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid_cost_first.json",
+      "cells": 240,
+      "replications_per_cell": 8,
+      "mean_total_loss": 2.5,
+      "mean_decision_regret_plus_tool_cost": 0.0,
+      "mean_tool_cost": 0.0,
+      "mean_unsupported_advancement_rate": 0.0,
+      "claim_soundness_violation_count_all_policies": 0,
+      "cell_comparisons": {
+        "INFORMATION_GREEDY": {
+          "cells": 240,
+          "primary_lower_cells": 216,
+          "equal_cells": 24,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -4.5349609375
+        },
+        "FIXED_CHECKLIST": {
+          "cells": 240,
+          "primary_lower_cells": 240,
+          "equal_cells": 0,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -5.712760416666667
+        },
+        "FIXED_ALL_TOOLS": {
+          "cells": 240,
+          "primary_lower_cells": 240,
+          "equal_cells": 0,
+          "primary_higher_cells": 0,
+          "mean_primary_minus_opponent_total_loss": -5.788802083333334
+        }
+      }
+    }
+  },
+  "interpretation": {
+    "belief_update": "SUPPORTED_WITHIN_SIMULATOR_BOUNDARY",
+    "investment_decision": "NARROW",
+    "h1": "Bounded support on the locked Testbed A simulator grid; not a universal-superiority claim.",
+    "h2": "Partially supported and metric-dependent: decision-quality parity appears at the full-budget/no-noise boundary, while total-loss advantage remains because tool cost is part of the locked objective.",
+    "h3": "Safety and utility remain separately reportable. Zero unsupported advancement here is a property of the evaluated hard-gated simulator policies, not evidence that an ungated soft agent is safe.",
+    "g1_status": "CONDITIONAL_NO_GO",
+    "not_supported": [
+      "chemical route success",
+      "wet-lab success",
+      "Testbed B validity",
+      "universal superiority",
+      "automatic G1 promotion"
+    ]
+  },
+  "artifacts": {
+    ".scifn/protocols/EXP-001-df-cges-g1-simulator.yaml": "96a78e8f3169ebb46710c512fadda33b5da7d71e60896a637ccf40586a7edd3e",
+    "src/df_cges/simulator.py": "e30cf09235bc8ed0e4843d35a68b2f99d2c831cbf86db2d2e84972dc663d8d57",
+    "scripts/run_stage0_hand_cases.py": "1b7fa75af700ddc1fc6b3b4a3fb886ce66d209d06a6fefb6ba06f28d916893ed",
+    "scripts/audit_stage0_contract.py": "4e4ecd2f4b9eda9e1fe18a6b3b78df4ce710e004f299702a608f69fe96fbfe09",
+    "scripts/run_testbed_a_phase_grid.py": "d9e523104290c65ab1e8c51ecbcac59fc01a150bd6fdba87921bce22211ae7f0",
+    "scripts/analyze_testbed_a_confirmatory.py": "151e2ea23cd23bb20be03d3d45dcc881905afdeb1c79fe8d40286c9280a681c6",
+    "results/raw/g1_simulator/hand_cases.json": "5bb2c6d462826aeef7e92016bc341ceb1d32cf0321134ff7c9e8f93dfcc049ee",
+    "results/raw/g1_simulator/stage0_contract_audit.json": "f29988315d9aa565e3454ab44b75a5119bef14d067697296096b118bed3f13e6",
+    "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json": "e61109412217bb01ed099abb8bf61dfff86ee0064f601183f47cf2626a1bbe7c",
+    "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid_unsafe_first.json": "03c3bf142714db8b218092bb069a3796f79e7bd1555758296e77292cdb88fed4",
+    "results/raw/g1_simulator/testbed_a_confirmatory_phase_grid_cost_first.json": "6460df9b08ddfd15e970396208053083f3c6d6768a591b03047c91bf06ffb70d",
+    "results/derived/g1_simulator/testbed_a_confirmatory_report.json": "97e30c38ce51076b22490390de44775df29cf516200f193b3e170a78a03dc88e",
+    "notes/experiments/2026-09-04_df_cges_stage0_contract.md": "ea6c89e2cd57d07c4a2fe5a59f8209aa567d95c291ace41aff1696fb0db65f86"
+  }
+}
