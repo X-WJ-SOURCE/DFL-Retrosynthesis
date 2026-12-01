@@ -10,7 +10,11 @@ The public entry points now prioritize **purely computational decision-focused l
 - [DMS source documentation](./directmultistep/source/README.md), [single-sample Flash engineering summary](./directmultistep/preflight/flash10m-n1-index0-beam5-20261127-engineering-03/completion-summary.json), and [offline replay audit](./directmultistep/receipts/20261128-flash-offline-replay-audit.json).
 - [Retro* source documentation](./retrostar/source/README.md) and [190-target evaluation summary](./retrostar/runs/full-190-checkpoint/summary.json).
 
-DFL implementation, models, and validation exist, but there is no evidence here establishing superiority over supervised learning or RL. DMS Flash evidence is a single sample, beam=5, CPU engineering check; the formal numerical gate is `BLOCKED`, not a publication-equivalent evaluation. Retro* records cover 190 computational targets with documented metric and route-integrity limitations; they are not a DFL comparison or wet-lab validation.
+DFL stage1 implementation, models, and validation exist, but there is no evidence here establishing superiority over supervised learning or RL; the linked checkpoints are supervised baselines, not completed decision-focused training evidence.
+
+DMS single-sample beam=5 CPU/CUDA checks have the same candidate outputs, ordering, and reference-match scoring, with complete token-level score differences reconstructed for all five candidates. Output agreement is not floating-point identity: the zero-tolerance formal numerical gate remains `BLOCKED`. Paper architecture equivalence and checkpoint-to-publication identity remain unresolved, so this is not a complete paper reproduction. The linked Flash CPU run and offline replay are archived engineering evidence, not receipts for the later CPU/CUDA and token-score checks; those later receipts were not found in this public clone. See the [architecture discrepancy](./directmultistep/receipts/20261125-architecture-discrepancy.json) and [publication/checkpoint mapping audit](./directmultistep/receipts/20261126-explorer-xl-publication-mapping-audit.json).
+
+Retro* status is `PARTIAL`: records cover 190 computational targets. Retro* has 163 reported and route-valid successes; the zero-value variant has 151 reported but 150 route-valid successes, with route-integrity anomalies recorded. Better-route counts are unavailable because expert reaction probabilities are missing; not every paper metric is exactly reproduced. These records are not a DFL comparison or wet-lab validation.
 
 ## Historical archive
 
@@ -18,7 +22,7 @@ DFL implementation, models, and validation exist, but there is no evidence here 
 - [PDF manuscript](./DF_CGES_initial_manuscript.pdf) is an older export without the later Table 1 provenance and validity warnings; consult Markdown/HTML for those notes.
 - [Historical artifact manifest](./DF_CGES_artifact_manifest.json), [35/35 cell-level provenance](./DF_CGES_table1_provenance.json), and [240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json) support inspection of the old results.
 
-The manifest describes historical artifacts, not a new integrity manifest for these revised entry points. The old gate remains `G1 = CONDITIONAL_NO_GO`, and Testbed B target-bearing matched policy comparisons remain pending. Shared policy/oracle implementation makes 100% agreement a consistency check rather than independent validation. Greedy affordability handling requires corrected comparisons. None of these synthetic results is chemical wet-lab evidence.
+The manifest describes historical artifacts, not a new integrity manifest for these revised entry points. The old gate remains `G1 = CONDITIONAL_NO_GO`, and Testbed B target-bearing matched policy comparisons remain pending. Shared policy/oracle action values make 100% agreement a consistency check rather than independent validation. Greedy stops on an unaffordable selected action rather than first filtering affordable actions, so corrected comparisons are required. Together these flaws mean the old simulator results do not support DFL effectiveness or superiority. The first Table 1 metric is estimated excess total loss, not absolute loss or tool cost. None of these synthetic results is chemical wet-lab evidence.
 
 ## Licensing and redistribution constraints
 
