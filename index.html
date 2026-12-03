@@ -14,7 +14,7 @@
 <body>
   <header>
     <h1>Decision-Focused Learning for Computational Retrosynthesis</h1>
-    <p>The main research direction is purely computational DFL for retrosynthesis. DirectMultiStep (DMS) and Retro* are supporting reproduction tracks. The repository retains its historical DF-CGES name.</p>
+    <p>The main research direction is purely computational DFL for retrosynthesis. DirectMultiStep (DMS) and Retro* are supporting reproduction tracks. The repository is X-WJ-SOURCE/DFL-Retrosynthesis; DF-CGES is the historical archive, not the current repository name.</p>
     <nav aria-label="Research tracks">
       <a href="#dfl">DFL stage1</a> · <a href="#dms">DMS</a> · <a href="#retrostar">Retro*</a> · <a href="#archive">Historical archive</a> · <a href="PUBLIC_RELEASE_README.md">Release constraints</a>
     </nav>
@@ -22,6 +22,13 @@
   <main>
     <section id="dfl">
       <h2>Main track: DFL stage1</h2>
+      <p>Publication status: 2026-12-03. Implemented: prediction-budget accounting, atomic expansion, short-rollout search, frontier value model, supervised fitting and paired root-feedback interfaces. The two saved models are <strong>supervised baselines</strong>.</p>
+      <p><strong>Not completed:</strong> DFL feedback training, full matched A–D comparison, full validation and independent held-out evaluation. No superiority over supervised learning or RL is established.</p>
+      <ul>
+        <li><a href="dfl/research/stage1-plan.md">Stage1 research plan</a> (design, not a completed experiment).</li>
+        <li><a href="dfl/research/current-status.md">Public DFL status and evidence boundaries</a>.</li>
+        <li><a href="dfl/research/stage1-snapshot-20261117.html">2026-11-17 early research report</a>: historical snapshot; “not trained” refers only to that date, not the later supervised checkpoints.</li>
+      </ul>
       <ul>
         <li><a href="dfl/dfl_stage1/">Stage1 implementation</a>, <a href="dfl/tests/">tests</a>, and <a href="dfl/target_split_proposal.json">target split and approval contract</a>.</li>
         <li>Supervised checkpoints: <a href="dfl/diag128-supervised-seed124.pt">diagnostic seed124</a> and <a href="dfl/multibudget124-supervised.pt">multi-budget seed124</a>.</li>
@@ -50,10 +57,10 @@
     </section>
     <section id="archive">
       <h2>Historical archive: DF-CGES / 240-cell simulator</h2>
-      <p>This archive is retained for audit, not as the current research headline or evidence for DFL performance.</p>
+      <p>See the <a href="archive/df-cges/README.md">archive guide and dated progress note</a>. Simulator code and raw evidence remain in place. This archive is retained for audit, not as the current research headline or evidence for DFL performance.</p>
       <ul>
-        <li>Historical manuscript: <a href="DF_CGES_initial_manuscript.md">Markdown</a>, <a href="DF_CGES_initial_manuscript.html">HTML</a>, and <a href="DF_CGES_initial_manuscript.pdf">older PDF export</a>. The PDF lacks the later Table 1 provenance and validity warnings; use Markdown/HTML for those notes.</li>
-        <li><a href="DF_CGES_artifact_manifest.json">Historical artifact manifest</a>, <a href="DF_CGES_table1_provenance.json">35/35 Table 1 cell mappings</a>, and <a href="results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json">original 240-cell results</a>.</li>
+        <li>Historical manuscript: <a href="archive/df-cges/DF_CGES_initial_manuscript.md">Markdown</a>, <a href="archive/df-cges/DF_CGES_initial_manuscript.html">HTML</a>, and <a href="archive/df-cges/DF_CGES_initial_manuscript.pdf">older PDF export</a>. The PDF lacks the later Table 1 provenance and validity warnings; use Markdown/HTML for those notes.</li>
+        <li><a href="archive/df-cges/DF_CGES_artifact_manifest.json">Historical artifact manifest</a>, <a href="archive/df-cges/DF_CGES_table1_provenance.json">35/35 Table 1 cell mappings</a>, and <a href="results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json">original 240-cell results</a>.</li>
         <li><a href="scripts/run_testbed_a_phase_grid.py">Generation script</a>, <a href="src/df_cges/simulator.py">simulator</a>, <a href=".scifn/protocols/EXP-001-df-cges-g1-simulator.yaml">protocol</a>, and <a href=".scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml">historical receipt</a>.</li>
       </ul>
       <p><strong>Validity warnings:</strong> policy and oracle share the exact action-value function; 100% first-action agreement is not independent validation. The first Table 1 metric is estimated excess total loss, not absolute loss or tool cost. Greedy baselines stop on an unaffordable selected action rather than filtering affordable actions first, so corrected comparisons are required. Together, shared action values and this budget-handling flaw mean the old simulator results do not support DFL effectiveness or superiority. The 240 cells and observation-noise replications are synthetic, not chemical wet-lab experiments.</p>

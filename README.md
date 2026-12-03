@@ -1,8 +1,20 @@
 # Decision-Focused Learning for Computational Retrosynthesis
 
-The current research direction is **purely computational decision-focused learning (DFL) for retrosynthesis**. DirectMultiStep (DMS) and Retro* are supporting reproduction and evaluation tracks, not evidence that the DFL method already outperforms other approaches. The repository name retains the historical DF-CGES project identity.
+The current research direction is **purely computational decision-focused learning (DFL) for retrosynthesis**. DirectMultiStep (DMS) and Retro* are supporting reproduction and evaluation tracks, not evidence that the DFL method already outperforms other approaches. The repository is **X-WJ-SOURCE/DFL-Retrosynthesis**; DF-CGES is a historical archive, not its current name.
 
 ## Main track: DFL stage1
+
+Publication status (2026-12-03):
+
+- **Implemented:** single-molecule prediction accounting, atomic budget-limited expansion, short-rollout search, frontier value features, supervised fitting, and paired root-feedback interfaces.
+- **Supervised baselines available:** the two checkpoints below and bounded validation ledgers. Model existence is not DFL training completion.
+- **Not completed:** decision-focused feedback training, a full matched A–D comparison, full validation and independent held-out evaluation. No DFL gain over supervised learning or RL is established.
+
+Research documents:
+
+- [Stage1 research plan](./dfl/research/stage1-plan.md) — original design, with public path substitutions; a plan, not an execution receipt.
+- [Public DFL status and evidence boundaries](./dfl/research/current-status.md) — DFL-only extract cross-checked against published code and records.
+- [2026-11-17 early report](./dfl/research/stage1-snapshot-20261117.html) — explicitly historical; its “not trained” statements do not describe the later supervised checkpoints.
 
 Existing materials:
 
@@ -33,10 +45,12 @@ Existing materials:
 
 ## Historical archive: DF-CGES / 240-cell simulator
 
+See the [archive guide](./archive/df-cges/README.md) for the moved historical documents and dated progress note. Simulator code and raw evidence remain in place.
+
 The old manuscript and simulator results are retained for provenance, **not the current research headline or evidence for the DFL main track**.
 
-- Historical manuscript: [Markdown](./DF_CGES_initial_manuscript.md), [HTML](./DF_CGES_initial_manuscript.html), and [PDF](./DF_CGES_initial_manuscript.pdf). The PDF is an older export without the later Table 1 provenance and validity warnings; use Markdown/HTML for those notes.
-- [Artifact SHA-256 manifest](./DF_CGES_artifact_manifest.json), [35/35 Table 1 cell mappings](./DF_CGES_table1_provenance.json), and [original 240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json).
+- Historical manuscript: [Markdown](./archive/df-cges/DF_CGES_initial_manuscript.md), [HTML](./archive/df-cges/DF_CGES_initial_manuscript.html), and [PDF](./archive/df-cges/DF_CGES_initial_manuscript.pdf). The PDF is an older export without the later Table 1 provenance and validity warnings; use Markdown/HTML for those notes.
+- [Artifact SHA-256 manifest](./archive/df-cges/DF_CGES_artifact_manifest.json), [35/35 Table 1 cell mappings](./archive/df-cges/DF_CGES_table1_provenance.json), and [original 240-cell result JSON](./results/raw/g1_simulator/testbed_a_confirmatory_phase_grid.json).
 - [Generation script](./scripts/run_testbed_a_phase_grid.py), [simulator](./src/df_cges/simulator.py), [protocol](./.scifn/protocols/EXP-001-df-cges-g1-simulator.yaml), and [historical receipt](./.scifn/receipts/REC-004-df-cges-testbed-a-confirmatory.yaml).
 
 Historical validity warnings remain applicable: policy and oracle share the same action-value computation, so 100% first-action agreement is not independent validation. The first Table 1 metric is estimated excess total loss, not absolute loss or tool cost. Greedy baselines stop on an unaffordable selected action rather than first filtering affordable actions; corrected comparisons are needed. Together, the shared action values and greedy budget-handling flaw mean the old simulator results do not support DFL effectiveness or superiority. The 240 cells and observation-noise replications are synthetic, not chemical wet-lab experiments. The historical gate remains `G1 = CONDITIONAL_NO_GO`; target-bearing Testbed B matched policy comparisons remain pending.

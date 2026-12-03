@@ -83,5 +83,35 @@
     "table_values_verified": 35,
     "pdf_status": "Older export; unchanged and missing the provenance supplement. Use the current root Markdown or HTML.",
     "historical_records": "Existing file records are retained, including original paper/ paths from the internal release layout. Added root paths describe the current public manuscript layout."
+  },
+  "archive_relocation": {
+    "date": "2026-12-03",
+    "path_base": "repository root unless marked historical",
+    "note": "Original files records and hashes are historical provenance, not current integrity assertions. paper/ paths and old README/index records are intentionally retained as historical identities. No simulator rerun.",
+    "current_locations": {
+      "DF_CGES_initial_manuscript.md": "archive/df-cges/DF_CGES_initial_manuscript.md",
+      "DF_CGES_initial_manuscript.html": "archive/df-cges/DF_CGES_initial_manuscript.html",
+      "DF_CGES_initial_manuscript.pdf": "archive/df-cges/DF_CGES_initial_manuscript.pdf",
+      "DF_CGES_artifact_manifest.json": "archive/df-cges/DF_CGES_artifact_manifest.json",
+      "DF_CGES_table1_provenance.json": "archive/df-cges/DF_CGES_table1_provenance.json"
+    },
+    "current_files": {
+      "archive/df-cges/DF_CGES_initial_manuscript.md": {
+        "bytes": 35557,
+        "sha256": "4684115c09ae8d2b3bb6f24a52d658f671b6dff2350143c103c0e9d9208ff245"
+      },
+      "archive/df-cges/DF_CGES_initial_manuscript.html": {
+        "bytes": 51831,
+        "sha256": "cd11f7b19ebcc7397736f06b0f0d3255407b2e7aa9a469986e770dd2fb9d21ea"
+      },
+      "archive/df-cges/DF_CGES_initial_manuscript.pdf": {
+        "bytes": 104760,
+        "sha256": "41c905f02b796d0d79ca18e6f21419bf8ac872a7e30693dd50624a9d3327fecd"
+      },
+      "archive/df-cges/DF_CGES_table1_provenance.json": {
+        "bytes": 14573,
+        "sha256": "0c1497e60be27fbe0e90291d3d7e772974d76c24d291f75814e4c46ec2b57998"
+      }
+    }
   }
 }
