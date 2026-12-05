@@ -9,20 +9,40 @@
     a { color: #174ea6; }
     h1, h2 { line-height: 1.25; }
     li { margin: 0.4rem 0; }
+    .table-scroll { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.94rem; }
+    th, td { border: 1px solid #d5d9df; padding: 0.7rem; vertical-align: top; text-align: left; }
+    th { background: #eef3fa; }
   </style>
 </head>
 <body>
   <header>
     <h1>Decision-Focused Learning for Computational Retrosynthesis</h1>
-    <p>The main research direction is purely computational DFL for retrosynthesis. DirectMultiStep (DMS) and Retro* are supporting reproduction tracks. The repository is X-WJ-SOURCE/DFL-Retrosynthesis; DF-CGES is the historical archive, not the current repository name.</p>
+    <p>The main research direction is purely computational DFL for retrosynthesis. DirectMultiStep (DMS) and Retro* are supporting reproduction tracks; PDVN is an independent paper reproduction line. The repository is X-WJ-SOURCE/DFL-Retrosynthesis; DF-CGES is the historical archive, not the current repository name.</p>
     <nav aria-label="Research tracks">
-      <a href="#dfl">DFL stage1</a> · <a href="#dms">DMS</a> · <a href="#retrostar">Retro*</a> · <a href="#archive">Historical archive</a> · <a href="PUBLIC_RELEASE_README.md">Release constraints</a>
+      <a href="#recent">Recent progress</a> · <a href="#dfl">DFL stage1</a> · <a href="#retrostar">Retro*</a> · <a href="#pdvn">PDVN</a> · <a href="#dms">DMS</a> · <a href="#archive">Historical archive</a> · <a href="PUBLIC_RELEASE_README.md">Release constraints</a>
     </nav>
   </header>
   <main>
+    <section id="recent">
+      <h2>Recent research progress — checked 2026-12-05</h2>
+      <p>Three independent research lines: computational DFL, Retro* search evaluation, and PDVN paper reproduction. They inform protocol design, but are not a pooled benchmark or evidence of DFL gains.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Observed work, evidence boundaries, and next gates</caption>
+          <thead><tr><th scope="col">Research line</th><th scope="col">Work done / evidence</th><th scope="col">Conclusion and limits</th><th scope="col">Next gate</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">DFL stage1</th><td><a href="dfl/research/current-status.md">Main-ledger recount</a>: 31 collection / 106 continuation-label / 16 B–C evaluation results; predict calls 1456 / 7449 / 1393. B and C each 3/8 stock-closed; calls 695 / 698. Two supervised baselines saved.</td><td>Bounded supervised evidence only. Derived ledgers overlap history: do not add them. DFL feedback training and held-out validation incomplete; no gain established.</td><td>Freeze matched configuration, establish decision-changing perturbations and nonzero paired rewards, then complete feedback training and independent evaluation.</td></tr>
+            <tr><th scope="row">Retro*</th><td><a href="retrostar/runs/full-190-checkpoint/summary.json">190-target evaluation</a>: Retro* 163 reported / 163 route-valid successes; zero-value 151 / 150.</td><td><strong>PARTIAL.</strong> Route anomalies; better-route metric missing without expert probabilities. Not a DFL comparison.</td><td>Resolve route-integrity anomalies and missing metric inputs before complete-paper claims.</td></tr>
+            <tr id="pdvn"><th scope="row">PDVN (independent)</th><td><a href="pdvn/research/reproduction-status.md">Reproduction summary</a> · <a href="pdvn/receipts/research-observation-20261205.json">Sanitized audit</a>. Smoke passed: SL and PDVN each 1/5. Latest saved training: <strong>6272 rollouts, 2026-12-03 17:10:54 +08:00</strong>; five timed batches through 5120.</td><td><strong>PARTIAL; not observed running.</strong> Original PID absent at 2026-12-05 check; no formal checkpoint/completion receipt. Baseline failed stock closure at target_id 76 after 76 records (62 reported successes). Generic duplicate-molecule defect reproduced, failure causality unconfirmed.</td><td>Determine interruption cause and recovery limits; finish training, strict checkpoint/call verification, baseline route audit, then fixed-budget evaluation.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>PDVN is <a href="https://proceedings.mlr.press/v202/liu23as.html">Retrosynthetic Planning with Dual Value Networks (ICML 2023)</a>; “recent” describes local progress, not the paper date. Published PDVN material is limited to our own sanitized summary/audit; no official code, data, stock, weights or large logs are added. A stale RUNNING status or lock file is not process evidence.</p>
+    </section>
     <section id="dfl">
       <h2>Main track: DFL stage1</h2>
-      <p>Publication status: 2026-12-03. Implemented: prediction-budget accounting, atomic expansion, short-rollout search, frontier value model, supervised fitting and paired root-feedback interfaces. The two saved models are <strong>supervised baselines</strong>.</p>
+      <p>Publication evidence checked: 2026-12-05. Implemented: prediction-budget accounting, atomic expansion, short-rollout search, frontier value model, supervised fitting and paired root-feedback interfaces. The two saved models are <strong>supervised baselines</strong>.</p>
       <p><strong>Not completed:</strong> DFL feedback training, full matched A–D comparison, full validation and independent held-out evaluation. No superiority over supervised learning or RL is established.</p>
       <ul>
         <li><a href="dfl/research/stage1-plan.md">Stage1 research plan</a> (design, not a completed experiment).</li>

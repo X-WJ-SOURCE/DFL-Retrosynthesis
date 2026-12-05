@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "authorship": "Self-authored sanitized research observation; source bytes not redistributed",
+  "checked_date": "2026-12-05",
+  "status": "PARTIAL_NOT_OBSERVED_RUNNING",
+  "upstream": {
+    "repository": "https://github.com/DiXue98/PDVN",
+    "frozen_commit": "5cdb5ff4ace9908850a7ccc668734596ea4c42d3",
+    "paper": "https://proceedings.mlr.press/v202/liu23as.html",
+    "repository_wide_license_found": false
+  },
+  "source_fingerprints": [
+    {
+      "role": "historical_execution_status",
+      "sha256": "043eda2f0854f1c64e392e34c4f61f0246d6d8033b0b66e2fa378d6eab34eb61",
+      "bytes": 2951
+    },
+    {
+      "role": "source_protocol",
+      "sha256": "7fd9561121923487b5c34065b96d904cb1b56f1bffa52a3cdf74cdccac4949c7",
+      "bytes": 2118
+    },
+    {
+      "role": "paper_identity",
+      "sha256": "06312f6e88914f3dc60f3a011605ba6567569864e55203662487e5cc2388f819",
+      "bytes": 1222
+    },
+    {
+      "role": "latest_training_progress",
+      "sha256": "f84395b61824d0a9c65f3675c774d9d4c5b7217507de17e7e32284dcf8cfdc4c",
+      "bytes": 216
+    },
+    {
+      "role": "training_batch_timing",
+      "sha256": "0e1b399a7f93005229f103b59ee3e6179928341875f35d8bf37620e115ca4832",
+      "bytes": 265
+    },
+    {
+      "role": "training_plan_log",
+      "sha256": "78b800edf7ad10d12487fda2b81472995464cfdeb6c3160610f9eda169f2a6e5",
+      "bytes": 8862
+    },
+    {
+      "role": "training_launch",
+      "sha256": "696fd1f6637d3d2e0536615a122bc8a37a62e48b13516126245089270dae1cec",
+      "bytes": 1696
+    },
+    {
+      "role": "first_optimizer_verification",
+      "sha256": "56f0e65c5b53739f0420a4b95b32d8fd10978f56f8d19142f5382fb94ca762e7",
+      "bytes": 675
+    },
+    {
+      "role": "baseline_failure",
+      "sha256": "8b29aa659792459ab3a1ed3e084c2e4656a48145549c6b399d7c40b5162db62e",
+      "bytes": 86
+    },
+    {
+      "role": "baseline_target_records",
+      "sha256": "5819a13503b578f653acd0188e5300be866716d81642761c10f9b7764e9a50b3",
+      "bytes": 191214
+    },
+    {
+      "role": "baseline_assessment",
+      "sha256": "934f820103896527f6e7419b466d2f290c4daf60a75b91ebedd476790c8f01db",
+      "bytes": 1376
+    },
+    {
+      "role": "duplicate_synthetic_reproducer",
+      "sha256": "8a8a16dff973ea2168693b607f38ed0b53a86e9d029fdf2599f4fd72b1a9da42",
+      "bytes": 1055
+    },
+    {
+      "role": "smoke_summary",
+      "sha256": "8e215486dfdf98c54969c70cb3d502c7f4dd83aa42c48b8a50d319d57e81fab0",
+      "bytes": 774
+    }
+  ],
+  "formal_training": {
+    "last_saved_progress": {
+      "status": "COLLECTING_OFFICIAL_BUDGET_EXPERIENCE",
+      "completed_rollouts": 6272,
+      "last_target_id": 240150,
+      "test": false,
+      "last_success": true,
+      "max_rss_kib": 11136020,
+      "time_unix": 1796289054.0179286
+    },
+    "last_progress_time_beijing": "2026-12-03T17:10:54.017929+08:00",
+    "historical_status_rollouts": 3792,
+    "historical_running_status_is_current_evidence": false,
+    "batch_timing": {
+      "num_mols": [
+        1024,
+        2048,
+        3072,
+        4096,
+        5120
+      ],
+      "rollout": [
+        1052.272878408432,
+        4983.732584476471,
+        2791.5213601589203,
+        4157.056716680527,
+        2703.0359041690826
+      ],
+      "training": [
+        1393.2383816242218,
+        51007.73890209198,
+        3713.046611070633,
+        5004.032508134842,
+        3786.2074444293976
+      ]
+    },
+    "completed_timed_batches": 5,
+    "planned_target_visits": 897606,
+    "formal_checkpoint_found": false,
+    "completion_receipt_found": false,
+    "failure_receipt_found": false,
+    "checkpoint_scan_scope": "formal run directory and all runs descendants; only smoke actor/prior/value checkpoints found",
+    "process_observation": {
+      "checked_at": "2026-12-05T11:05:32+08:00",
+      "original_pid": 33228,
+      "original_pid_present": false,
+      "matching_training_entrypoint_observed": false,
+      "conclusion": "Not observed running; interruption cause unknown; absence does not establish successful completion"
+    }
+  },
+  "baseline": {
+    "status": "FAILED_NOT_ACCEPTED_AS_COMPLETE_BASELINE",
+    "records": 76,
+    "reported_successes": 62,
+    "failure_target_id": 76,
+    "error": "Successful route is not stock-closed",
+    "all_reported_successes_route_validated": false,
+    "generic_duplicate_molecule_defect_synthetically_reproduced": true,
+    "failure_causality_confirmed": false
+  },
+  "smoke": {
+    "status": "PASS_ENGINEERING_ONLY",
+    "target_denominator": 5,
+    "SL_success": 1,
+    "PDVN_success": 1,
+    "calls_per_arm": 87,
+    "per_target_call_cap": 20,
+    "formal_checkpoint_validation": false
+  },
+  "dfl_primary_ledger_recount": {
+    "path": "dfl/approved-stage1-ledger.jsonl",
+    "sha256": "c8b4f999490f31d59ef9b20e2bf26084cdd2de9dfa37babb4b459b37d32c17bf",
+    "result_groups": [
+      {
+        "phase": "collect",
+        "mode": "B",
+        "result_records": 31,
+        "prediction_calls": 1456,
+        "stock_closed": 23
+      },
+      {
+        "phase": "label",
+        "mode": "B",
+        "result_records": 106,
+        "prediction_calls": 7449,
+        "stock_closed": 59
+      },
+      {
+        "phase": "eval",
+        "mode": "B",
+        "result_records": 8,
+        "prediction_calls": 695,
+        "stock_closed": 3
+      },
+      {
+        "phase": "eval",
+        "mode": "C",
+        "result_records": 8,
+        "prediction_calls": 698,
+        "stock_closed": 3
+      }
+    ],
+    "result_records": 153,
+    "prediction_calls": 10298,
+    "derived_ledgers_additive": false
+  },
+  "boundaries": [
+    "Independent of DFL and Retro* runs; no pooled benchmark",
+    "Training rollouts are not held-out successes",
+    "Formal training and complete paper reproduction not completed",
+    "No model loading, inference, training restart or process intervention in publication audit",
+    "No official PDVN source, dataset, inventory, weights or full logs included"
+  ]
+}

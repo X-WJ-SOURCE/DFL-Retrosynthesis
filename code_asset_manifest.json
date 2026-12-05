@@ -1,5 +1,23 @@
 {
   "schema_version": 1,
+  "documentation_sync_20261205": {
+    "scope": "README.md, index.html, dfl/research/current-status.md and PUBLIC_RELEASE_README.md updated with three independent research progress lines; historical files list and experiment assets unchanged",
+    "pdvn_redistribution": "Only self-authored sanitized summary and audit; no official source, datasets, stock, weights or full logs",
+    "upstream_repository": "https://github.com/DiXue98/PDVN",
+    "upstream_frozen_commit": "5cdb5ff4ace9908850a7ccc668734596ea4c42d3",
+    "added_files": [
+      {
+        "path": "pdvn/research/reproduction-status.md",
+        "bytes": 4205,
+        "sha256": "237b1d87328cbb1c4b5a2136c09babdf64be96b946e9743075432a643592126c"
+      },
+      {
+        "path": "pdvn/receipts/research-observation-20261205.json",
+        "bytes": 5952,
+        "sha256": "b07c60ec0f47926d7f94de37a74f84da513d2aaba1028b394f3a13069a2cd580"
+      }
+    ]
+  },
   "release_date": "2026-11-28",
   "purpose": "Actual DFL, Retro* and DirectMultiStep implementation and bounded reproduction evidence, not a full environment/data mirror.",
   "upstream": {

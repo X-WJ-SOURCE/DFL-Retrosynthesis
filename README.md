@@ -1,10 +1,22 @@
 # Decision-Focused Learning for Computational Retrosynthesis
 
-The current research direction is **purely computational decision-focused learning (DFL) for retrosynthesis**. DirectMultiStep (DMS) and Retro* are supporting reproduction and evaluation tracks, not evidence that the DFL method already outperforms other approaches. The repository is **X-WJ-SOURCE/DFL-Retrosynthesis**; DF-CGES is a historical archive, not its current name.
+The current research direction is **purely computational decision-focused learning (DFL) for retrosynthesis**. DirectMultiStep (DMS) and Retro* are supporting reproduction and evaluation tracks; PDVN is an independent paper reproduction line. None is evidence that the DFL method already outperforms other approaches. The repository is **X-WJ-SOURCE/DFL-Retrosynthesis**; DF-CGES is a historical archive, not its current name.
+
+## Recent research progress — evidence checked 2026-12-05
+
+These three lines connect decision-focused research with reproducible search evaluation, but are **independent experiments**, not a pooled benchmark. Historical observations are dated; no process is assumed alive from a status file.
+
+| Research line | Work done / evidence | Conclusion and limits | Next gate |
+| --- | --- | --- | --- |
+| **DFL stage1** | [Main-ledger recount and status](./dfl/research/current-status.md): 31 collect / 106 continuation-label / 16 B–C evaluation results; actual predict calls 1456 / 7449 / 1393. B and C each close stock for 3/8, using 695 / 698 calls. Two supervised baselines saved. | Implementation and bounded supervised validation exist. Derived ledgers repeat history and must not be added. DFL feedback training and held-out validation remain incomplete; no gain established. | Freeze matched configuration, verify decision-changing perturbations/nonzero paired rewards, then complete feedback training and independent evaluation. |
+| **Retro*** | [190-target summary](./retrostar/runs/full-190-checkpoint/summary.json): Retro* 163 reported / 163 route-valid successes; zero-value 151 / 150. | **PARTIAL**: route anomalies recorded; better-route metric unavailable without expert probabilities. Not a matched DFL comparison. | Resolve route-integrity anomalies and missing metric inputs before claiming complete paper equivalence. |
+| **PDVN paper reproduction (independent)** | [Research summary](./pdvn/research/reproduction-status.md), [sanitized audit](./pdvn/receipts/research-observation-20261205.json): smoke passed (SL and PDVN 1/5 each); latest saved training observation **6272 rollouts at 2026-12-03 17:10:54 +08:00**, with five timed batches through 5120. | **PARTIAL / not observed running**: original PID absent on 2026-12-05; no formal checkpoint or completion receipt. Baseline failed stock-closure validation at target_id 76 after 76 records (62 reported successes). Synthetic duplicate-molecule defect is confirmed, not its causality for this failure. | Establish interruption cause/recovery limits, finish formal training, strictly verify checkpoint and call accounting, and audit baseline routes before fixed-budget evaluation. |
+
+PDVN refers to [Retrosynthetic Planning with Dual Value Networks (ICML 2023)](https://proceedings.mlr.press/v202/liu23as.html), not a claim of a newly published paper. Only our latest observed reproduction progress is presented. No PDVN official source, dataset, stock or weights are added by this update.
 
 ## Main track: DFL stage1
 
-Publication status (2026-12-03):
+Publication evidence checked (2026-12-05):
 
 - **Implemented:** single-molecule prediction accounting, atomic budget-limited expansion, short-rollout search, frontier value features, supervised fitting, and paired root-feedback interfaces.
 - **Supervised baselines available:** the two checkpoints below and bounded validation ledgers. Model existence is not DFL training completion.
